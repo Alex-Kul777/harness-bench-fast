@@ -31,7 +31,7 @@ Do not edit by hand — change the script/JSON and rebuild.
 > provider's actual billing**: their ₽ column is the billed amount, not a tariff estimate.
 
 <!-- FORK:RESULTS:BEGIN -->
-Auto-sync: 132 runs
+Auto-sync: 142 runs
 
 | Harness | Suite | Profile | Model | Result | % | Time | Steps | Tokens (cost) |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -47,6 +47,7 @@ Auto-sync: 132 runs
 | DeepSeek Harness | Shot List (52) | thinking: max | Gemini-3.8-Flash (thinking: max) | 52/52 | 100.0% | 142.0m | 1 046 | 30 152 903 (1 051₽) |
 | DeepSeek Harness | Shot List (52) | thinking: medium | Gemini-3.8-Flash (thinking: medium) | 52/52 | 100.0% | 119.5m | 764 | 15 087 535 (666₽) |
 | DeepSeek Harness | Shot List (52) | thinking: off | Gemini-3.8-Flash (thinking: off) | 52/52 | 100.0% | 49.1m | 469 | 3 296 914 (220₽) |
+| DeepSeek Harness | Shot List (52) | — | GigaChat 4 708B-A41 | 50/52 | 96.2% | 51.7m | 485 | 3 957 560 (0₽) |
 | DeepSeek Harness | Shot List (52) | thinking: max | Kimi-K3 (thinking: max) | 52/52 | 100.0% | 43.4m | 251 | 1 668 265 (423₽) |
 | DeepSeek Harness | Shot List (52) | thinking: medium | Kimi-K3 (thinking: medium) | 52/52 | 100.0% | 27.0m | 211 | 1 275 039 (287₽) |
 | DeepSeek Harness | Shot List (52) | thinking: off | Kimi-K3 (thinking: off) | 50/52 | 96.2% | 39.4m | 235 | 1 555 801 (398₽) |
@@ -62,6 +63,13 @@ Auto-sync: 132 runs
 | DeepSeek Harness | Medium (392-471) | thinking: off | Gemini-3.8-Flash (thinking: off) | 37/40 | 92.5% | 114.9m | 890 | 29 064 424 (1 046₽) |
 | DeepSeek Harness | Medium (392-471) | thinking: off | Gemini-3.8-Flash (thinking: off) | 17/20 | 85.0% | 77.4m | 810 | 19 771 104 (677₽) |
 | DeepSeek Harness | Medium (392-471) | thinking: off | Gemini-3.8-Flash (thinking: off) | 1/6 | 16.7% | 133.8m | 918 | 140 944 425 (2 676₽) |
+| DeepSeek Harness | Medium (392-471) | thinking: high | GigaChat 4 37B-A3 (thinking: high) | 9/20 | 45.0% | 94.2m | 503 | 16 272 488 (1 407₽) |
+| DeepSeek Harness | Medium (392-471) | thinking: high | GigaChat 4 37B-A3 (thinking: high) | 0/6 | 0.0% | 296.0m | 447 | 31 632 863 (2 670₽) |
+| DeepSeek Harness | Medium (392-471) | thinking: medium | GigaChat 4 37B-A3 (thinking: medium) | 7/20 | 35.0% | 121.1m | 470 | 14 601 239 (1 269₽) |
+| DeepSeek Harness | Medium (392-471) | thinking: medium | GigaChat 4 37B-A3 (thinking: medium) | 0/6 | 0.0% | 500.8m | 764 | 55 488 135 (4 570₽) |
+| DeepSeek Harness | Medium (392-471) | thinking: medium | GigaChat 4 708B-A41 (thinking: medium) | 12/20 | 60.0% | 69.5m | 509 | 9 638 504 (0₽) |
+| DeepSeek Harness | Medium (392-471) | thinking: medium | GigaChat 4 708B-A41 (thinking: medium) | 0/6 | 0.0% | 0.5m | 6 | 0 (0₽) |
+| DeepSeek Harness | Medium (392-471) | thinking: medium | GigaChat 4 708B-A41 (thinking: medium) | 0/6 | 0.0% | 146.1m | 422 | 85 429 618 (0₽) |
 | DeepSeek Harness | Medium (392-471) | thinking: medium | Kimi-K3 (thinking: medium) | 39/40 | 97.5% | 152.2m | 499 | 11 028 194 (1 949₽) |
 | DeepSeek Harness | Medium (392-471) | thinking: medium | Kimi-K3 (thinking: medium) | 17/20 | 85.0% | 99.1m | 265 | 3 224 787 (785₽) |
 | DeepSeek Harness | Medium (392-471) | thinking: medium | Kimi-K3 (thinking: medium) | 5/6 | 83.3% | 245.2m | 394 | 64 431 559 (7 288₽) |
@@ -166,6 +174,8 @@ Auto-sync: 132 runs
 | Pi | Medium (392-471) | thinking: low | GigaChat 3.5 Reasoning (thinking: low) | 11/40 | 27.5% | 517.1m | 2 973 | 94 222 758 (9 881₽) |
 | Pi | Medium (392-471) | thinking: low | GigaChat 3.5 Reasoning (thinking: low) | 2/20 | 10.0% | 210.9m | 2 176 | 31 410 934 (3 264₽) |
 | Pi | Medium (392-471) | thinking: low | GigaChat 3.5 Reasoning (thinking: low) | 0/6 | 0.0% | 62.2m | 1 419 | 65 534 148 (6 470₽) |
+| Pi | Medium (392-471) | thinking: medium | GigaChat 4 37B-A3 (thinking: medium) | 5/20 | 25.0% | 174.9m | 409 | 17 327 609 (1 485₽) |
+| Pi | Medium (392-471) | thinking: medium | GigaChat 4 37B-A3 (thinking: medium) | 0/6 | 0.0% | 311.9m | 1 288 | 164 409 045 (13 226₽) |
 | — | Wave 19 (40) | — | DeepSeek-V4.1-Flash | 36/40 | 90.0% | 174.8m | 2 748 | 48 463 320 (1 284₽) |
 <!-- FORK:RESULTS:END -->
 

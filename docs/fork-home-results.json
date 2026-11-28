@@ -318,6 +318,20 @@
         },
         {
           "harness": "DeepSeek Harness 0.2.2-rc.1",
+          "profile": "—",
+          "model": "GigaChat 4 708B-A41 (cloud.ru)",
+          "result": "50/52",
+          "pct": "96.2%",
+          "time": "51.7m",
+          "steps": "485",
+          "tokens_cost": "3 957 560",
+          "version": "0.16.0",
+          "source": "ours",
+          "waves": null,
+          "detail": "fork-detail-dsh_shotlist_gc4_708b_medium.html"
+        },
+        {
+          "harness": "DeepSeek Harness 0.2.2-rc.1",
           "profile": "thinking: off (2026-11-20)",
           "model": "Kimi-K3 (cloud.ru) (thinking: off)",
           "result": "50/52",
@@ -1167,6 +1181,20 @@
           "time": "44.6m",
           "steps": "333",
           "tokens_cost": "1 669 883 (369₽)",
+          "version": "—",
+          "source": "upstream",
+          "waves": null,
+          "detail": null
+        },
+        {
+          "harness": "DeepSeek Harness",
+          "profile": "thinking: medium (2026-11-26)",
+          "model": "GigaChat/GigaChat-4-708B-A41",
+          "result": "50/52",
+          "pct": "96.2%",
+          "time": "51.7m",
+          "steps": "485",
+          "tokens_cost": "3 957 560",
           "version": "—",
           "source": "upstream",
           "waves": null,
@@ -2704,6 +2732,102 @@
         },
         {
           "harness": "DeepSeek Harness 0.2.2-rc.1",
+          "profile": "thinking: high (2026-11-26)",
+          "model": "GigaChat 4 37B-A3 (cloud.ru) (thinking: high)",
+          "result": "9/26 (partial 26/90)",
+          "pct": "34.6%",
+          "time": "390.3m",
+          "steps": "950",
+          "tokens_cost": "47 905 351 (4 077₽)",
+          "version": "v0.21.3",
+          "source": "ours",
+          "waves": {
+            "long": {
+              "passed": 0,
+              "total": 6
+            },
+            "reflect": {
+              "passed": 9,
+              "total": 20
+            },
+            "feasibility": {
+              "passed": null,
+              "total": null
+            },
+            "composite_hard": {
+              "passed": null,
+              "total": null
+            }
+          },
+          "detail": "fork-run-deepseek-harness-gigachat-4-37b-a3-thinking-high.html",
+          "coverage": "26/90"
+        },
+        {
+          "harness": "DeepSeek Harness 0.2.2-rc.1",
+          "profile": "thinking: medium (2026-11-27)",
+          "model": "GigaChat 4 37B-A3 (cloud.ru) (thinking: medium)",
+          "result": "7/26 (partial 26/90)",
+          "pct": "26.9%",
+          "time": "621.8m",
+          "steps": "1 234",
+          "tokens_cost": "70 089 374 (5 838₽)",
+          "version": "v0.21.3",
+          "source": "ours",
+          "waves": {
+            "long": {
+              "passed": 0,
+              "total": 6
+            },
+            "reflect": {
+              "passed": 7,
+              "total": 20
+            },
+            "feasibility": {
+              "passed": null,
+              "total": null
+            },
+            "composite_hard": {
+              "passed": null,
+              "total": null
+            }
+          },
+          "detail": "fork-run-deepseek-harness-gigachat-4-37b-a3-thinking-medium.html",
+          "coverage": "26/90"
+        },
+        {
+          "harness": "DeepSeek Harness 0.2.2-rc.1",
+          "profile": "thinking: medium (2026-11-26)",
+          "model": "GigaChat 4 708B-A41 (cloud.ru) (thinking: medium)",
+          "result": "12/26 (partial 26/90)",
+          "pct": "46.2%",
+          "time": "216.1m",
+          "steps": "937",
+          "tokens_cost": "95 068 122",
+          "version": "v0.21.3",
+          "source": "ours",
+          "waves": {
+            "long": {
+              "passed": 0,
+              "total": 6
+            },
+            "reflect": {
+              "passed": 12,
+              "total": 20
+            },
+            "feasibility": {
+              "passed": null,
+              "total": null
+            },
+            "composite_hard": {
+              "passed": null,
+              "total": null
+            }
+          },
+          "detail": "fork-run-deepseek-harness-gigachat-4-708b-a41-thinking-medium.html",
+          "coverage": "26/90"
+        },
+        {
+          "harness": "DeepSeek Harness 0.2.2-rc.1",
           "profile": "thinking: medium (2026-11-26)",
           "model": "Kimi-K3 (cloud.ru) (thinking: medium)",
           "result": "61/66 (partial 66/90)",
@@ -3181,6 +3305,38 @@
           },
           "detail": "fork-run-pi-gigachat-3-5-reasoning-thinking-low.html",
           "coverage": "66/90"
+        },
+        {
+          "harness": "Pi 🟣 Pi Agent (Docker + Cloud.ru)",
+          "profile": "thinking: medium (2026-11-27)",
+          "model": "GigaChat 4 37B-A3 (cloud.ru) (thinking: medium)",
+          "result": "5/26 (partial 26/90)",
+          "pct": "19.2%",
+          "time": "486.8m",
+          "steps": "1 697",
+          "tokens_cost": "181 736 654 (14 711₽)",
+          "version": "v0.21.3",
+          "source": "ours",
+          "waves": {
+            "long": {
+              "passed": 0,
+              "total": 6
+            },
+            "reflect": {
+              "passed": 5,
+              "total": 20
+            },
+            "feasibility": {
+              "passed": null,
+              "total": null
+            },
+            "composite_hard": {
+              "passed": null,
+              "total": null
+            }
+          },
+          "detail": "fork-run-pi-gigachat-4-37b-a3-thinking-medium.html",
+          "coverage": "26/90"
         }
       ],
       "upstream": [
@@ -3374,6 +3530,60 @@
           "tokens_cost": "189 779 953 (4 398₽)",
           "status_key": "status_partial",
           "detail": "fork-run-deepseek-harness-gemini-3-8-flash-thinking-off.html"
+        },
+        {
+          "kind": "coverage",
+          "harness": "DeepSeek Harness 0.2.2-rc.1",
+          "profile": "thinking: high (2026-11-26)",
+          "model": "GigaChat 4 37B-A3 (cloud.ru) (thinking: high)",
+          "subset_key": "subset_our_runs",
+          "subset_args": {
+            "n": 26
+          },
+          "result": "9/26",
+          "pct": "34.6%",
+          "coverage": "26/90",
+          "time": "390.3m",
+          "steps": "950",
+          "tokens_cost": "47 905 351 (4 077₽)",
+          "status_key": "status_partial",
+          "detail": "fork-run-deepseek-harness-gigachat-4-37b-a3-thinking-high.html"
+        },
+        {
+          "kind": "coverage",
+          "harness": "DeepSeek Harness 0.2.2-rc.1",
+          "profile": "thinking: medium (2026-11-27)",
+          "model": "GigaChat 4 37B-A3 (cloud.ru) (thinking: medium)",
+          "subset_key": "subset_our_runs",
+          "subset_args": {
+            "n": 26
+          },
+          "result": "7/26",
+          "pct": "26.9%",
+          "coverage": "26/90",
+          "time": "621.8m",
+          "steps": "1 234",
+          "tokens_cost": "70 089 374 (5 838₽)",
+          "status_key": "status_partial",
+          "detail": "fork-run-deepseek-harness-gigachat-4-37b-a3-thinking-medium.html"
+        },
+        {
+          "kind": "coverage",
+          "harness": "DeepSeek Harness 0.2.2-rc.1",
+          "profile": "thinking: medium (2026-11-26)",
+          "model": "GigaChat 4 708B-A41 (cloud.ru) (thinking: medium)",
+          "subset_key": "subset_our_runs",
+          "subset_args": {
+            "n": 26
+          },
+          "result": "12/26",
+          "pct": "46.2%",
+          "coverage": "26/90",
+          "time": "216.1m",
+          "steps": "937",
+          "tokens_cost": "95 068 122",
+          "status_key": "status_partial",
+          "detail": "fork-run-deepseek-harness-gigachat-4-708b-a41-thinking-medium.html"
         },
         {
           "kind": "coverage",
@@ -3644,6 +3854,24 @@
           "tokens_cost": "191 167 840 (19 616₽)",
           "status_key": "status_partial",
           "detail": "fork-run-pi-gigachat-3-5-reasoning-thinking-low.html"
+        },
+        {
+          "kind": "coverage",
+          "harness": "Pi 🟣 Pi Agent (Docker + Cloud.ru)",
+          "profile": "thinking: medium (2026-11-27)",
+          "model": "GigaChat 4 37B-A3 (cloud.ru) (thinking: medium)",
+          "subset_key": "subset_our_runs",
+          "subset_args": {
+            "n": 26
+          },
+          "result": "5/26",
+          "pct": "19.2%",
+          "coverage": "26/90",
+          "time": "486.8m",
+          "steps": "1 697",
+          "tokens_cost": "181 736 654 (14 711₽)",
+          "status_key": "status_partial",
+          "detail": "fork-run-pi-gigachat-4-37b-a3-thinking-medium.html"
         },
         {
           "kind": "pilot",

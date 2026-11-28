@@ -311,6 +311,172 @@
       ]
     },
     {
+      "id": "deepseek-harness-gigachat-4-37b-a3-thinking-high",
+      "details_url": "fork-run-deepseek-harness-gigachat-4-37b-a3-thinking-high.html",
+      "harness": "DeepSeek Harness",
+      "model": "GigaChat 4 37B-A3",
+      "profile": "thinking: high",
+      "harness_version": "0.2.2-rc.1",
+      "runs": 2,
+      "suites": {
+        "long": {
+          "passed": 0,
+          "total": 6,
+          "measurement": "partial",
+          "duration": {
+            "n": 6,
+            "mean": 2960.2,
+            "median": 1757.6,
+            "max": 7260.8
+          }
+        },
+        "reflect": {
+          "passed": 9,
+          "total": 20,
+          "measurement": "complete",
+          "duration": {
+            "n": 20,
+            "mean": 282.7,
+            "median": 274.6,
+            "max": 687.3
+          }
+        },
+        "feasibility": null,
+        "composite_hard": null
+      },
+      "usage": {
+        "seconds": 23415.1,
+        "steps": 950,
+        "tokens": 47905351,
+        "cost_rub": 4076.9
+      },
+      "wilson": {
+        "long": [
+          0.115,
+          0.275
+        ],
+        "reflect": [
+          0.413,
+          0.503
+        ]
+      },
+      "sources": [
+        "dsh_medium_long_gc4_37b_high_20261126.json",
+        "dsh_medium_reflect_gc4_37b_high_20261126.json"
+      ]
+    },
+    {
+      "id": "deepseek-harness-gigachat-4-37b-a3-thinking-medium",
+      "details_url": "fork-run-deepseek-harness-gigachat-4-37b-a3-thinking-medium.html",
+      "harness": "DeepSeek Harness",
+      "model": "GigaChat 4 37B-A3",
+      "profile": "thinking: medium",
+      "harness_version": "0.2.2-rc.1",
+      "runs": 2,
+      "suites": {
+        "long": {
+          "passed": 0,
+          "total": 6,
+          "measurement": "partial",
+          "duration": {
+            "n": 6,
+            "mean": 5007.8,
+            "median": 4508.8,
+            "max": 7261.7
+          }
+        },
+        "reflect": {
+          "passed": 7,
+          "total": 20,
+          "measurement": "complete",
+          "duration": {
+            "n": 20,
+            "mean": 363.2,
+            "median": 301.4,
+            "max": 1700.5
+          }
+        },
+        "feasibility": null,
+        "composite_hard": null
+      },
+      "usage": {
+        "seconds": 37310.7,
+        "steps": 1234,
+        "tokens": 70089374,
+        "cost_rub": 5838.5
+      },
+      "wilson": {
+        "long": [
+          0.115,
+          0.275
+        ],
+        "reflect": [
+          0.331,
+          0.417
+        ]
+      },
+      "sources": [
+        "dsh_medium_long_gc4_37b_medium_20261127.json",
+        "dsh_medium_reflect_gc4_37b_medium_20261127.json"
+      ]
+    },
+    {
+      "id": "deepseek-harness-gigachat-4-708b-a41-thinking-medium",
+      "details_url": "fork-run-deepseek-harness-gigachat-4-708b-a41-thinking-medium.html",
+      "harness": "DeepSeek Harness",
+      "model": "GigaChat 4 708B-A41",
+      "profile": "thinking: medium",
+      "harness_version": "0.2.2-rc.1",
+      "runs": 3,
+      "suites": {
+        "long": {
+          "passed": 0,
+          "total": 6,
+          "measurement": "partial",
+          "duration": {
+            "n": 12,
+            "mean": 733.0,
+            "median": 221.3,
+            "max": 3162.7
+          }
+        },
+        "reflect": {
+          "passed": 12,
+          "total": 20,
+          "measurement": "complete",
+          "duration": {
+            "n": 20,
+            "mean": 208.4,
+            "median": 169.1,
+            "max": 498.0
+          }
+        },
+        "feasibility": null,
+        "composite_hard": null
+      },
+      "usage": {
+        "seconds": 12963.8,
+        "steps": 937,
+        "tokens": 95068122,
+        "cost_rub": 0.0
+      },
+      "wilson": {
+        "long": [
+          0.115,
+          0.275
+        ],
+        "reflect": [
+          0.54,
+          0.628
+        ]
+      },
+      "sources": [
+        "dsh_medium_long_gc4_708b_medium_20261126.json",
+        "dsh_medium_long_gc4_708b_medium_20261127.json",
+        "dsh_medium_reflect_gc4_708b_medium_20261127.json"
+      ]
+    },
+    {
       "id": "deepseek-harness-kimi-k3-thinking-medium",
       "details_url": "fork-run-deepseek-harness-kimi-k3-thinking-medium.html",
       "harness": "DeepSeek Harness",
@@ -1218,15 +1384,70 @@
         "pi_medium_long_giga35_low_20261107.json",
         "pi_medium_reflect_giga35_low_20261107.json"
       ]
+    },
+    {
+      "id": "pi-gigachat-4-37b-a3-thinking-medium",
+      "details_url": "fork-run-pi-gigachat-4-37b-a3-thinking-medium.html",
+      "harness": "Pi",
+      "model": "GigaChat 4 37B-A3",
+      "profile": "thinking: medium",
+      "harness_version": "🟣 Pi Agent (Docker + Cloud.ru)",
+      "runs": 2,
+      "suites": {
+        "long": {
+          "passed": 0,
+          "total": 6,
+          "measurement": "partial",
+          "duration": {
+            "n": 6,
+            "mean": 3118.9,
+            "median": 2834.1,
+            "max": 5719.9
+          }
+        },
+        "reflect": {
+          "passed": 5,
+          "total": 20,
+          "measurement": "complete",
+          "duration": {
+            "n": 20,
+            "mean": 524.7,
+            "median": 167.8,
+            "max": 1867.9
+          }
+        },
+        "feasibility": null,
+        "composite_hard": null
+      },
+      "usage": {
+        "seconds": 29207.3,
+        "steps": 1697,
+        "tokens": 181736654,
+        "cost_rub": 14711.2
+      },
+      "wilson": {
+        "long": [
+          0.115,
+          0.275
+        ],
+        "reflect": [
+          0.25,
+          0.33
+        ]
+      },
+      "sources": [
+        "pi_medium_long_gc4_37b_medium_20261127.json",
+        "pi_medium_reflect_gc4_37b_medium_20261127.json"
+      ]
     }
   ],
   "duration_by_wave": {
     "long": [
       {
         "label": "Pi (ours)",
-        "n": 66,
-        "mean": 1434.9,
-        "median": 993.0,
+        "n": 96,
+        "mean": 1771.0,
+        "median": 1109.1,
         "max": 7262.0
       },
       {
@@ -1254,9 +1475,9 @@
     "reflect": [
       {
         "label": "Pi (ours)",
-        "n": 220,
-        "mean": 258.1,
-        "median": 136.2,
+        "n": 300,
+        "mean": 281.2,
+        "median": 155.9,
         "max": 2116.6
       },
       {
