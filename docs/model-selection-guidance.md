@@ -39,6 +39,14 @@
   | GPT-6.1-Sol `off` | 49 | **33** | 🔻 обвал на глубине |
 
   Практика: **быстрая итерация → Shot List 52; долгие/сложные многошаговые → Medium-66.**
+- **GigaChat 4 на Medium-66 (392–471), 2026-11-28 — прогон завершён.** Итог по 66: `708B-A41` (dsh, `medium`) **41/66**
+  · `37B-A3` (dsh, `medium`) **27/66** · `37B-A3` (dsh, `high`) **23/66** · `37B-A3` (Pi, `medium`) **18/66**.
+  - **Long-волну НЕ пробивает:** 0/6 у всех конфигураций GigaChat 4 (новые модели выше её берут).
+  - **708B ≫ 37B** (62% против 27–41%): на reflect 60% против 25–45%, на feas 72% против 33–50%.
+  - **Харнесс решает:** 37B-A3 на Pi 18/66 против 27/66 на dsh (reflect 5 против 7).
+  - **`medium` ≈ `high`** у 37B dsh (27 против 23) — reasoning-рычаг на M66 не окупается.
+  - **По ₽/решённую задачу уступает лидерам:** reflect 5–9/20 при 156–297 ₽/решённую против ~18 ₽ у DeepSeek;
+    все ₽ — `est.` (кэш-тариф не опубликован → кэш по входному тарифу, оценка завышена).
 - **Чего в данных нет:** `wave21 (hard-coupled)` не измерен вовсе; long-волна покрыта лишь
   частично (6/20); Light-391 — 3 прогона. Такие клетки помечены `unmeasured`, а не «fail».
 
@@ -48,7 +56,7 @@
 `scripts/build_model_selection.py`. Руками не редактировать — правь данные/скрипт и пересобирай.
 
 <!-- MSEL:BEGIN -->
-Автосинк: 130 строк (вкл. 0/N) · тиры — пер-бакет по ₽/решённую задачу · ✅ — точка на фронте Парето (внутри одного набора)
+Автосинк: 136 строк (вкл. 0/N) · тиры — пер-бакет по ₽/решённую задачу · ✅ — точка на фронте Парето (внутри одного набора)
 
 | Bucket | Harness | Model | Tier | Result | Cost/solved | Basis | Min | Steps | Pareto | Stem |
 | --- | --- | --- | :-: | ---: | ---: | :-: | ---: | ---: | :-: | --- |
@@ -130,13 +138,16 @@
 | Medium · reflect (20) | OpenClaw | DeepSeek-V4.1-Flash (thinking: medium) | Default | 16/20 | 15.15₽ | est. | 69.1 | 399 | — | `oc_medium_reflect_ds41flash_medium_20261108` |
 | Medium · reflect (20) | Pi | Claude Sonnet 4.6 (thinking: off) | Premium | 15/20 | 274.78₽ | est. | 33.4 | 1836 | — | `pi_medium_reflect_sonnet46_off_20261113` |
 | Medium · reflect (20) | Pi | DeepSeek-V4.1-Flash (thinking: n/a) | Default | 11/15 (partial) | 32.75₽ | est. | 137.3 | 1124 | — | `pi_reflect_ds41flash_b_20261106` |
-| Medium · reflect (20) | DeepSeek Harness | GPT-6.1-Sol (thinking: off) | Balanced | 14/20 | 36.12₽ | est. | 48.1 | 297 | — | `dsh_medium_reflect_gpt61sol_off_20261126` |
+| Medium · reflect (20) | DeepSeek Harness | GPT-6.1-Sol (thinking: off) | Default | 14/20 | 36.12₽ | est. | 48.1 | 297 | — | `dsh_medium_reflect_gpt61sol_off_20261126` |
 | Medium · reflect (20) | Pi | Claude Sonnet 4.6 (thinking: medium) | Balanced | 14/20 | 92.34₽ | est. | 97.4 | 1492 | — | `pi_medium_reflect_sonnet46_medium_20261113` |
 | Medium · reflect (20) | Pi | GPT-5.5 (thinking: off) | Balanced | 14/20 | 123.48₽ | est. | 25.9 | 327 | — | `pi_medium_reflect_gpt55_off_20261110` |
 | Medium · reflect (20) | OpenClaw | MiniMax-M3 (thinking: off) | Premium | 13/20 | 263.54₽ | est. | 162.0 | 698 | — | `oc_medium_reflect_minimaxm3_off_20261109` |
 | Medium · reflect (20) | OpenClaw | DeepSeek-V4.1-Flash (thinking: off) | Default | 12/20 | 18.03₽ | est. | 128.5 | 467 | — | `oc_medium_reflect_ds41flash_off_20261108` |
 | Medium · reflect (20) | OpenClaw | GPT-5.5 (thinking: off) | Premium | 12/20 | 320.52₽ | est. | 35.1 | 264 | — | `oc_medium_reflect_gpt55_off_20261110` |
 | Medium · reflect (20) | OpenClaw | MiniMax-M3 (thinking: medium) | Premium | 11/20 | 269.11₽ | est. | 109.4 | 623 | — | `oc_medium_reflect_minimaxm3_medium_20261109` |
+| Medium · reflect (20) | DeepSeek Harness | GigaChat 4 37B-A3 (thinking: high) | Balanced | 9/20 | 156.33₽ | est. | 94.2 | 503 | — | `dsh_medium_reflect_gc4_37b_high_20261126` |
+| Medium · reflect (20) | DeepSeek Harness | GigaChat 4 37B-A3 (thinking: medium) | Balanced | 7/20 | 181.26₽ | est. | 121.1 | 470 | — | `dsh_medium_reflect_gc4_37b_medium_20261127` |
+| Medium · reflect (20) | Pi | GigaChat 4 37B-A3 (thinking: medium) | Premium | 5/20 | 297.09₽ | est. | 174.9 | 409 | — | `pi_medium_reflect_gc4_37b_medium_20261127` |
 | Medium · reflect (20) | Pi | GigaChat 3.5 Reasoning (thinking: low) | Premium | 2/20 | 1 632.19₽ | est. | 210.9 | 2176 | — | `pi_medium_reflect_giga35_low_20261107` |
 | Medium · reflect (20) | OpenClaw | GigaChat 3.5-432B-A28B (thinking: off) | н/д | 0/20 | н/д | est. | 84.6 | 935 | — | `oc_medium_reflect_giga35base_off_20261113` |
 | Medium · reflect (20) | OpenClaw | GigaChat 3.5-432B-A28B (thinking: ultra) | н/д | 0/20 | н/д | est. | 20.1 | 259 | — | `oc_medium_reflect_giga35base_ultra_20261114` |
@@ -152,6 +163,8 @@
 | Medium · long (6/20) | OpenClaw | GPT-5.5 (thinking: off) | Premium | 1/6 (partial) | 12 926.41₽ | est. | 43.2 | 209 | — | `oc_medium_long_gpt55_off_20261110` |
 | Medium · long (6/20) | Pi | GPT-5.5 (thinking: off) | Premium | 1/6 (partial) | 16 102.59₽ | est. | 47.6 | 426 | — | `pi_medium_long_gpt55_off_20261110` |
 | Medium · long (6/20) | Pi | Claude Sonnet 4.6 (thinking: off) | Premium | 1/6 (partial) | 55 280.97₽ | est. | 119.4 | 2718 | — | `pi_medium_long_sonnet46_off_20261113` |
+| Medium · long (6/20) | DeepSeek Harness | GigaChat 4 37B-A3 (thinking: high) | н/д | 0/6 (partial) | н/д | est. | 296.0 | 447 | — | `dsh_medium_long_gc4_37b_high_20261126` |
+| Medium · long (6/20) | DeepSeek Harness | GigaChat 4 37B-A3 (thinking: medium) | н/д | 0/6 (partial) | н/д | est. | 500.8 | 764 | — | `dsh_medium_long_gc4_37b_medium_20261127` |
 | Medium · long (6/20) | OpenClaw | — | н/д | 0/6 (partial) | н/д | est. | 40.3 | 326 | — | `oc_m66-plain-long_20261113` |
 | Medium · long (6/20) | OpenClaw | — | н/д | 0/6 (partial) | н/д | est. | 22.0 | 173 | — | `oc_m66-ultra-long_20261114` |
 | Medium · long (6/20) | OpenClaw | DeepSeek-V4.1-Flash (thinking: off) | н/д | 0/2 (partial) | н/д | est. | 45.6 | 4 | — | `oc_medium_long_ds41flash_off_20261108` |
@@ -160,6 +173,7 @@
 | Medium · long (6/20) | OpenClaw | MiniMax-M3 (thinking: medium) | н/д | 0/6 (partial) | н/д | est. | 154.9 | 284 | — | `oc_medium_long_minimaxm3_medium_20261109` |
 | Medium · long (6/20) | OpenClaw | MiniMax-M3 (thinking: off) | н/д | 0/6 (partial) | н/д | est. | 363.2 | 276 | — | `oc_medium_long_minimaxm3_off_20261109` |
 | Medium · long (6/20) | Pi | DeepSeek-V4.1-Flash (thinking: n/a) | н/д | 0/3 (partial) | н/д | est. | 288.7 | 1650 | — | `pi_long_ds41flash_20261106` |
+| Medium · long (6/20) | Pi | GigaChat 4 37B-A3 (thinking: medium) | н/д | 0/6 (partial) | н/д | est. | 311.9 | 1288 | — | `pi_medium_long_gc4_37b_medium_20261127` |
 | Medium · long (6/20) | Pi | GigaChat 3.5 Reasoning (thinking: low) | н/д | 0/6 (partial) | н/д | est. | 62.2 | 1419 | — | `pi_medium_long_giga35_low_20261107` |
 | Medium · long (6/20) | Pi | GigaChat 3 Pro (thinking: n/a) | н/д | 0/6 (partial) | н/д | est. | 23.5 | 1020 | — | `pi_medium_long_gigachat3pro_20261109` |
 | Medium · long (6/20) | Pi | Claude Sonnet 4.6 (thinking: medium) | н/д | 0/6 (partial) | н/д | est. | 103.2 | 1004 | — | `pi_medium_long_sonnet46_medium_20261113` |

@@ -57,6 +57,8 @@ MODEL_TOKENS: tuple[tuple[str, str], ...] = (
     ("ds41flash",    "DeepSeek-V4.1-Flash"),
     ("gpt55",        "GPT-5.5"),
     ("gigachat3pro", "GigaChat 3 Pro"),
+    ("gc4_708b",     "GigaChat 4 708B-A41"),
+    ("gc4_37b",      "GigaChat 4 37B-A3"),
     ("minimaxm3",    "MiniMax-M3"),
     ("giga35base",   "GigaChat 3.5-432B-A28B"),
     ("giga35",       "GigaChat 3.5 Reasoning"),
