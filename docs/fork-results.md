@@ -33,7 +33,7 @@ Upstream-методика и upstream-строки — в [`../README.md`](../RE
 > [`docs/reconciliation-2026-11-15.md`](reconciliation-2026-11-15.md)).
 
 <!-- FORK:RESULTS:BEGIN -->
-Автосинк: 142 прогонов
+Автосинк: 151 прогонов
 
 | Harness | Suite | Profile | Model | Result | % | Time | Steps | Tokens (cost) |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -49,7 +49,12 @@ Upstream-методика и upstream-строки — в [`../README.md`](../RE
 | DeepSeek Harness | Shot List (52) | thinking: max | Gemini-3.8-Flash (thinking: max) | 52/52 | 100.0% | 142.0m | 1 046 | 30 152 903 (1 051₽) |
 | DeepSeek Harness | Shot List (52) | thinking: medium | Gemini-3.8-Flash (thinking: medium) | 52/52 | 100.0% | 119.5m | 764 | 15 087 535 (666₽) |
 | DeepSeek Harness | Shot List (52) | thinking: off | Gemini-3.8-Flash (thinking: off) | 52/52 | 100.0% | 49.1m | 469 | 3 296 914 (220₽) |
+| DeepSeek Harness | Shot List (52) | thinking: max | GigaChat 4 37B-A3 (thinking: max) | 47/52 | 90.4% | 27.4m | 389 | 3 996 311 (359₽) |
+| DeepSeek Harness | Shot List (52) | thinking: medium | GigaChat 4 37B-A3 (thinking: medium) | 46/52 | 88.5% | 27.3m | 400 | 4 240 257 (381₽) |
+| DeepSeek Harness | Shot List (52) | thinking: off | GigaChat 4 37B-A3 (thinking: off) | 47/52 | 90.4% | 33.9m | 419 | 6 986 186 (602₽) |
 | DeepSeek Harness | Shot List (52) | — | GigaChat 4 708B-A41 | 50/52 | 96.2% | 51.7m | 485 | 3 957 560 (0₽) |
+| DeepSeek Harness | Shot List (52) | thinking: high | GigaChat 4 708B-A41 (thinking: high) | 51/52 | 98.1% | 36.0m | 494 | 4 158 522 (0₽) |
+| DeepSeek Harness | Shot List (52) | thinking: off | GigaChat 4 708B-A41 (thinking: off) | 51/52 | 98.1% | 31.4m | 409 | 2 906 998 (0₽) |
 | DeepSeek Harness | Shot List (52) | thinking: max | Kimi-K3 (thinking: max) | 52/52 | 100.0% | 43.4m | 251 | 1 668 265 (423₽) |
 | DeepSeek Harness | Shot List (52) | thinking: medium | Kimi-K3 (thinking: medium) | 52/52 | 100.0% | 27.0m | 211 | 1 275 039 (287₽) |
 | DeepSeek Harness | Shot List (52) | thinking: off | Kimi-K3 (thinking: off) | 50/52 | 96.2% | 39.4m | 235 | 1 555 801 (398₽) |
@@ -94,6 +99,8 @@ Upstream-методика и upstream-строки — в [`../README.md`](../RE
 | OpenClaw | Shot List (52) | thinking: off | Gemini-3.8-Flash (thinking: off) | 52/52 | 100.0% | 54.8m | 472 | 9 000 184 (402₽) |
 | OpenClaw | Shot List (52) | thinking: off | GigaChat 3.5-432B-A28B (thinking: off) | 25/52 | 48.1% | 48.1m | 429 | 6 585 042 (208₽) |
 | OpenClaw | Shot List (52) | thinking: ultra | GigaChat 3.5-432B-A28B (thinking: ultra) | 20/52 | 38.5% | 49.5m | 473 | 8 819 332 (39₽) |
+| OpenClaw | Shot List (52) | thinking: medium | GigaChat 4 37B-A3 (thinking: medium) | 40/52 | 76.9% | 29.9m | 389 | 4 613 029 (389₽) |
+| OpenClaw | Shot List (52) | thinking: medium | GigaChat 4 708B-A41 (thinking: medium) | 50/52 | 96.2% | 40.9m | 300 | 3 343 984 (0₽) |
 | OpenClaw | Shot List (52) | thinking: medium | Kimi-K3 (thinking: medium) | 52/52 | 100.0% | 45.6m | 219 | 2 340 020 (581₽) |
 | OpenClaw | Shot List (52) | thinking: medium | MiniMax-M3 (thinking: medium) | 47/52 | 90.4% | 306.9m | 328 | 4 052 449 (1 119₽) |
 | OpenClaw | Shot List (52) | thinking: off | MiniMax-M3 (thinking: off) | 48/52 | 92.3% | 295.4m | 312 | 3 650 102 (972₽) |
@@ -154,6 +161,8 @@ Upstream-методика и upstream-строки — в [`../README.md`](../RE
 | Pi | Shot List (52) | thinking: high | GigaChat 3.5 Reasoning (thinking: high) | 34/52 | 65.4% | 33.8m | 1 160 | 3 796 473 (436₽) |
 | Pi | Shot List (52) | thinking: low | GigaChat 3.5 Reasoning (thinking: low) | 35/52 | 67.3% | 15.8m | 1 116 | 3 041 748 (352₽) |
 | Pi | Shot List (52) | thinking: medium | GigaChat 3.5 Reasoning (thinking: medium) | 34/52 | 65.4% | 19.2m | 1 176 | 2 974 629 (354₽) |
+| Pi | Shot List (52) | thinking: medium | GigaChat 4 37B-A3 (thinking: medium) | 44/52 | 84.6% | 12.8m | 407 | 3 912 485 (353₽) |
+| Pi | Shot List (52) | thinking: medium | GigaChat 4 708B-A41 (thinking: medium) | 50/52 | 96.2% | 30.8m | 423 | 1 871 332 (0₽) |
 | Pi | Shot List (52) | thinking: max | Kimi-K3 (thinking: max) | 51/52 | 98.1% | 32.7m | 223 | 522 344 (213₽) |
 | Pi | Shot List (52) | thinking: medium | Kimi-K3 (thinking: medium) | 51/52 | 98.1% | 38.0m | 225 | 551 804 (236₽) |
 | Pi | Shot List (52) | thinking: off | Kimi-K3 (thinking: off) | 51/52 | 98.1% | 40.9m | 239 | 614 257 (259₽) |

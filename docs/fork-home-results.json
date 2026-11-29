@@ -164,6 +164,34 @@
         },
         {
           "harness": "DeepSeek Harness 0.2.2-rc.1",
+          "profile": "thinking: high (2026-11-29)",
+          "model": "GigaChat 4 708B-A41 (cloud.ru) (thinking: high)",
+          "result": "51/52",
+          "pct": "98.1%",
+          "time": "36.0m",
+          "steps": "494",
+          "tokens_cost": "4 158 522",
+          "version": "0.16.0",
+          "source": "ours",
+          "waves": null,
+          "detail": "fork-detail-dsh_shotlist_gc4_708b_high_20261129.html"
+        },
+        {
+          "harness": "DeepSeek Harness 0.2.2-rc.1",
+          "profile": "thinking: off (2026-11-28)",
+          "model": "GigaChat 4 708B-A41 (cloud.ru) (thinking: off)",
+          "result": "51/52",
+          "pct": "98.1%",
+          "time": "31.4m",
+          "steps": "409",
+          "tokens_cost": "2 906 998",
+          "version": "0.16.0",
+          "source": "ours",
+          "waves": null,
+          "detail": "fork-detail-dsh_shotlist_gc4_708b_off_20261128.html"
+        },
+        {
+          "harness": "DeepSeek Harness 0.2.2-rc.1",
           "profile": "thinking: max (2026-11-20)",
           "model": "GLM-5.3-FlashX (cloud.ru) (thinking: max)",
           "result": "51/52",
@@ -374,6 +402,20 @@
         },
         {
           "harness": "OpenClaw 2026.11.2 (b556fdf)",
+          "profile": "thinking: medium (2026-11-29)",
+          "model": "GigaChat 4 708B-A41 (cloud.ru) (thinking: medium)",
+          "result": "50/52",
+          "pct": "96.2%",
+          "time": "40.9m",
+          "steps": "300",
+          "tokens_cost": "3 343 984",
+          "version": "0.16.0",
+          "source": "ours",
+          "waves": null,
+          "detail": "fork-detail-oc_shotlist_gc4_708b_medium_20261129.html"
+        },
+        {
+          "harness": "OpenClaw 2026.11.2 (b556fdf)",
           "profile": "thinking: high (2026-11-10)",
           "model": "GPT-5.5 (cloud.ru) (thinking: high)",
           "result": "50/52",
@@ -399,6 +441,20 @@
           "source": "ours",
           "waves": null,
           "detail": "fork-detail-oc_shotlist_gpt61sol_off_20261120.html"
+        },
+        {
+          "harness": "Pi 🟣 Pi Agent (Docker + Cloud.ru)",
+          "profile": "thinking: medium (2026-11-29)",
+          "model": "GigaChat 4 708B-A41 (cloud.ru) (thinking: medium)",
+          "result": "50/52",
+          "pct": "96.2%",
+          "time": "30.8m",
+          "steps": "423",
+          "tokens_cost": "1 871 332",
+          "version": "0.16.0",
+          "source": "ours",
+          "waves": null,
+          "detail": "fork-detail-pi_shotlist_gc4_708b_medium_20261129.html"
         },
         {
           "harness": "Pi 🟣 Pi Agent (Docker + Cloud.ru)",
@@ -667,6 +723,34 @@
           "detail": "fork-detail-pi_shotlist_opus55_20261114.html"
         },
         {
+          "harness": "DeepSeek Harness 0.2.2-rc.1",
+          "profile": "thinking: max (2026-11-28)",
+          "model": "GigaChat 4 37B-A3 (cloud.ru) (thinking: max)",
+          "result": "47/52",
+          "pct": "90.4%",
+          "time": "27.4m",
+          "steps": "389",
+          "tokens_cost": "3 996 311 (359₽)",
+          "version": "0.16.0",
+          "source": "ours",
+          "waves": null,
+          "detail": "fork-detail-dsh_shotlist_gc4_37b_max_20261128.html"
+        },
+        {
+          "harness": "DeepSeek Harness 0.2.2-rc.1",
+          "profile": "thinking: off (2026-11-28)",
+          "model": "GigaChat 4 37B-A3 (cloud.ru) (thinking: off)",
+          "result": "47/52",
+          "pct": "90.4%",
+          "time": "33.9m",
+          "steps": "419",
+          "tokens_cost": "6 986 186 (602₽)",
+          "version": "0.16.0",
+          "source": "ours",
+          "waves": null,
+          "detail": "fork-detail-dsh_shotlist_gc4_37b_off_20261128.html"
+        },
+        {
           "harness": "OpenClaw 2026.11.2 (b556fdf)",
           "profile": "thinking: medium (2026-11-09)",
           "model": "MiniMax-M3 (cloud.ru) (thinking: medium)",
@@ -707,6 +791,20 @@
           "source": "ours",
           "waves": null,
           "detail": "fork-detail-pi_shotlist_fable51_20261114.html"
+        },
+        {
+          "harness": "DeepSeek Harness 0.2.2-rc.1",
+          "profile": "thinking: medium (2026-11-28)",
+          "model": "GigaChat 4 37B-A3 (cloud.ru) (thinking: medium)",
+          "result": "46/52",
+          "pct": "88.5%",
+          "time": "27.3m",
+          "steps": "400",
+          "tokens_cost": "4 240 257 (381₽)",
+          "version": "0.16.0",
+          "source": "ours",
+          "waves": null,
+          "detail": "fork-detail-dsh_shotlist_gc4_37b_medium_20261128.html"
         },
         {
           "harness": "Hermes",
@@ -821,6 +919,20 @@
           "detail": "fork-detail-oc_shotlist_glm53.html"
         },
         {
+          "harness": "Pi 🟣 Pi Agent (Docker + Cloud.ru)",
+          "profile": "thinking: medium (2026-11-29)",
+          "model": "GigaChat 4 37B-A3 (cloud.ru) (thinking: medium)",
+          "result": "44/52",
+          "pct": "84.6%",
+          "time": "12.8m",
+          "steps": "407",
+          "tokens_cost": "3 912 485 (353₽)",
+          "version": "0.16.0",
+          "source": "ours",
+          "waves": null,
+          "detail": "fork-detail-pi_shotlist_gc4_37b_medium_20261129.html"
+        },
+        {
           "harness": "DeepSeek Harness 0.2.2-rc.1",
           "profile": "thinking: low (2026-11-20)",
           "model": "GLM-5.3-FlashX (cloud.ru) (thinking: low)",
@@ -847,6 +959,20 @@
           "source": "ours",
           "waves": null,
           "detail": "fork-detail-pi_shotlist_qwen36.html"
+        },
+        {
+          "harness": "OpenClaw 2026.11.2 (b556fdf)",
+          "profile": "thinking: medium (2026-11-29)",
+          "model": "GigaChat 4 37B-A3 (cloud.ru) (thinking: medium)",
+          "result": "40/52",
+          "pct": "76.9%",
+          "time": "29.9m",
+          "steps": "389",
+          "tokens_cost": "4 613 029 (389₽)",
+          "version": "0.16.0",
+          "source": "ours",
+          "waves": null,
+          "detail": "fork-detail-oc_shotlist_gc4_37b_medium_20261129.html"
         },
         {
           "harness": "OpenClaw",

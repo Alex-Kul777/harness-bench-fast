@@ -56,7 +56,7 @@
 `scripts/build_model_selection.py`. Руками не редактировать — правь данные/скрипт и пересобирай.
 
 <!-- MSEL:BEGIN -->
-Автосинк: 136 строк (вкл. 0/N) · тиры — пер-бакет по ₽/решённую задачу · ✅ — точка на фронте Парето (внутри одного набора)
+Автосинк: 141 строк (вкл. 0/N) · тиры — пер-бакет по ₽/решённую задачу · ✅ — точка на фронте Парето (внутри одного набора)
 
 | Bucket | Harness | Model | Tier | Result | Cost/solved | Basis | Min | Steps | Pareto | Stem |
 | --- | --- | --- | :-: | ---: | ---: | :-: | ---: | ---: | :-: | --- |
@@ -70,7 +70,7 @@
 | Shot List (52) | OpenClaw | Gemini-3.8-Flash (thinking: off) | Balanced | 52/52 | 7.73₽ | est. | 54.8 | 472 | — | `oc_shotlist_gem38flash_off_20261120` |
 | Shot List (52) | DeepSeek Harness | Kimi-K3 (thinking: max) | Balanced | 52/52 | 8.14₽ | est. | 43.4 | 251 | — | `dsh_shotlist_kimik3_max_20261120` |
 | Shot List (52) | OpenClaw | Kimi-K3 (thinking: medium) | Balanced | 52/52 | 11.18₽ | est. | 45.6 | 219 | — | `oc_shotlist_kimik3_medium_20261120` |
-| Shot List (52) | DeepSeek Harness | Gemini-3.8-Flash (thinking: medium) | Balanced | 52/52 | 12.81₽ | est. | 119.5 | 764 | — | `dsh_shotlist_gem38flash_medium_20261120` |
+| Shot List (52) | DeepSeek Harness | Gemini-3.8-Flash (thinking: medium) | Premium | 52/52 | 12.81₽ | est. | 119.5 | 764 | — | `dsh_shotlist_gem38flash_medium_20261120` |
 | Shot List (52) | DeepSeek Harness | Gemini-3.8-Flash (thinking: max) | Premium | 52/52 | 20.22₽ | est. | 142.0 | 1046 | — | `dsh_shotlist_gem38flash_max_20261120` |
 | Shot List (52) | DeepSeek Harness | DeepSeek-V4.1-Flash (thinking: medium) | Default | 51/52 | 0.88₽ | est. | 22.4 | 269 | — | `dsh_shotlist_ds41flash_medium_20261117` |
 | Shot List (52) | OpenClaw | DeepSeek-V4.1-Flash (thinking: high) | Default | 51/52 | 1.06₽ | est. | 40.3 | 244 | — | `oc_shotlist_ds41flash_high_20261107` |
@@ -95,7 +95,7 @@
 | Shot List (52) | OpenClaw | GPT-5.5 (thinking: high) | Premium | 50/52 | 58.07₽ | est. | 37.0 | 334 | — | `oc_shotlist_gpt55_high_20261110` |
 | Shot List (52) | Pi | DeepSeek-V4.1-Flash (thinking: n/a) | Default | 49/52 | 0.85₽ | est. | 21.3 | 330 | — | `pi_shotlist_ds41flash` |
 | Shot List (52) | OpenClaw | GLM-5.3-FlashX (thinking: high) | Default | 49/52 | 1.55₽ | est. | 44.3 | 244 | — | `oc_shotlist_glm53flashx_high_20261120` |
-| Shot List (52) | Pi | GLM-5.3 (thinking: n/a) | Balanced | 49/52 | 4.51₽ | est. | 64.9 | 349 | — | `pi_shotlist_glm53` |
+| Shot List (52) | Pi | GLM-5.3 (thinking: n/a) | Default | 49/52 | 4.51₽ | est. | 64.9 | 349 | — | `pi_shotlist_glm53` |
 | Shot List (52) | Hermes | DeepSeek-V4.1-Flash (thinking: off) | Balanced | 49/52 | 5.90₽ | est. | 22.0 | 221 | — | `hermes_shotlist_ds41flash_off_20261111` |
 | Shot List (52) | DeepSeek Harness | GPT-6.1-Sol (thinking: off) | Balanced | 49/52 | 7.53₽ | est. | 44.6 | 333 | — | `dsh_shotlist_gpt61sol_off_20261120` |
 | Shot List (52) | Pi | GLM-5.2 (thinking: off) | Balanced | 49/52 | 7.69₽ | est. | 102.8 | 388 | — | `pi_shotlist_glm52_thinking_off` |
@@ -107,18 +107,23 @@
 | Shot List (52) | Pi | Claude Opus 5.5 (thinking: n/a) | Balanced | 48/52 | 11.59₽ | billing | 13.3 | 720 | — | `pi_shotlist_opus55_20261114` |
 | Shot List (52) | DeepSeek Harness | GPT-6.1-Sol (thinking: max) | Premium | 48/52 | 13.03₽ | est. | 106.6 | 447 | — | `dsh_shotlist_gpt61sol_max_20261120` |
 | Shot List (52) | OpenClaw | MiniMax-M3 (thinking: off) | Premium | 48/52 | 20.25₽ | est. | 295.4 | 312 | — | `oc_shotlist_minimaxm3_off_20261109` |
+| Shot List (52) | DeepSeek Harness | GigaChat 4 37B-A3 (thinking: max) | Balanced | 47/52 | 7.63₽ | est. | 27.4 | 389 | — | `dsh_shotlist_gc4_37b_max_20261128` |
+| Shot List (52) | DeepSeek Harness | GigaChat 4 37B-A3 (thinking: off) | Premium | 47/52 | 12.82₽ | est. | 33.9 | 419 | — | `dsh_shotlist_gc4_37b_off_20261128` |
 | Shot List (52) | OpenClaw | MiniMax-M3 (thinking: medium) | Premium | 47/52 | 23.81₽ | est. | 306.9 | 328 | — | `oc_shotlist_minimaxm3_medium_20261109` |
 | Shot List (52) | OpenClaw | GLM-5.2 (thinking: off) | Premium | 47/52 | 27.69₽ | est. | 231.9 | 247 | — | `oc_shotlist_thinking_off` |
 | Shot List (52) | Pi | Claude Fable 5.1 (thinking: n/a) | Premium | 47/52 | 31.60₽ | billing | 19.6 | 752 | — | `pi_shotlist_fable51_20261114` |
 | Shot List (52) | Pi | GLM-5.3-FlashX (thinking: high) | Default | 46/52 | 0.53₽ | est. | 12.2 | 262 | — | `pi_shotlist_glm53flashx_high_20261119` |
+| Shot List (52) | DeepSeek Harness | GigaChat 4 37B-A3 (thinking: medium) | Balanced | 46/52 | 8.27₽ | est. | 27.3 | 400 | — | `dsh_shotlist_gc4_37b_medium_20261128` |
 | Shot List (52) | OpenClaw | MiniMax-M3 (thinking: ultra) | Premium | 46/52 | 23.22₽ | est. | 52.1 | 305 | — | `oc_shotlist_minimaxm3_ultra_20261109` |
 | Shot List (52) | Pi | Claude Fable 5 (thinking: n/a) | Premium | 46/52 | 27.46₽ | billing | 13.9 | 712 | — | `pi_shotlist_fable5_20261114` |
 | Shot List (52) | Hermes | GLM-5.2 (thinking: off) | Premium | 46/52 | 32.80₽ | est. | 68.5 | н/д | — | `hermes_shotlist_thinking_off` |
 | Shot List (52) | DeepSeek Harness | GLM-5.3-FlashX (thinking: high) | Default | 44/52 | 0.71₽ | est. | 14.3 | 205 | — | `dsh_shotlist_glm53flashx_high_20261120` |
 | Shot List (52) | OpenClaw | GLM-5.3 (thinking: n/a) | Default | 44/52 | 2.84₽ | est. | 46.1 | 148 | — | `oc_shotlist_glm53` |
 | Shot List (52) | DeepSeek Harness | GPT-6.1-Sol (thinking: medium) | Balanced | 44/52 | 7.58₽ | est. | 121.4 | 360 | — | `dsh_shotlist_gpt61sol_medium_20261120` |
+| Shot List (52) | Pi | GigaChat 4 37B-A3 (thinking: medium) | Balanced | 44/52 | 8.03₽ | est. | 12.8 | 407 | — | `pi_shotlist_gc4_37b_medium_20261129` |
 | Shot List (52) | DeepSeek Harness | GLM-5.3-FlashX (thinking: low) | Default | 43/52 | 0.74₽ | est. | 17.1 | 217 | — | `dsh_shotlist_glm53flashx_low_20261120` |
 | Shot List (52) | Pi | Qwen3.6-35B-A3B (thinking: n/a) | Balanced | 42/52 | 7.13₽ | est. | 18.5 | 327 | — | `pi_shotlist_qwen36` |
+| Shot List (52) | OpenClaw | GigaChat 4 37B-A3 (thinking: medium) | Balanced | 40/52 | 9.71₽ | est. | 29.9 | 389 | — | `oc_shotlist_gc4_37b_medium_20261129` |
 | Shot List (52) | OpenClaw | Qwen3.6-35B-A3B (thinking: n/a) | Premium | 40/52 | 51.97₽ | est. | 195.2 | 328 | — | `oc_shotlist_qwen36` |
 | Shot List (52) | Hermes | Qwen3.6-35B-A3B (thinking: n/a) | Premium | 36/52 | 42.90₽ | est. | 38.6 | 301 | — | `hermes_shotlist_qwen36` |
 | Shot List (52) | Pi | GigaChat 3.5 Reasoning (thinking: low) | Balanced | 35/52 | 10.05₽ | est. | 15.8 | 1116 | — | `pi_shotlist_giga35_reasoning_low_20261107` |
