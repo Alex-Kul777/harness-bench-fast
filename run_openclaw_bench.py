@@ -304,6 +304,15 @@ def run_one_task(
             # Non-breaking: the provider config still governs if it ignores env.
             run_env["CLOUD_RU_API_KEY"] = CLOUD_RU_API_KEY
             run_env["CLOUD_RU_BENCH_API_KEY"] = CLOUD_RU_API_KEY
+        # Isolated `agent exec --config` resolves store-based provider keys (e.g.
+        # zai/GLM-5.4) through the gateway secret plan. That requires gateway
+        # auth, so forward the gateway token to the subprocess when available.
+        if not run_env.get("OPENCLAW_GATEWAY_TOKEN"):
+            gw_token = os.environ.get("OPENCLAW_AUTH_TOKEN") or os.environ.get(
+                "OPENCLAW_GATEWAY_PASSWORD"
+            )
+            if gw_token:
+                run_env["OPENCLAW_GATEWAY_TOKEN"] = gw_token
 
         agent_error = None
         result = None
