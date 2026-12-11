@@ -123,7 +123,7 @@
         {
           "harness": "OpenClaw 2026.12.8 (d62c572)",
           "profile": "thinking: ultra (2026-12-11)",
-          "model": "GLM-5.4 (cloud.ru) (thinking: ultra)",
+          "model": "GLM-5.4 (z.ai) (thinking: ultra)",
           "result": "52/52",
           "pct": "100.0%",
           "time": "77.2m",
@@ -235,7 +235,7 @@
         {
           "harness": "OpenClaw 2026.12.8 (d62c572)",
           "profile": "thinking: on (2026-12-11)",
-          "model": "GLM-5.4 (cloud.ru) (thinking: on)",
+          "model": "GLM-5.4 (z.ai) (thinking: on)",
           "result": "51/52",
           "pct": "98.1%",
           "time": "98.6m",
@@ -711,7 +711,7 @@
         {
           "harness": "OpenClaw 2026.12.8 (d62c572)",
           "profile": "thinking: off (2026-12-11)",
-          "model": "GLM-5.4 (cloud.ru) (thinking: off)",
+          "model": "GLM-5.4 (z.ai) (thinking: off)",
           "result": "48/52",
           "pct": "92.3%",
           "time": "34.2m",
