@@ -31,7 +31,7 @@ Do not edit by hand — change the script/JSON and rebuild.
 > provider's actual billing**: their ₽ column is the billed amount, not a tariff estimate.
 
 <!-- FORK:RESULTS:BEGIN -->
-Auto-sync: 154 runs
+Auto-sync: 155 runs
 
 | Harness | Suite | Profile | Model | Result | % | Time | Steps | Tokens (cost) |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -41,6 +41,7 @@ Auto-sync: 154 runs
 | DeepSeek Harness | Shot List (52) | thinking: high | GLM-5.3-FlashX (thinking: high) | 44/52 | 84.6% | 14.3m | 205 | 1 216 084 (31₽) |
 | DeepSeek Harness | Shot List (52) | thinking: low | GLM-5.3-FlashX (thinking: low) | 43/52 | 82.7% | 17.1m | 217 | 1 305 013 (32₽) |
 | DeepSeek Harness | Shot List (52) | thinking: max | GLM-5.3-FlashX (thinking: max) | 51/52 | 98.1% | 23.2m | 281 | 2 070 362 (66₽) |
+| DeepSeek Harness | Shot List (52) | thinking: off | GLM-5.4 (thinking: off) | 50/52 | 96.2% | 15.3m | 216 | 2 452 575 (115₽) |
 | DeepSeek Harness | Shot List (52) | thinking: max | GPT-6.1-Sol (thinking: max) | 48/52 | 92.3% | 106.6m | 447 | 2 525 980 (625₽) |
 | DeepSeek Harness | Shot List (52) | thinking: medium | GPT-6.1-Sol (thinking: medium) | 44/52 | 84.6% | 121.4m | 360 | 1 801 431 (333₽) |
 | DeepSeek Harness | Shot List (52) | thinking: off | GPT-6.1-Sol (thinking: off) | 49/52 | 94.2% | 44.6m | 333 | 1 669 883 (369₽) |

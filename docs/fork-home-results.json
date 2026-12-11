@@ -388,6 +388,20 @@
         },
         {
           "harness": "DeepSeek Harness 0.2.2-rc.1",
+          "profile": "thinking: off (2026-12-11)",
+          "model": "GLM-5.4 (z.ai) (thinking: off)",
+          "result": "50/52",
+          "pct": "96.2%",
+          "time": "15.3m",
+          "steps": "216",
+          "tokens_cost": "2 452 575 (115₽)",
+          "version": "0.16.0",
+          "source": "ours",
+          "waves": null,
+          "detail": "fork-detail-dsh_shotlist_glm54_off_20261211.html"
+        },
+        {
+          "harness": "DeepSeek Harness 0.2.2-rc.1",
           "profile": "thinking: off (2026-11-20)",
           "model": "Kimi-K3 (cloud.ru) (thinking: off)",
           "result": "50/52",
