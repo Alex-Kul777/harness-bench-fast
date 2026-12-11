@@ -499,6 +499,79 @@
             }
           }
         ]
+      },
+      "zai": {
+        "baseUrl": "https://api.z.ai/api/coding/paas/v4",
+        "apiKey": {
+          "source": "store",
+          "provider": "default",
+          "id": "ZAI_API_KEY"
+        },
+        "api": "openai-completions",
+        "timeoutSeconds": 600,
+        "models": [
+          {
+            "id": "glm-5.3-flash",
+            "name": "GLM-5.3-Flash",
+            "api": "openai-completions",
+            "reasoning": false,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 1000000,
+            "maxTokens": 131072,
+            "compat": {
+              "supportsDeveloperRole": false
+            }
+          },
+          {
+            "id": "glm-5.3",
+            "name": "GLM-5.3",
+            "api": "openai-completions",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 1000000,
+            "maxTokens": 131072,
+            "compat": {
+              "supportsDeveloperRole": false
+            }
+          },
+          {
+            "id": "glm-5.4",
+            "name": "GLM-5.4",
+            "api": "openai-completions",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 1.4,
+              "output": 4.4,
+              "cacheRead": 0.26,
+              "cacheWrite": 0
+            },
+            "contextWindow": 1048576,
+            "maxTokens": 131072,
+            "compat": {
+              "supportsDeveloperRole": false
+            }
+          }
+        ]
       }
     }
   },
@@ -525,6 +598,11 @@
           "maxRetries": 3
         },
         "notifyUser": true
+      },
+      "modelPolicy": {
+        "allow": [
+          "zai/glm-5.4"
+        ]
       }
     }
   }
