@@ -62,6 +62,9 @@ DSH_HOME = os.environ.get("DSH_HOME", "/tmp/dsh-home-bench")
 
 # Cloud.ru Foundation Models API — provider route injected via the patch file.
 CLOUD_RU_BASE_URL = "https://foundation-models.api.cloud.ru/v1/"
+# z.ai Coding API — alternate provider route for models Cloud.ru does not host
+# (e.g. glm-5.4). Selected when --model is prefixed with ``zai/``.
+ZAI_BASE_URL = "https://api.z.ai/api/coding/paas/v4"
 # Dedicated benchmark credential. Priority: CLOUD_RU_BENCH_API_KEY ->
 # CLOUD_RU_KAP_HERMES (env, then ~/.hermes/.env) -> production CLOUD_RU_API_KEY.
 # It feeds DSH_BENCH_API_KEY (referenced by the patch's ``apiKeyEnv``); the
@@ -112,6 +115,33 @@ def _bare_model_id(model: str) -> str:
     return model
 
 
+def _provider_route(model: str) -> tuple[str, str, str, str]:
+    """Resolve (provider_id, base_url, api_key_env, bare_model) for *model*.
+
+    ``zai/`` prefixed runs route to the z.ai Coding API (for models Cloud.ru
+    does not host, e.g. glm-5.4); everything else routes to Cloud.ru.
+    """
+    if model.startswith("zai/"):
+        return "zai", ZAI_BASE_URL, "DSH_ZAI_API_KEY", model[len("zai/"):]
+    return "cloudru", CLOUD_RU_BASE_URL, "DSH_BENCH_API_KEY", _bare_model_id(model)
+
+
+def _read_dotenv_key(name: str) -> str | None:
+    """Read ``NAME=value`` from $HERMES_ENV or ~/.hermes/.env (no import side effects)."""
+    for p in (os.environ.get("HERMES_ENV"), os.path.expanduser("~/.hermes/.env")):
+        if not p:
+            continue
+        try:
+            with open(p, encoding="utf-8") as fh:
+                for line in fh:
+                    line = line.strip()
+                    if line.startswith(name + "="):
+                        return line.split("=", 1)[1].strip().strip('"').strip("'")
+        except OSError:
+            continue
+    return None
+
+
 def _patch_reasoning_level(thinking) -> str:
     """Map a ``--thinking`` level to the dsh provider ``reasoning`` value.
 
@@ -160,16 +190,16 @@ def build_provider_patch(model: str, thinking=None) -> str:
     levels) and ``compat.supportsDeveloperRole: false`` (Cloud.ru rejects the
     OpenAI ``developer`` role — it only accepts user/tool/system/assistant).
     """
-    bare = _bare_model_id(model)
+    provider_id, base_url, api_key_env, bare = _provider_route(model)
     level = _patch_reasoning_level(thinking)
     return (
         "- id: llm-pi-ai\n"
         "  config:\n"
         "    providers:\n"
-        "      cloudru:\n"
-        "        apiKeyEnv: DSH_BENCH_API_KEY\n"
+        f"      {provider_id}:\n"
+        f"        apiKeyEnv: {api_key_env}\n"
         "        api: openai-completions\n"
-        f"        baseURL: {CLOUD_RU_BASE_URL}\n"
+        f"        baseURL: {base_url}\n"
         f"        reasoning: {level}\n"
         "        models:\n"
         f"          - id: {bare}\n"
@@ -178,7 +208,7 @@ def build_provider_patch(model: str, thinking=None) -> str:
         "              supportsDeveloperRole: false\n"
         "- id: agent-default-model\n"
         "  config:\n"
-        "    provider: cloudru\n"
+        f"    provider: {provider_id}\n"
         f"    model: {bare}\n"
     )
 
@@ -339,6 +369,10 @@ def run_one_task(task, *, model=DEFAULT_MODEL, timeout=DEFAULT_TIMEOUT, keep_wor
             # Isolated harness home + dedicated benchmark credential.
             run_env["DSH_HOME"] = DSH_HOME
             run_env["DSH_BENCH_API_KEY"] = CLOUD_RU_API_KEY
+            # z.ai credential for the zai/ provider route (from env / ~/.hermes/.env).
+            zai_key = os.environ.get("ZAI_API_KEY") or _read_dotenv_key("ZAI_API_KEY")
+            if zai_key:
+                run_env["DSH_ZAI_API_KEY"] = zai_key
             dsh_dir = str(Path(DSH_BIN).parent)
             run_env["PATH"] = dsh_dir + os.pathsep + run_env.get("PATH", "")
 
