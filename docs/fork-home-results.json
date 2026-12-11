@@ -219,6 +219,20 @@
           "detail": "fork-detail-oc_shotlist_ds41flash_high_20261107.html"
         },
         {
+          "harness": "OpenClaw 2026.12.8 (d62c572)",
+          "profile": "thinking: on (2026-12-11)",
+          "model": "GLM-5.4 (cloud.ru) (thinking: on)",
+          "result": "51/52",
+          "pct": "98.1%",
+          "time": "98.6m",
+          "steps": "330",
+          "tokens_cost": "4 309 043 (292₽)",
+          "version": "0.16.0",
+          "source": "ours",
+          "waves": null,
+          "detail": "fork-detail-oc_shotlist_glm54_on_20261211.html"
+        },
+        {
           "harness": "OpenClaw 2026.11.2 (b556fdf)",
           "profile": "thinking: off (2026-11-10)",
           "model": "GPT-5.5 (cloud.ru) (thinking: off)",
