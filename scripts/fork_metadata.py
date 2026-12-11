@@ -62,6 +62,7 @@ MODEL_TOKENS: tuple[tuple[str, str], ...] = (
     ("minimaxm3",    "MiniMax-M3"),
     ("giga35base",   "GigaChat 3.5-432B-A28B"),
     ("giga35",       "GigaChat 3.5 Reasoning"),
+    ("glm54",        "GLM-5.4"),
     ("glm53",        "GLM-5.3"),
     ("glm52",        "GLM-5.2"),
     ("qwen36",       "Qwen3.6-35B-A3B"),
@@ -69,7 +70,9 @@ MODEL_TOKENS: tuple[tuple[str, str], ...] = (
 )
 
 # Reasoning-sweep artifacts end with ``_<level>_<YYYYMMDD>``.
-THINKING_LEVEL_RE: re.Pattern[str] = re.compile(r"_(off|minimal|low|medium|high|xhigh|max|ultra)_\d{8}$")
+# ``on`` is a zai-style reasoning toggle (off/on/ultra); included here so
+# GLM runs recorded with ``--thinking on`` are classified, not dropped.
+THINKING_LEVEL_RE: re.Pattern[str] = re.compile(r"_(off|on|minimal|low|medium|high|xhigh|max|ultra)_\d{8}$")
 
 # Non-reasoning special profiles (ordered; first match wins).
 PROFILE_RULES: tuple[tuple[str, str], ...] = (

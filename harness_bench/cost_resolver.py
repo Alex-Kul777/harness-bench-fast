@@ -39,6 +39,11 @@ _FALLBACK_RATES: dict = {
 _DEFAULT_CONFIG_PATH = Path.home() / ".openclaw" / "openclaw.json"
 _DEFAULT_CACHE_PATH = Path.home() / ".openclaw" / "cloudru-prices.json"
 
+# Providers whose ``cost`` block in openclaw.json is denominated in USD (not RUB).
+# Rates for these are converted to RUB on the fly so published tables stay in ₽.
+USD_PRICED_PROVIDERS: set[str] = {"zai"}
+USD_RUB_RATE: float = float(os.environ.get("USD_RUB_RATE", "82.79"))
+
 # Filename/family -> canonical model id. Used as a LAST resort (before the GLM-5.2
 # fallback) when an artifact exposes no model field at all. Ordered: first match wins.
 # Keep this list small and explicit -- add a family only when its canonical id is
@@ -143,12 +148,16 @@ def _rates_from_config(model_id: str, cfg: dict) -> dict | None:
             if model_id in (compound, entry_id):
                 cost = entry.get("cost")
                 if isinstance(cost, dict):
-                    return {
+                    rates = {
                         "input": float(cost.get("input") or 0.0),
                         "output": float(cost.get("output") or 0.0),
                         "cacheRead": float(cost.get("cacheRead") or 0.0),
                         "cacheWrite": float(cost.get("cacheWrite") or 0.0),
                     }
+                    if provider_name in USD_PRICED_PROVIDERS:
+                        # config cost is USD/1M -> convert to RUB/1M
+                        rates = {k: v * USD_RUB_RATE for k, v in rates.items()}
+                    return rates
     return None
 
 
