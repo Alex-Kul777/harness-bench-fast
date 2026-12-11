@@ -602,5 +602,46 @@
         ]
       }
     }
+  },
+  "memory": {
+    "search": {
+      "enabled": false,
+      "provider": "custom-foundation-models-api-cloud-ru",
+      "remote": {
+        "apiKey": {
+          "source": "store",
+          "provider": "default",
+          "id": "CLOUD_RU_API_KEY"
+        }
+      },
+      "model": "Qwen/Qwen3-Embedding-0.6B"
+    }
+  },
+  "plugins": {
+    "entries": {
+      "tavily": {
+        "enabled": false,
+        "config": {
+          "webSearch": {
+            "apiKey": {
+              "source": "store",
+              "provider": "default",
+              "id": "TAVILY_API_KEY"
+            },
+            "baseUrl": "https://gigagateway.eye.salute.ru/tavily"
+          }
+        }
+      }
+    }
+  },
+  "channels": {
+    "telegram": {
+      "enabled": false,
+      "botToken": {
+        "source": "env",
+        "provider": "openclaw-env",
+        "id": "TELEGRAM_BOT_TOKEN"
+      }
+    }
   }
 }
