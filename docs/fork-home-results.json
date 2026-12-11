@@ -121,6 +121,20 @@
           "detail": "fork-detail-oc_shotlist_gem38flash_off_20261120.html"
         },
         {
+          "harness": "OpenClaw 2026.12.8 (d62c572)",
+          "profile": "thinking: ultra (2026-12-11)",
+          "model": "GLM-5.4 (cloud.ru) (thinking: ultra)",
+          "result": "52/52",
+          "pct": "100.0%",
+          "time": "77.2m",
+          "steps": "350",
+          "tokens_cost": "5 015 153 (298₽)",
+          "version": "0.16.0",
+          "source": "ours",
+          "waves": null,
+          "detail": "fork-detail-oc_shotlist_glm54_ultra_20261211.html"
+        },
+        {
           "harness": "OpenClaw 2026.11.2 (b556fdf)",
           "profile": "thinking: medium (2026-11-20)",
           "model": "Kimi-K3 (cloud.ru) (thinking: medium)",
@@ -693,6 +707,20 @@
           "source": "ours",
           "waves": null,
           "detail": "fork-detail-dsh_shotlist_gpt61sol_max_20261120.html"
+        },
+        {
+          "harness": "OpenClaw 2026.12.8 (d62c572)",
+          "profile": "thinking: off (2026-12-11)",
+          "model": "GLM-5.4 (cloud.ru) (thinking: off)",
+          "result": "48/52",
+          "pct": "92.3%",
+          "time": "34.2m",
+          "steps": "151",
+          "tokens_cost": "1 431 938 (84₽)",
+          "version": "0.16.0",
+          "source": "ours",
+          "waves": null,
+          "detail": "fork-detail-oc_shotlist_glm54_off_20261211.html"
         },
         {
           "harness": "OpenClaw 2026.11.2 (b556fdf)",

@@ -33,7 +33,7 @@ Upstream-методика и upstream-строки — в [`../README.md`](../RE
 > [`docs/reconciliation-2026-11-15.md`](reconciliation-2026-11-15.md)).
 
 <!-- FORK:RESULTS:BEGIN -->
-Автосинк: 152 прогонов
+Автосинк: 154 прогонов
 
 | Harness | Suite | Profile | Model | Result | % | Time | Steps | Tokens (cost) |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -92,7 +92,9 @@ Upstream-методика и upstream-строки — в [`../README.md`](../RE
 | OpenClaw | Shot List (52) | thinking: off | GLM-5.2 (thinking: off) | 47/52 | 90.4% | 231.9m | 247 | 1 777 320 (1 302₽) |
 | OpenClaw | Shot List (52) | — | GLM-5.3 | 44/52 | 84.6% | 46.1m | 148 | 1 955 767 (125₽) |
 | OpenClaw | Shot List (52) | thinking: high | GLM-5.3-FlashX (thinking: high) | 49/52 | 94.2% | 44.3m | 244 | 2 655 706 (76₽) |
+| OpenClaw | Shot List (52) | thinking: off | GLM-5.4 (thinking: off) | 48/52 | 92.3% | 34.2m | 151 | 1 431 938 (84₽) |
 | OpenClaw | Shot List (52) | thinking: on | GLM-5.4 (thinking: on) | 51/52 | 98.1% | 98.6m | 330 | 4 309 043 (292₽) |
+| OpenClaw | Shot List (52) | thinking: ultra | GLM-5.4 (thinking: ultra) | 52/52 | 100.0% | 77.2m | 350 | 5 015 153 (298₽) |
 | OpenClaw | Shot List (52) | thinking: high | GPT-5.5 (thinking: high) | 50/52 | 96.2% | 37.0m | 334 | 3 117 683 (2 904₽) |
 | OpenClaw | Shot List (52) | thinking: off | GPT-5.5 (thinking: off) | 51/52 | 98.1% | 30.5m | 267 | 2 756 135 (2 523₽) |
 | OpenClaw | Shot List (52) | thinking: off | GPT-6.1-Sol (thinking: off) | 50/52 | 96.2% | 50.0m | 280 | 2 950 601 (978₽) |
