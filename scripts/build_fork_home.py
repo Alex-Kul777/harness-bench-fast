@@ -66,13 +66,19 @@ def _reasoning_suffix(profile):
     return ""
 
 
-# Cloud.ru Foundation Models is the provider behind every *our* run on the fork
+# Cloud.ru Foundation Models is the provider behind most *our* runs on the fork
 # page; upstream rows keep whatever provider their source already carries.
+# Per-model overrides reflect runs routed through a different provider (e.g.
+# GLM-5.4 was run against the z.ai API, not Cloud.ru).
 OUR_PROVIDER = "cloud.ru"
+PROVIDER_OVERRIDES = {
+    "GLM-5.4": "z.ai",
+}
 
 
 def _with_reasoning(model, profile, provider=OUR_PROVIDER):
     """`model (provider) (level)` for our rows, mirroring upstream's Model cell."""
+    provider = PROVIDER_OVERRIDES.get(model, provider)
     parts = []
     if provider:
         parts.append(f"({provider})")
