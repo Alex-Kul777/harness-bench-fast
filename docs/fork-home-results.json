@@ -66,6 +66,20 @@
         },
         {
           "harness": "DeepSeek Harness 0.2.2-rc.1",
+          "profile": "thinking: high (2026-12-12)",
+          "model": "GLM-5.4 (z.ai) (thinking: high)",
+          "result": "52/52",
+          "pct": "100.0%",
+          "time": "45.9m",
+          "steps": "294",
+          "tokens_cost": "4 242 788 (228₽)",
+          "version": "0.16.0",
+          "source": "ours",
+          "waves": null,
+          "detail": "fork-detail-dsh_shotlist_glm54_high_20261212.html"
+        },
+        {
+          "harness": "DeepSeek Harness 0.2.2-rc.1",
           "profile": "thinking: max (2026-11-20)",
           "model": "Kimi-K3 (cloud.ru) (thinking: max)",
           "result": "52/52",
@@ -217,6 +231,20 @@
           "source": "ours",
           "waves": null,
           "detail": "fork-detail-dsh_shotlist_glm53flashx_max_20261120.html"
+        },
+        {
+          "harness": "DeepSeek Harness 0.2.2-rc.1",
+          "profile": "thinking: max (2026-12-12)",
+          "model": "GLM-5.4 (z.ai) (thinking: max)",
+          "result": "51/52",
+          "pct": "98.1%",
+          "time": "47.6m",
+          "steps": "320",
+          "tokens_cost": "4 545 216 (195₽)",
+          "version": "0.16.0",
+          "source": "ours",
+          "waves": null,
+          "detail": "fork-detail-dsh_shotlist_glm54_max_20261212.html"
         },
         {
           "harness": "OpenClaw 2026.10.9 (8b18b55)",
