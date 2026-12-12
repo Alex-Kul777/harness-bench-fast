@@ -171,6 +171,86 @@
       ]
     },
     {
+      "id": "deepseek-harness-glm-5-4-thinking-high",
+      "details_url": "fork-run-deepseek-harness-glm-5-4-thinking-high.html",
+      "harness": "DeepSeek Harness",
+      "model": "GLM-5.4",
+      "profile": "thinking: high",
+      "harness_version": "0.2.2-rc.1",
+      "runs": 1,
+      "suites": {
+        "long": null,
+        "reflect": {
+          "passed": 16,
+          "total": 20,
+          "measurement": "complete",
+          "duration": {
+            "n": 20,
+            "mean": 234.2,
+            "median": 220.4,
+            "max": 473.3
+          }
+        },
+        "feasibility": null,
+        "composite_hard": null
+      },
+      "usage": {
+        "seconds": 4683.3,
+        "steps": 336,
+        "tokens": 7539353,
+        "cost_rub": 324.9
+      },
+      "wilson": {
+        "reflect": [
+          0.714,
+          0.789
+        ]
+      },
+      "sources": [
+        "dsh_medium_reflect_glm54_high_20261212.json"
+      ]
+    },
+    {
+      "id": "deepseek-harness-glm-5-4-thinking-max",
+      "details_url": "fork-run-deepseek-harness-glm-5-4-thinking-max.html",
+      "harness": "DeepSeek Harness",
+      "model": "GLM-5.4",
+      "profile": "thinking: max",
+      "harness_version": "0.2.2-rc.1",
+      "runs": 1,
+      "suites": {
+        "long": null,
+        "reflect": {
+          "passed": 17,
+          "total": 20,
+          "measurement": "complete",
+          "duration": {
+            "n": 20,
+            "mean": 256.2,
+            "median": 187.9,
+            "max": 1023.1
+          }
+        },
+        "feasibility": null,
+        "composite_hard": null
+      },
+      "usage": {
+        "seconds": 5124.8,
+        "steps": 353,
+        "tokens": 8193472,
+        "cost_rub": 350.1
+      },
+      "wilson": {
+        "reflect": [
+          0.759,
+          0.828
+        ]
+      },
+      "sources": [
+        "dsh_medium_reflect_glm54_max_20261212.json"
+      ]
+    },
+    {
       "id": "deepseek-harness-gpt-6-1-sol-thinking-off",
       "details_url": "fork-run-deepseek-harness-gpt-6-1-sol-thinking-off.html",
       "harness": "DeepSeek Harness",
@@ -1475,9 +1555,9 @@
     "reflect": [
       {
         "label": "Pi (ours)",
-        "n": 300,
-        "mean": 281.2,
-        "median": 155.9,
+        "n": 340,
+        "mean": 277.0,
+        "median": 158.6,
         "max": 2116.6
       },
       {

@@ -2878,6 +2878,70 @@
         },
         {
           "harness": "DeepSeek Harness 0.2.2-rc.1",
+          "profile": "thinking: high (2026-12-12)",
+          "model": "GLM-5.4 (z.ai) (thinking: high)",
+          "result": "16/20 (partial 20/90)",
+          "pct": "80.0%",
+          "time": "78.1m",
+          "steps": "336",
+          "tokens_cost": "7 539 353 (325₽)",
+          "version": "v0.21.3",
+          "source": "ours",
+          "waves": {
+            "long": {
+              "passed": null,
+              "total": null
+            },
+            "reflect": {
+              "passed": 16,
+              "total": 20
+            },
+            "feasibility": {
+              "passed": null,
+              "total": null
+            },
+            "composite_hard": {
+              "passed": null,
+              "total": null
+            }
+          },
+          "detail": "fork-run-deepseek-harness-glm-5-4-thinking-high.html",
+          "coverage": "20/90"
+        },
+        {
+          "harness": "DeepSeek Harness 0.2.2-rc.1",
+          "profile": "thinking: max (2026-12-12)",
+          "model": "GLM-5.4 (z.ai) (thinking: max)",
+          "result": "17/20 (partial 20/90)",
+          "pct": "85.0%",
+          "time": "85.4m",
+          "steps": "353",
+          "tokens_cost": "8 193 472 (350₽)",
+          "version": "v0.21.3",
+          "source": "ours",
+          "waves": {
+            "long": {
+              "passed": null,
+              "total": null
+            },
+            "reflect": {
+              "passed": 17,
+              "total": 20
+            },
+            "feasibility": {
+              "passed": null,
+              "total": null
+            },
+            "composite_hard": {
+              "passed": null,
+              "total": null
+            }
+          },
+          "detail": "fork-run-deepseek-harness-glm-5-4-thinking-max.html",
+          "coverage": "20/90"
+        },
+        {
+          "harness": "DeepSeek Harness 0.2.2-rc.1",
           "profile": "thinking: off (2026-11-26)",
           "model": "GPT-6.1-Sol (cloud.ru) (thinking: off)",
           "result": "33/66 (partial 66/90)",
@@ -3704,6 +3768,42 @@
           "tokens_cost": "128 746 041 (2 152₽)",
           "status_key": "status_partial",
           "detail": "fork-run-deepseek-harness-glm-5-3-flashx-thinking-max.html"
+        },
+        {
+          "kind": "coverage",
+          "harness": "DeepSeek Harness 0.2.2-rc.1",
+          "profile": "thinking: high (2026-12-12)",
+          "model": "GLM-5.4 (z.ai) (thinking: high)",
+          "subset_key": "subset_our_runs",
+          "subset_args": {
+            "n": 20
+          },
+          "result": "16/20",
+          "pct": "80.0%",
+          "coverage": "20/90",
+          "time": "78.1m",
+          "steps": "336",
+          "tokens_cost": "7 539 353 (325₽)",
+          "status_key": "status_partial",
+          "detail": "fork-run-deepseek-harness-glm-5-4-thinking-high.html"
+        },
+        {
+          "kind": "coverage",
+          "harness": "DeepSeek Harness 0.2.2-rc.1",
+          "profile": "thinking: max (2026-12-12)",
+          "model": "GLM-5.4 (z.ai) (thinking: max)",
+          "subset_key": "subset_our_runs",
+          "subset_args": {
+            "n": 20
+          },
+          "result": "17/20",
+          "pct": "85.0%",
+          "coverage": "20/90",
+          "time": "85.4m",
+          "steps": "353",
+          "tokens_cost": "8 193 472 (350₽)",
+          "status_key": "status_partial",
+          "detail": "fork-run-deepseek-harness-glm-5-4-thinking-max.html"
         },
         {
           "kind": "coverage",

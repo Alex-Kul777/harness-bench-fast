@@ -33,7 +33,7 @@ Upstream-методика и upstream-строки — в [`../README.md`](../RE
 > [`docs/reconciliation-2026-11-15.md`](reconciliation-2026-11-15.md)).
 
 <!-- FORK:RESULTS:BEGIN -->
-Автосинк: 157 прогонов
+Автосинк: 159 прогонов
 
 | Harness | Suite | Profile | Model | Result | % | Time | Steps | Tokens (cost) |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -67,6 +67,8 @@ Upstream-методика и upstream-строки — в [`../README.md`](../RE
 | DeepSeek Harness | Medium (392-471) | thinking: max | GLM-5.3-FlashX (thinking: max) | 37/40 | 92.5% | 114.6m | 798 | 22 214 399 (494₽) |
 | DeepSeek Harness | Medium (392-471) | thinking: max | GLM-5.3-FlashX (thinking: max) | 14/20 | 70.0% | 57.6m | 347 | 6 009 031 (166₽) |
 | DeepSeek Harness | Medium (392-471) | thinking: max | GLM-5.3-FlashX (thinking: max) | 4/6 | 66.7% | 98.7m | 449 | 100 522 611 (1 493₽) |
+| DeepSeek Harness | Medium (392-471) | thinking: high | GLM-5.4 (thinking: high) | 16/20 | 80.0% | 78.1m | 336 | 7 539 353 (325₽) |
+| DeepSeek Harness | Medium (392-471) | thinking: max | GLM-5.4 (thinking: max) | 17/20 | 85.0% | 85.4m | 353 | 8 193 472 (350₽) |
 | DeepSeek Harness | Medium (392-471) | thinking: off | GPT-6.1-Sol (thinking: off) | 14/40 | 35.0% | 40.2m | 254 | 4 653 151 (742₽) |
 | DeepSeek Harness | Medium (392-471) | thinking: off | GPT-6.1-Sol (thinking: off) | 14/20 | 70.0% | 48.1m | 297 | 2 785 969 (506₽) |
 | DeepSeek Harness | Medium (392-471) | thinking: off | GPT-6.1-Sol (thinking: off) | 5/6 | 83.3% | 88.7m | 566 | 37 864 544 (2 813₽) |
