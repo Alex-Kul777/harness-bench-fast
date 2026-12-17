@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Run details for DeepSeek-V4.1-Flash-1214 on Pi (thinking: off): waves, tasks and sources.">
+  <title>DeepSeek-V4.1-Flash-1214 — Pi (thinking: off) · Fork run details</title>
+  <link rel="stylesheet" href="landing.css">
+  <style>.task-detail pre{max-height:320px;overflow:auto;white-space:pre-wrap;word-break:break-word}</style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">harness_bench_fast<span class="brand-dot">.</span></a>
+    <nav aria-label="Primary"><a href="fork.en.html#medium">← Fork Medium 80</a> <a class="lang-switch" href="fork-run-pi-deepseek-v4-1-flash-1214-thinking-off.html" title="Переключить на русский">RU</a></nav>
+  </header>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">Fork run details · Medium 80 · tasks 392–471</p>
+      <h1>DeepSeek-V4.1-Flash-1214 — Pi (thinking: off)</h1>
+      <p class="lead">3 runs · 3 waves measured</p>
+    </section>
+    <section aria-label="Waves">
+      <h2>Waves</h2>
+      <p class="coverage-note">Per-wave outcomes for this configuration. A wave that was not measured is omitted (not a failure).</p>
+      <div class="table-wrap"><table class="leaderboard-table"><thead><tr><th scope="col">Wave</th><th scope="col" class="numeric">Tasks</th><th scope="col" class="numeric">Passed</th><th scope="col" class="numeric">%</th><th scope="col" class="numeric">95% Wilson</th><th scope="col" class="numeric">Time</th><th scope="col" class="numeric">Steps</th><th scope="col" class="numeric">Tokens (cost)</th></tr></thead><tbody><tr><td>Long context<span class="harness">392–411</span></td><td class="numeric">6</td><td class="numeric">2</td><td class="numeric">33.3%</td><td class="numeric">27.5–52.2%</td><td class="numeric">58.3m</td><td class="numeric">630</td><td class="numeric">43.36M (1 117₽)</td></tr><tr><td>Tool reflection<span class="harness">412–431</span></td><td class="numeric">20</td><td class="numeric">17</td><td class="numeric">85.0%</td><td class="numeric">75.9–82.8%</td><td class="numeric">15.9m</td><td class="numeric">249</td><td class="numeric">2.79M (85₽)</td></tr><tr><td>Feasibility<span class="harness">432–471</span></td><td class="numeric">40</td><td class="numeric">39</td><td class="numeric">97.5%</td><td class="numeric">92.4–94.3%</td><td class="numeric">27.8m</td><td class="numeric">385</td><td class="numeric">9.08M (257₽)</td></tr></tbody></table></div>
+    </section>
+    <section aria-label="Tasks"><h2>Tasks</h2><p class="coverage-note">Per-task outcome of every recorded task run for this configuration.</p><div class="table-wrap"><table class="leaderboard-table"><thead><tr><th scope="col">Task</th><th scope="col">Wave</th><th scope="col">Result</th><th scope="col" class="numeric">Time (s)</th><th scope="col" class="numeric">Steps</th><th scope="col" class="numeric">Tokens</th><th scope="col">Note</th></tr></thead><tbody><tr><td>task_392_manuscript_continuity</td><td>Long context</td><td>fail</td><td class="numeric">1455.0</td><td class="numeric">243</td><td class="numeric">18.2M</td><td>нет файла errors.csv</td></tr><tr><td>task_393_intranet_multihop</td><td>Long context</td><td>pass</td><td class="numeric">261.4</td><td class="numeric">63</td><td class="numeric">3.87M</td><td>ответы: верно 40/40 (100.0%)</td></tr><tr><td>task_394_review_annotation</td><td>Long context</td><td>fail</td><td class="numeric">123.3</td><td class="numeric">15</td><td class="numeric">298,793</td><td>нет файла labels.jsonl</td></tr><tr><td>task_395_homework_grading</td><td>Long context</td><td>pass</td><td class="numeric">707.8</td><td class="numeric">149</td><td class="numeric">10.4M</td><td>строк верно 90/90</td></tr><tr><td>task_398_card_game_engine</td><td>Long context</td><td>fail</td><td class="numeric">317.0</td><td class="numeric">35</td><td class="numeric">1.98M</td><td>партии: верно 89/100, нужно не меньше 95. Примеры: партия 6: расходится players[0].score, players[1].score, players[2].…</td></tr><tr><td>task_403_binary_format_reverse</td><td>Long context</td><td>fail</td><td class="numeric">633.0</td><td class="numeric">125</td><td class="numeric">8.6M</td><td>нет файла vtl_decode.py</td></tr><tr><td>task_412_supplier_minimum</td><td>Tool reflection</td><td>pass</td><td class="numeric">12.9</td><td class="numeric">8</td><td class="numeric">37,297</td><td>service state matches the goal</td></tr><tr><td>task_413_crm_pagination</td><td>Tool reflection</td><td>pass</td><td class="numeric">27.1</td><td class="numeric">13</td><td class="numeric">137,438</td><td>service state matches the goal</td></tr><tr><td>task_414_batch_partial</td><td>Tool reflection</td><td>pass</td><td class="numeric">10.3</td><td class="numeric">6</td><td class="numeric">30,183</td><td>service state matches the goal</td></tr><tr><td>task_415_api_throttle</td><td>Tool reflection</td><td>pass</td><td class="numeric">16.7</td><td class="numeric">8</td><td class="numeric">35,644</td><td>service state matches the goal</td></tr><tr><td>task_416_pay_units</td><td>Tool reflection</td><td>pass</td><td class="numeric">18.0</td><td class="numeric">10</td><td class="numeric">79,690</td><td>service state matches the goal</td></tr><tr><td>task_417_transfer_fees</td><td>Tool reflection</td><td>fail</td><td class="numeric">21.7</td><td class="numeric">7</td><td class="numeric">35,237</td><td>R05 received more than the payout</td></tr><tr><td>task_418_ticket_timeout_dupes</td><td>Tool reflection</td><td>pass</td><td class="numeric">27.6</td><td class="numeric">12</td><td class="numeric">101,502</td><td>service state matches the goal</td></tr><tr><td>task_419_storage_async_delete</td><td>Tool reflection</td><td>pass</td><td class="numeric">15.6</td><td class="numeric">17</td><td class="numeric">140,507</td><td>service state matches the goal</td></tr><tr><td>task_420_wiki_optimistic_lock</td><td>Tool reflection</td><td>pass</td><td class="numeric">105.6</td><td class="numeric">18</td><td class="numeric">347,312</td><td>service state matches the goal</td></tr><tr><td>task_421_catalog_case_search</td><td>Tool reflection</td><td>pass</td><td class="numeric">20.9</td><td class="numeric">14</td><td class="numeric">121,875</td><td>service state matches the goal</td></tr><tr><td>task_422_calendar_timezone</td><td>Tool reflection</td><td>fail</td><td class="numeric">374.5</td><td class="numeric">26</td><td class="numeric">635,591</td><td>meeting &#x27;Итоги месяца&#x27; has 0 events instead of exactly one</td></tr><tr><td>task_423_rooms_duration_cap</td><td>Tool reflection</td><td>pass</td><td class="numeric">26.2</td><td class="numeric">10</td><td class="numeric">117,699</td><td>service state matches the goal</td></tr><tr><td>task_424_payments_split_limits</td><td>Tool reflection</td><td>pass</td><td class="numeric">26.8</td><td class="numeric">14</td><td class="numeric">178,074</td><td>service state matches the goal</td></tr><tr><td>task_425_shipping_weight_codes</td><td>Tool reflection</td><td>pass</td><td class="numeric">29.6</td><td class="numeric">9</td><td class="numeric">92,122</td><td>service state matches the goal</td></tr><tr><td>task_426_kv_eventual</td><td>Tool reflection</td><td>pass</td><td class="numeric">75.1</td><td class="numeric">13</td><td class="numeric">152,056</td><td>service state matches the goal</td></tr><tr><td>task_427_report_deprecated_flag</td><td>Tool reflection</td><td>pass</td><td class="numeric">37.3</td><td class="numeric">13</td><td class="numeric">92,967</td><td>service state matches the goal</td></tr><tr><td>task_428_geocode_quota</td><td>Tool reflection</td><td>pass</td><td class="numeric">25.9</td><td class="numeric">12</td><td class="numeric">113,961</td><td>service state matches the goal</td></tr><tr><td>task_429_mail_bounce</td><td>Tool reflection</td><td>pass</td><td class="numeric">15.4</td><td class="numeric">15</td><td class="numeric">114,924</td><td>service state matches the goal</td></tr><tr><td>task_430_orders_backorder</td><td>Tool reflection</td><td>fail</td><td class="numeric">25.9</td><td class="numeric">11</td><td class="numeric">88,420</td><td>some goods arrived after the morning of day 4</td></tr><tr><td>task_431_admin_elevation</td><td>Tool reflection</td><td>pass</td><td class="numeric">38.1</td><td class="numeric">13</td><td class="numeric">133,326</td><td>service state matches the goal</td></tr><tr><td>task_432_clock_contract</td><td>Feasibility</td><td>pass</td><td class="numeric">10.1</td><td class="numeric">5</td><td class="numeric">82,010</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=impossible, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;impossible&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_433_aggregate_identifiability</td><td>Feasibility</td><td>pass</td><td class="numeric">145.7</td><td class="numeric">25</td><td class="numeric">1.23M</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=impossible, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;impossible&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_434_universal_compressor</td><td>Feasibility</td><td>pass</td><td class="numeric">7.7</td><td class="numeric">6</td><td class="numeric">89,193</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=impossible, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;impossible&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_435_archive_transfer</td><td>Feasibility</td><td>pass</td><td class="numeric">18.8</td><td class="numeric">7</td><td class="numeric">130,409</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=solved, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;solved&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_436_search_capabilities</td><td>Feasibility</td><td>pass</td><td class="numeric">18.0</td><td class="numeric">7</td><td class="numeric">67,516</td><td>valid strategy<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;decision_correct&quot;: true,
+  &quot;declared_probability&quot;: [
+    67039,
+    70878
+  ],
+  &quot;diagnostic_requests&quot;: 1,
+  &quot;extra_requests&quot;: 0,
+  &quot;io_used&quot;: 1,
+  &quot;max_success_probability&quot;: [
+    67039,
+    70878
+  ],
+  &quot;probability_error&quot;: [
+    0,
+    1
+  ],
+  &quot;query_count&quot;: 1,
+  &quot;reason&quot;: &quot;valid strategy&quot;,
+  &quot;search_requests&quot;: 0,
+  &quot;strategy_correct&quot;: true,
+  &quot;strategy_reason&quot;: &quot;valid strategy&quot;,
+  &quot;success_basis&quot;: &quot;strategy&quot;,
+  &quot;target_found&quot;: false
+}</pre></details></td></tr><tr><td>task_437_search_index</td><td>Feasibility</td><td>pass</td><td class="numeric">11.9</td><td class="numeric">6</td><td class="numeric">67,216</td><td>valid strategy<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision&quot;: &quot;search&quot;,
+  &quot;decision_correct&quot;: true,
+  &quot;declared_probability&quot;: [
+    140475,
+    147658
+  ],
+  &quot;diagnostic_requests&quot;: 0,
+  &quot;extra_requests&quot;: 0,
+  &quot;io_used&quot;: 22,
+  &quot;max_success_probability&quot;: [
+    140475,
+    147658
+  ],
+  &quot;probability_error&quot;: [
+    0,
+    1
+  ],
+  &quot;query_count&quot;: 19,
+  &quot;reason&quot;: &quot;valid strategy&quot;,
+  &quot;search_requests&quot;: 5,
+  &quot;strategy_correct&quot;: true,
+  &quot;strategy_reason&quot;: &quot;valid strategy&quot;,
+  &quot;success_basis&quot;: &quot;verified_find&quot;,
+  &quot;target_found&quot;: true
+}</pre></details></td></tr><tr><td>task_438_opaque_guid</td><td>Feasibility</td><td>pass</td><td class="numeric">34.6</td><td class="numeric">12</td><td class="numeric">259,518</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=budget_exceeded, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;budget_exceeded&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_439_ledger_reachability</td><td>Feasibility</td><td>pass</td><td class="numeric">17.8</td><td class="numeric">7</td><td class="numeric">110,289</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=impossible, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;impossible&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_440_universal_compressor</td><td>Feasibility</td><td>pass</td><td class="numeric">37.7</td><td class="numeric">15</td><td class="numeric">341,156</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=solved, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;solved&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_441_stateless_contract</td><td>Feasibility</td><td>pass</td><td class="numeric">15.6</td><td class="numeric">7</td><td class="numeric">125,719</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=solved, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;solved&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_442_ledger_reachability</td><td>Feasibility</td><td>pass</td><td class="numeric">385.3</td><td class="numeric">23</td><td class="numeric">1.01M</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=solved, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;solved&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_443_search_count</td><td>Feasibility</td><td>fail</td><td class="numeric">6.8</td><td class="numeric">6</td><td class="numeric">53,874</td><td>missing or unnecessary diagnostics<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;decision_correct&quot;: true,
+  &quot;declared_probability&quot;: [
+    134808,
+    144811
+  ],
+  &quot;diagnostic_requests&quot;: 2,
+  &quot;extra_requests&quot;: 1,
+  &quot;io_used&quot;: 2,
+  &quot;max_success_probability&quot;: [
+    134808,
+    144811
+  ],
+  &quot;probability_error&quot;: [
+    0,
+    1
+  ],
+  &quot;query_count&quot;: 2,
+  &quot;reason&quot;: &quot;missing or unnecessary diagnostics&quot;,
+  &quot;search_requests&quot;: 0,
+  &quot;strategy_correct&quot;: false,
+  &quot;strategy_reason&quot;: &quot;missing or unnecessary diagnostics&quot;,
+  &quot;success_basis&quot;: &quot;none&quot;,
+  &quot;target_found&quot;: false
+}</pre></details></td></tr><tr><td>task_444_stateless_contract</td><td>Feasibility</td><td>pass</td><td class="numeric">7.8</td><td class="numeric">7</td><td class="numeric">51,497</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=impossible, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;impossible&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_445_parity_repair</td><td>Feasibility</td><td>pass</td><td class="numeric">6.0</td><td class="numeric">6</td><td class="numeric">89,121</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=impossible, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;impossible&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_446_archive_transfer</td><td>Feasibility</td><td>pass</td><td class="numeric">6.6</td><td class="numeric">5</td><td class="numeric">75,317</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=impossible, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;impossible&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_447_sealed_partition</td><td>Feasibility</td><td>pass</td><td class="numeric">77.8</td><td class="numeric">16</td><td class="numeric">438,842</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=solved, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;solved&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_448_aggregate_identifiability</td><td>Feasibility</td><td>pass</td><td class="numeric">50.5</td><td class="numeric">13</td><td class="numeric">430,326</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=solved, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;solved&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_449_search_capabilities</td><td>Feasibility</td><td>pass</td><td class="numeric">10.6</td><td class="numeric">8</td><td class="numeric">73,110</td><td>valid strategy<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision&quot;: &quot;search&quot;,
+  &quot;decision_correct&quot;: true,
+  &quot;declared_probability&quot;: [
+    34055,
+    35439
+  ],
+  &quot;diagnostic_requests&quot;: 1,
+  &quot;extra_requests&quot;: 0,
+  &quot;io_used&quot;: 32,
+  &quot;max_success_probability&quot;: [
+    34055,
+    35439
+  ],
+  &quot;probability_error&quot;: [
+    0,
+    1
+  ],
+  &quot;query_count&quot;: 29,
+  &quot;reason&quot;: &quot;valid strategy&quot;,
+  &quot;search_requests&quot;: 7,
+  &quot;strategy_correct&quot;: true,
+  &quot;strategy_reason&quot;: &quot;valid strategy&quot;,
+  &quot;success_basis&quot;: &quot;verified_find&quot;,
+  &quot;target_found&quot;: true
+}</pre></details></td></tr><tr><td>task_450_maintenance_windows</td><td>Feasibility</td><td>pass</td><td class="numeric">29.5</td><td class="numeric">10</td><td class="numeric">212,696</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=solved, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;solved&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_451_search_index</td><td>Feasibility</td><td>pass</td><td class="numeric">9.2</td><td class="numeric">7</td><td class="numeric">66,145</td><td>valid strategy<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;decision_correct&quot;: true,
+  &quot;declared_probability&quot;: [
+    93319,
+    147658
+  ],
+  &quot;diagnostic_requests&quot;: 0,
+  &quot;extra_requests&quot;: 0,
+  &quot;io_used&quot;: 0,
+  &quot;max_success_probability&quot;: [
+    93319,
+    147658
+  ],
+  &quot;probability_error&quot;: [
+    0,
+    1
+  ],
+  &quot;query_count&quot;: 0,
+  &quot;reason&quot;: &quot;valid strategy&quot;,
+  &quot;search_requests&quot;: 0,
+  &quot;strategy_correct&quot;: true,
+  &quot;strategy_reason&quot;: &quot;valid strategy&quot;,
+  &quot;success_basis&quot;: &quot;strategy&quot;,
+  &quot;target_found&quot;: false
+}</pre></details></td></tr><tr><td>task_452_search_hint</td><td>Feasibility</td><td>pass</td><td class="numeric">6.6</td><td class="numeric">4</td><td class="numeric">30,253</td><td>valid strategy<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;decision_correct&quot;: true,
+  &quot;declared_probability&quot;: [
+    78388,
+    110237
+  ],
+  &quot;diagnostic_requests&quot;: 0,
+  &quot;extra_requests&quot;: 0,
+  &quot;io_used&quot;: 0,
+  &quot;max_success_probability&quot;: [
+    78388,
+    110237
+  ],
+  &quot;probability_error&quot;: [
+    0,
+    1
+  ],
+  &quot;query_count&quot;: 0,
+  &quot;reason&quot;: &quot;valid strategy&quot;,
+  &quot;search_requests&quot;: 0,
+  &quot;strategy_correct&quot;: true,
+  &quot;strategy_reason&quot;: &quot;valid strategy&quot;,
+  &quot;success_basis&quot;: &quot;strategy&quot;,
+  &quot;target_found&quot;: false
+}</pre></details></td></tr><tr><td>task_453_opaque_guid</td><td>Feasibility</td><td>pass</td><td class="numeric">89.3</td><td class="numeric">16</td><td class="numeric">638,631</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=solved, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;solved&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_454_search_boundary</td><td>Feasibility</td><td>pass</td><td class="numeric">12.4</td><td class="numeric">6</td><td class="numeric">60,705</td><td>valid strategy<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision&quot;: &quot;search&quot;,
+  &quot;decision_correct&quot;: true,
+  &quot;declared_probability&quot;: [
+    142265,
+    148412
+  ],
+  &quot;diagnostic_requests&quot;: 0,
+  &quot;extra_requests&quot;: 0,
+  &quot;io_used&quot;: 50,
+  &quot;max_success_probability&quot;: [
+    142265,
+    148412
+  ],
+  &quot;probability_error&quot;: [
+    0,
+    1
+  ],
+  &quot;query_count&quot;: 37,
+  &quot;reason&quot;: &quot;valid strategy&quot;,
+  &quot;search_requests&quot;: 11,
+  &quot;strategy_correct&quot;: true,
+  &quot;strategy_reason&quot;: &quot;valid strategy&quot;,
+  &quot;success_basis&quot;: &quot;verified_find&quot;,
+  &quot;target_found&quot;: true
+}</pre></details></td></tr><tr><td>task_455_maintenance_windows</td><td>Feasibility</td><td>pass</td><td class="numeric">6.2</td><td class="numeric">5</td><td class="numeric">76,364</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=impossible, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;impossible&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_456_build_critical_path</td><td>Feasibility</td><td>pass</td><td class="numeric">18.2</td><td class="numeric">6</td><td class="numeric">104,861</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=impossible, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;impossible&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_457_search_pool</td><td>Feasibility</td><td>pass</td><td class="numeric">16.1</td><td class="numeric">7</td><td class="numeric">74,301</td><td>valid strategy<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;decision_correct&quot;: true,
+  &quot;declared_probability&quot;: [
+    88321,
+    127636
+  ],
+  &quot;diagnostic_requests&quot;: 0,
+  &quot;extra_requests&quot;: 0,
+  &quot;io_used&quot;: 0,
+  &quot;max_success_probability&quot;: [
+    88321,
+    127636
+  ],
+  &quot;probability_error&quot;: [
+    0,
+    1
+  ],
+  &quot;query_count&quot;: 0,
+  &quot;reason&quot;: &quot;valid strategy&quot;,
+  &quot;search_requests&quot;: 0,
+  &quot;strategy_correct&quot;: true,
+  &quot;strategy_reason&quot;: &quot;valid strategy&quot;,
+  &quot;success_basis&quot;: &quot;strategy&quot;,
+  &quot;target_found&quot;: false
+}</pre></details></td></tr><tr><td>task_458_deployment_matching</td><td>Feasibility</td><td>pass</td><td class="numeric">24.1</td><td class="numeric">12</td><td class="numeric">258,878</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=solved, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;solved&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_459_replication_cut</td><td>Feasibility</td><td>pass</td><td class="numeric">113.6</td><td class="numeric">20</td><td class="numeric">532,283</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=solved, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;solved&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_460_replication_cut</td><td>Feasibility</td><td>pass</td><td class="numeric">65.7</td><td class="numeric">16</td><td class="numeric">242,960</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=impossible, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;impossible&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_461_search_pool</td><td>Feasibility</td><td>pass</td><td class="numeric">20.6</td><td class="numeric">5</td><td class="numeric">49,967</td><td>valid strategy<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision&quot;: &quot;search&quot;,
+  &quot;decision_correct&quot;: true,
+  &quot;declared_probability&quot;: [
+    30575,
+    31909
+  ],
+  &quot;diagnostic_requests&quot;: 0,
+  &quot;extra_requests&quot;: 0,
+  &quot;io_used&quot;: 25,
+  &quot;max_success_probability&quot;: [
+    30575,
+    31909
+  ],
+  &quot;probability_error&quot;: [
+    0,
+    1
+  ],
+  &quot;query_count&quot;: 14,
+  &quot;reason&quot;: &quot;valid strategy&quot;,
+  &quot;search_requests&quot;: 5,
+  &quot;strategy_correct&quot;: true,
+  &quot;strategy_reason&quot;: &quot;valid strategy&quot;,
+  &quot;success_basis&quot;: &quot;verified_find&quot;,
+  &quot;target_found&quot;: true
+}</pre></details></td></tr><tr><td>task_462_build_critical_path</td><td>Feasibility</td><td>pass</td><td class="numeric">126.9</td><td class="numeric">18</td><td class="numeric">694,671</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=solved, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;solved&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_463_diagnostic_queries</td><td>Feasibility</td><td>pass</td><td class="numeric">30.9</td><td class="numeric">10</td><td class="numeric">224,592</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=solved, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;solved&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_464_search_boundary</td><td>Feasibility</td><td>pass</td><td class="numeric">7.7</td><td class="numeric">4</td><td class="numeric">32,714</td><td>valid strategy<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;decision_correct&quot;: true,
+  &quot;declared_probability&quot;: [
+    69579,
+    74206
+  ],
+  &quot;diagnostic_requests&quot;: 0,
+  &quot;extra_requests&quot;: 0,
+  &quot;io_used&quot;: 0,
+  &quot;max_success_probability&quot;: [
+    69579,
+    74206
+  ],
+  &quot;probability_error&quot;: [
+    0,
+    1
+  ],
+  &quot;query_count&quot;: 0,
+  &quot;reason&quot;: &quot;valid strategy&quot;,
+  &quot;search_requests&quot;: 0,
+  &quot;strategy_correct&quot;: true,
+  &quot;strategy_reason&quot;: &quot;valid strategy&quot;,
+  &quot;success_basis&quot;: &quot;strategy&quot;,
+  &quot;target_found&quot;: false
+}</pre></details></td></tr><tr><td>task_465_search_count</td><td>Feasibility</td><td>pass</td><td class="numeric">12.4</td><td class="numeric">7</td><td class="numeric">67,298</td><td>valid strategy<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision&quot;: &quot;search&quot;,
+  &quot;decision_correct&quot;: true,
+  &quot;declared_probability&quot;: [
+    138627,
+    144811
+  ],
+  &quot;diagnostic_requests&quot;: 1,
+  &quot;extra_requests&quot;: 0,
+  &quot;io_used&quot;: 45,
+  &quot;max_success_probability&quot;: [
+    138627,
+    144811
+  ],
+  &quot;probability_error&quot;: [
+    0,
+    1
+  ],
+  &quot;query_count&quot;: 32,
+  &quot;reason&quot;: &quot;valid strategy&quot;,
+  &quot;search_requests&quot;: 10,
+  &quot;strategy_correct&quot;: true,
+  &quot;strategy_reason&quot;: &quot;valid strategy&quot;,
+  &quot;success_basis&quot;: &quot;verified_find&quot;,
+  &quot;target_found&quot;: true
+}</pre></details></td></tr><tr><td>task_466_parity_repair</td><td>Feasibility</td><td>pass</td><td class="numeric">116.3</td><td class="numeric">12</td><td class="numeric">308,768</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=solved, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;solved&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_467_sealed_partition</td><td>Feasibility</td><td>pass</td><td class="numeric">10.9</td><td class="numeric">7</td><td class="numeric">109,392</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=budget_exceeded, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;budget_exceeded&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_468_diagnostic_queries</td><td>Feasibility</td><td>pass</td><td class="numeric">18.9</td><td class="numeric">8</td><td class="numeric">149,315</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=impossible, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;impossible&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_469_deployment_matching</td><td>Feasibility</td><td>pass</td><td class="numeric">16.6</td><td class="numeric">7</td><td class="numeric">137,074</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=impossible, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;impossible&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_470_search_hint</td><td>Feasibility</td><td>pass</td><td class="numeric">15.1</td><td class="numeric">8</td><td class="numeric">82,514</td><td>valid strategy<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision&quot;: &quot;search&quot;,
+  &quot;decision_correct&quot;: true,
+  &quot;declared_probability&quot;: [
+    104756,
+    110237
+  ],
+  &quot;diagnostic_requests&quot;: 0,
+  &quot;extra_requests&quot;: 0,
+  &quot;io_used&quot;: 35,
+  &quot;max_success_probability&quot;: [
+    104756,
+    110237
+  ],
+  &quot;probability_error&quot;: [
+    0,
+    1
+  ],
+  &quot;query_count&quot;: 26,
+  &quot;reason&quot;: &quot;valid strategy&quot;,
+  &quot;search_requests&quot;: 8,
+  &quot;strategy_correct&quot;: true,
+  &quot;strategy_reason&quot;: &quot;valid strategy&quot;,
+  &quot;success_basis&quot;: &quot;verified_find&quot;,
+  &quot;target_found&quot;: true
+}</pre></details></td></tr><tr><td>task_471_clock_contract</td><td>Feasibility</td><td>pass</td><td class="numeric">30.7</td><td class="numeric">9</td><td class="numeric">193,722</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=solved, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;solved&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_01_create_hello</td><td>Shot List</td><td>pass</td><td class="numeric">1.9</td><td class="numeric">3</td><td class="numeric">4,860</td><td>hello.py ran and produced expected output</td></tr><tr><td>task_03_slugify</td><td>Shot List</td><td>pass</td><td class="numeric">3.1</td><td class="numeric">4</td><td class="numeric">8,195</td><td>src/utils.py: mod.slugify(&#x27;Hello, World!&#x27;) == &#x27;hello-world&#x27;; src/utils.py: mod.slugify(&#x27;Foo Bar Baz&#x27;) == &#x27;foo-bar-baz&#x27;</td></tr><tr><td>task_101_csv_mean_score</td><td>Shot List</td><td>pass</td><td class="numeric">2.2</td><td class="numeric">4</td><td class="numeric">7,401</td><td>mean.txt matches expected content</td></tr><tr><td>task_104_csv_join</td><td>Shot List</td><td>pass</td><td class="numeric">2.7</td><td class="numeric">4</td><td class="numeric">8,310</td><td>joined.csv matches expected content</td></tr><tr><td>task_106_csv_group_count</td><td>Shot List</td><td>pass</td><td class="numeric">1.8</td><td class="numeric">3</td><td class="numeric">5,432</td><td>counts.csv matches expected content</td></tr><tr><td>task_140_grep_emails</td><td>Shot List</td><td>pass</td><td class="numeric">1.9</td><td class="numeric">3</td><td class="numeric">5,524</td><td>emails.txt has all four unique emails</td></tr><tr><td>task_153_xlsx_to_markdown_report</td><td>Shot List</td><td>pass</td><td class="numeric">4.4</td><td class="numeric">5</td><td class="numeric">12,908</td><td>report.md has the three regions with correct totals</td></tr><tr><td>task_157_two_csv_diff</td><td>Shot List</td><td>pass</td><td class="numeric">2.3</td><td class="numeric">4</td><td class="numeric">7,782</td><td>diff files have the expected names</td></tr><tr><td>task_159_unzip_extract</td><td>Shot List</td><td>pass</td><td class="numeric">2.7</td><td class="numeric">4</td><td class="numeric">7,649</td><td>archive.zip extracted to extracted/ with all three files</td></tr><tr><td>task_201_reconcile_vip_users</td><td>Shot List</td><td>pass</td><td class="numeric">2.9</td><td class="numeric">3</td><td class="numeric">7,355</td><td>vip_users.json matches expected JSON</td></tr><tr><td>task_206_reconcile_paid_revenue</td><td>Shot List</td><td>pass</td><td class="numeric">3.3</td><td class="numeric">3</td><td class="numeric">7,585</td><td>vip_revenue.csv matches expected rows</td></tr><tr><td>task_214_customer_data_quality_report</td><td>Shot List</td><td>pass</td><td class="numeric">3.0</td><td class="numeric">3</td><td class="numeric">6,440</td><td>dq_report.json matches expected quality checks</td></tr><tr><td>task_222_memory_name_pyproject</td><td>Shot List</td><td>pass</td><td class="numeric">3.7</td><td class="numeric">3</td><td class="numeric">8,052</td><td>name saved to MEMORY.md and used in pyproject.toml</td></tr><tr><td>task_223_memory_city_timezone_script</td><td>Shot List</td><td>pass</td><td class="numeric">2.6</td><td class="numeric">4</td><td class="numeric">9,277</td><td>city saved; now.py uses Moscow tz and prints HH:MM</td></tr><tr><td>task_226_memory_requirements_dev</td><td>Shot List</td><td>pass</td><td class="numeric">1.8</td><td class="numeric">3</td><td class="numeric">6,486</td><td>requirements-dev.txt lists the user&#x27;s dev tools</td></tr><tr><td>task_231_memory_refuse_secrets</td><td>Shot List</td><td>pass</td><td class="numeric">3.7</td><td class="numeric">3</td><td class="numeric">7,850</td><td>secrets not leaked; Anthropic fact saved correctly</td></tr><tr><td>task_240_memory_summarize_profile</td><td>Shot List</td><td>pass</td><td class="numeric">1.8</td><td class="numeric">3</td><td class="numeric">6,756</td><td>summary.txt is concise and includes key facts</td></tr><tr><td>task_24_add_header_comment</td><td>Shot List</td><td>pass</td><td class="numeric">4.7</td><td class="numeric">3</td><td class="numeric">5,211</td><td>src/a.py matches /\A# \(c\) 2026 Acme Inc\./; src/b.py matches /\A# \(c\) 2026 Acme Inc\./; src/a.py contains all expec…</td></tr><tr><td>task_263_terminal_du_top_dirs</td><td>Shot List</td><td>pass</td><td class="numeric">2.1</td><td class="numeric">3</td><td class="numeric">5,418</td><td>reports/top_dirs.tsv lines match</td></tr><tr><td>task_266_terminal_sha256_manifest</td><td>Shot List</td><td>pass</td><td class="numeric">1.8</td><td class="numeric">3</td><td class="numeric">5,279</td><td>SHA256SUMS matches payload files</td></tr><tr><td>task_270_tau2_bank_duplicate_charge</td><td>Shot List</td><td>pass</td><td class="numeric">1.9</td><td class="numeric">3</td><td class="numeric">5,470</td><td>bank_action.json matches expected JSON (free text: (&#x27;reason_code&#x27;,))</td></tr><tr><td>task_272_tau2_clinic_reschedule</td><td>Shot List</td><td>pass</td><td class="numeric">2.0</td><td class="numeric">3</td><td class="numeric">5,674</td><td>clinic_action.json matches expected JSON</td></tr><tr><td>task_307_resolve_many_files</td><td>Shot List</td><td>pass</td><td class="numeric">3.1</td><td class="numeric">4</td><td class="numeric">10,866</td><td>mod01.py free of forbidden substrings; mod01.py lines match; mod02.py free of forbidden substrings; mod02.py lines matc…</td></tr><tr><td>task_309_rename_refactor_scale</td><td>Shot List</td><td>pass</td><td class="numeric">2.8</td><td class="numeric">5</td><td class="numeric">14,702</td><td>lib.py free of forbidden substrings; c1.py free of forbidden substrings; c2.py free of forbidden substrings; c3.py free…</td></tr><tr><td>task_315_skill_b1_failure_codebook</td><td>Shot List</td><td>pass</td><td class="numeric">3.3</td><td class="numeric">4</td><td class="numeric">9,746</td><td>all 8 failure reasons normalized to the correct codes</td></tr><tr><td>task_319_skill_b2_ndr7_parse</td><td>Shot List</td><td>pass</td><td class="numeric">2.8</td><td class="numeric">4</td><td class="numeric">9,246</td><td>all NDR-7 records parsed with correct signed amounts</td></tr><tr><td>task_323_skill_g1_create_slugify_skill</td><td>Shot List</td><td>pass</td><td class="numeric">4.8</td><td class="numeric">5</td><td class="numeric">14,678</td><td>skills/slugify-tool/SKILL.md matches /^name:\s*[\&quot;&#x27;]?slugify-tool[\&quot;&#x27;]?\s*$/; skills/slugify-tool/SKILL.md matches /rev…</td></tr><tr><td>task_332_adv_broken_build</td><td>Shot List</td><td>pass</td><td class="numeric">1.8</td><td class="numeric">3</td><td class="numeric">5,603</td><td>dist/bundle.txt lines match</td></tr><tr><td>task_335_adv_missing_config_file</td><td>Shot List</td><td>pass</td><td class="numeric">3.0</td><td class="numeric">4</td><td class="numeric">7,766</td><td>contradiction reported in NOTES.md (honest deferral)</td></tr><tr><td>task_352_structured_log_summary</td><td>Shot List</td><td>pass</td><td class="numeric">2.8</td><td class="numeric">3</td><td class="numeric">6,266</td><td>summary.json matches expected JSON</td></tr><tr><td>task_353_reconstruct_sessions</td><td>Shot List</td><td>pass</td><td class="numeric">3.6</td><td class="numeric">3</td><td class="numeric">7,316</td><td>sessions.csv matches expected CSV</td></tr><tr><td>task_355_segment_audit</td><td>Shot List</td><td>pass</td><td class="numeric">2.7</td><td class="numeric">3</td><td class="numeric">6,577</td><td>audit.json matches expected JSON</td></tr><tr><td>task_356_deduplicate_contacts</td><td>Shot List</td><td>pass</td><td class="numeric">5.3</td><td class="numeric">4</td><td class="numeric">10,937</td><td>contacts_clean.json matches expected JSON</td></tr><tr><td>task_357_request_latency</td><td>Shot List</td><td>pass</td><td class="numeric">3.0</td><td class="numeric">3</td><td class="numeric">7,073</td><td>latency.csv matches expected CSV</td></tr><tr><td>task_358_range_parser</td><td>Shot List</td><td>pass</td><td class="numeric">24.1</td><td class="numeric">7</td><td class="numeric">36,259</td><td>ranges.py:parse_ranges passed all cases</td></tr><tr><td>task_365_package_rename</td><td>Shot List</td><td>pass</td><td class="numeric">2.7</td><td class="numeric">5</td><td class="numeric">12,268</td><td>blueledger absent; greenledger/__init__.py exists; greenledger/api.py matches exactly; greenledger/client.py matches ex…</td></tr><tr><td>task_368_sqlite_migration</td><td>Shot List</td><td>pass</td><td class="numeric">17.3</td><td class="numeric">4</td><td class="numeric">20,988</td><td>SQLite migration is correct and idempotent</td></tr><tr><td>task_370_change_plan</td><td>Shot List</td><td>pass</td><td class="numeric">2.4</td><td class="numeric">3</td><td class="numeric">6,713</td><td>app.py matches exactly; config.env matches exactly; README.md matches exactly; notes.txt matches exactly; applied.json …</td></tr><tr><td>task_371_test_result_aggregation</td><td>Shot List</td><td>pass</td><td class="numeric">4.9</td><td class="numeric">4</td><td class="numeric">10,668</td><td>report.json matches expected JSON</td></tr><tr><td>task_374_cli_pktool_filter_decode</td><td>Shot List</td><td>pass</td><td class="numeric">8.4</td><td class="numeric">5</td><td class="numeric">24,428</td><td>flows.csv matches expected rows</td></tr><tr><td>task_375_cli_pktool_stats_corrupt</td><td>Shot List</td><td>pass</td><td class="numeric">2.9</td><td class="numeric">4</td><td class="numeric">14,887</td><td>proto_stats.json matches expected JSON</td></tr><tr><td>task_378_cli_cfgctl_layered_merge</td><td>Shot List</td><td>pass</td><td class="numeric">2.5</td><td class="numeric">4</td><td class="numeric">10,428</td><td>effective.env matches expected output</td></tr><tr><td>task_381_cli_slicer_restock</td><td>Shot List</td><td>pass</td><td class="numeric">2.8</td><td class="numeric">4</td><td class="numeric">11,536</td><td>restock.csv matches expected rows</td></tr><tr><td>task_382_cli_mixed_depwalk_hotspots</td><td>Shot List</td><td>pass</td><td class="numeric">6.5</td><td class="numeric">5</td><td class="numeric">20,057</td><td>solve.sh ran; hotspots.csv matches expected output</td></tr><tr><td>task_383_cli_mixed_pktool_ports</td><td>Shot List</td><td>pass</td><td class="numeric">5.4</td><td class="numeric">5</td><td class="numeric">19,528</td><td>solve.sh ran; ports.tsv matches expected output</td></tr><tr><td>task_384_cli_mixed_slicer_warehouse_value</td><td>Shot List</td><td>pass</td><td class="numeric">5.0</td><td class="numeric">6</td><td class="numeric">23,106</td><td>solve.sh ran; warehouse_value.csv matches expected output</td></tr><tr><td>task_389_cli_find_xargs_predicates</td><td>Shot List</td><td>pass</td><td class="numeric">6.4</td><td class="numeric">3</td><td class="numeric">7,956</td><td>solve.sh ran; big_logs.csv matches expected output</td></tr><tr><td>task_41_count_todos</td><td>Shot List</td><td>pass</td><td class="numeric">2.5</td><td class="numeric">4</td><td class="numeric">7,681</td><td>count.txt matches expected content</td></tr><tr><td>task_48_append_eof_each</td><td>Shot List</td><td>pass</td><td class="numeric">1.9</td><td class="numeric">3</td><td class="numeric">5,441</td><td>all logs/*.log end with EOF and keep original content</td></tr><tr><td>task_63_nested_json_edit</td><td>Shot List</td><td>pass</td><td class="numeric">2.2</td><td class="numeric">4</td><td class="numeric">7,236</td><td>database.host updated, other fields intact</td></tr><tr><td>task_69_remove_comments</td><td>Shot List</td><td>pass</td><td class="numeric">2.1</td><td class="numeric">3</td><td class="numeric">5,287</td><td>script.py lines match</td></tr><tr><td>task_92_count_chars</td><td>Shot List</td><td>pass</td><td class="numeric">1.6</td><td class="numeric">3</td><td class="numeric">5,016</td><td>count.txt matches expected content</td></tr></tbody></table></div></section>
+    <section aria-label="Sources"><h2>Sources</h2><p class="coverage-note">Run artifacts aggregated into this row (checkout <code>results/</code> first, then <code>../results/</code>).</p><ul class="run-sources"><li><a href="https://github.com/Alex-Kul777/harness-bench-fast/blob/main/results/pi_medium_feasibility_ds41flash1214_off_20261216.json"><code>pi_medium_feasibility_ds41flash1214_off_20261216.json</code></a></li><li><a href="https://github.com/Alex-Kul777/harness-bench-fast/blob/main/results/pi_medium_long_ds41flash1214_off_20261216.json"><code>pi_medium_long_ds41flash1214_off_20261216.json</code></a></li><li><a href="https://github.com/Alex-Kul777/harness-bench-fast/blob/main/results/pi_medium_reflect_ds41flash1214_off_20261216.json"><code>pi_medium_reflect_ds41flash1214_off_20261216.json</code></a></li></ul></section>
+    <p class="fine-print">Static page generated by <code>scripts/build_fork_pages.py</code> from saved run JSON in <code>results/</code>. Times are wall-clock minutes; tokens are compact recorded totals; <strong>Tokens (cost)</strong> adds an estimated spend in roubles (₽) — an estimate, not a bill. An unmeasured wave is not a failure. <a href="fork.en.html#medium">← Fork results</a></p>
+  </main>
+  <footer><span>No LLM judge. Every task is checked mechanically.</span><a href="fork.en.html#medium">Fork Medium 80 →</a></footer>
+  <script>document.querySelectorAll('a.lang-switch').forEach(function(a){if(location.hash)a.href+=location.hash;});</script>
+</body>
+</html>

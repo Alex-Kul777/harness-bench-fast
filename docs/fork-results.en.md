@@ -31,13 +31,16 @@ Do not edit by hand — change the script/JSON and rebuild.
 > provider's actual billing**: their ₽ column is the billed amount, not a tariff estimate.
 
 <!-- FORK:RESULTS:BEGIN -->
-Auto-sync: 159 runs
+Auto-sync: 188 runs
 
 | Harness | Suite | Profile | Model | Result | % | Time | Steps | Tokens (cost) |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | DeepSeek Harness | Shot List (52) | thinking: max | DeepSeek-V4.1-Flash (thinking: max) | 52/52 | 100.0% | 84.1m | 438 | 7 106 700 (217₽) |
 | DeepSeek Harness | Shot List (52) | thinking: medium | DeepSeek-V4.1-Flash (thinking: medium) | 51/52 | 98.1% | 22.4m | 269 | 2 032 131 (45₽) |
 | DeepSeek Harness | Shot List (52) | thinking: off | DeepSeek-V4.1-Flash (thinking: off) | 51/52 | 98.1% | 19.1m | 266 | 1 975 401 (43₽) |
+| DeepSeek Harness | Shot List (52) | thinking: high | DeepSeek-V4.1-Flash-1214 (thinking: high) | 52/52 | 100.0% | 8.4m | 358 | 4 863 234 (130₽) |
+| DeepSeek Harness | Shot List (52) | thinking: max | DeepSeek-V4.1-Flash-1214 (thinking: max) | 52/52 | 100.0% | 6.6m | 241 | 2 983 715 (80₽) |
+| DeepSeek Harness | Shot List (52) | thinking: off | DeepSeek-V4.1-Flash-1214 (thinking: off) | 51/52 | 98.1% | 5.9m | 229 | 2 766 385 (73₽) |
 | DeepSeek Harness | Shot List (52) | thinking: high | GLM-5.3-FlashX (thinking: high) | 44/52 | 84.6% | 14.3m | 205 | 1 216 084 (31₽) |
 | DeepSeek Harness | Shot List (52) | thinking: low | GLM-5.3-FlashX (thinking: low) | 43/52 | 82.7% | 17.1m | 217 | 1 305 013 (32₽) |
 | DeepSeek Harness | Shot List (52) | thinking: max | GLM-5.3-FlashX (thinking: max) | 51/52 | 98.1% | 23.2m | 281 | 2 070 362 (66₽) |
@@ -62,6 +65,12 @@ Auto-sync: 159 runs
 | DeepSeek Harness | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash (thinking: off) | 39/40 | 97.5% | 161.8m | 727 | 20 621 016 (494₽) |
 | DeepSeek Harness | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash (thinking: off) | 16/20 | 80.0% | 95.8m | 379 | 8 316 142 (206₽) |
 | DeepSeek Harness | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash (thinking: off) | 5/6 | 83.3% | 244.9m | 436 | 74 296 407 (979₽) |
+| DeepSeek Harness | Medium (392-471) | thinking: max | DeepSeek-V4.1-Flash-1214 (thinking: max) | 39/40 | 97.5% | 35.4m | 476 | 15 400 677 (413₽) |
+| DeepSeek Harness | Medium (392-471) | thinking: max | DeepSeek-V4.1-Flash-1214 (thinking: max) | 16/20 | 80.0% | 21.1m | 290 | 6 786 421 (189₽) |
+| DeepSeek Harness | Medium (392-471) | thinking: max | DeepSeek-V4.1-Flash-1214 (thinking: max) | 6/6 | 100.0% | 39.1m | 374 | 81 724 944 (2 058₽) |
+| DeepSeek Harness | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash-1214 (thinking: off) | 39/40 | 97.5% | 31.1m | 431 | 12 287 017 (328₽) |
+| DeepSeek Harness | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash-1214 (thinking: off) | 15/20 | 75.0% | 11.5m | 264 | 5 046 670 (140₽) |
+| DeepSeek Harness | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash-1214 (thinking: off) | 6/6 | 100.0% | 64.7m | 320 | 53 021 152 (1 339₽) |
 | DeepSeek Harness | Medium (392-471) | thinking: max | GLM-5.3-FlashX (thinking: max) | 37/40 | 92.5% | 114.6m | 798 | 22 214 399 (494₽) |
 | DeepSeek Harness | Medium (392-471) | thinking: max | GLM-5.3-FlashX (thinking: max) | 14/20 | 70.0% | 57.6m | 347 | 6 009 031 (166₽) |
 | DeepSeek Harness | Medium (392-471) | thinking: max | GLM-5.3-FlashX (thinking: max) | 4/6 | 66.7% | 98.7m | 449 | 100 522 611 (1 493₽) |
@@ -92,6 +101,9 @@ Auto-sync: 159 runs
 | OpenClaw | Shot List (52) | thinking: high | DeepSeek-V4.1-Flash (thinking: high) | 51/52 | 98.1% | 40.3m | 244 | 2 926 226 (54₽) |
 | OpenClaw | Shot List (52) | thinking: medium | DeepSeek-V4.1-Flash (thinking: medium) | 52/52 | 100.0% | 40.6m | 224 | 2 935 013 (55₽) |
 | OpenClaw | Shot List (52) | thinking: off | DeepSeek-V4.1-Flash (thinking: off) | 50/52 | 96.2% | 37.9m | 244 | 2 718 375 (50₽) |
+| OpenClaw | Shot List (52) | thinking: high | DeepSeek-V4.1-Flash-1214 (thinking: high) | 52/52 | 100.0% | 28.7m | 202 | 2 037 769 (55₽) |
+| OpenClaw | Shot List (52) | thinking: off | DeepSeek-V4.1-Flash-1214 (thinking: off) | 52/52 | 100.0% | 32.5m | 221 | 2 165 232 (60₽) |
+| OpenClaw | Shot List (52) | thinking: ultra | DeepSeek-V4.1-Flash-1214 (thinking: ultra) | 51/52 | 98.1% | 30.5m | 207 | 2 311 892 (63₽) |
 | OpenClaw | Shot List (52) | thinking: off | GLM-5.2 (thinking: off) | 47/52 | 90.4% | 231.9m | 247 | 1 777 320 (1 302₽) |
 | OpenClaw | Shot List (52) | — | GLM-5.3 | 44/52 | 84.6% | 46.1m | 148 | 1 955 767 (125₽) |
 | OpenClaw | Shot List (52) | thinking: high | GLM-5.3-FlashX (thinking: high) | 49/52 | 94.2% | 44.3m | 244 | 2 655 706 (76₽) |
@@ -125,6 +137,12 @@ Auto-sync: 159 runs
 | OpenClaw | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash (thinking: off) | 12/20 | 60.0% | 128.5m | 467 | 10 009 328 (216₽) |
 | OpenClaw | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash (thinking: off) | 2/6 | 33.3% | 131.6m | 86 | 8 425 060 (189₽) |
 | OpenClaw | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash (thinking: off) | 0/2 | 0.0% | 45.6m | 4 | 9 429 226 (202₽) |
+| OpenClaw | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash-1214 (thinking: off) | 37/40 | 92.5% | 42.1m | 509 | 12 356 117 (335₽) |
+| OpenClaw | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash-1214 (thinking: off) | 15/20 | 75.0% | 139.9m | 511 | 9 722 173 (294₽) |
+| OpenClaw | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash-1214 (thinking: off) | 3/6 | 50.0% | 90.4m | 581 | 88 776 184 (2 273₽) |
+| OpenClaw | Medium (392-471) | thinking: ultra | DeepSeek-V4.1-Flash-1214 (thinking: ultra) | 39/40 | 97.5% | 38.5m | 426 | 10 630 767 (286₽) |
+| OpenClaw | Medium (392-471) | thinking: ultra | DeepSeek-V4.1-Flash-1214 (thinking: ultra) | 15/20 | 75.0% | 21.5m | 270 | 5 232 013 (147₽) |
+| OpenClaw | Medium (392-471) | thinking: ultra | DeepSeek-V4.1-Flash-1214 (thinking: ultra) | 4/6 | 66.7% | 36.8m | 379 | 62 078 885 (1 557₽) |
 | OpenClaw | Medium (392-471) | thinking: off | GPT-5.5 (thinking: off) | 38/40 | 95.0% | 61.9m | 473 | 10 786 591 (9 860₽) |
 | OpenClaw | Medium (392-471) | thinking: off | GPT-5.5 (thinking: off) | 12/20 | 60.0% | 35.1m | 264 | 3 987 306 (3 846₽) |
 | OpenClaw | Medium (392-471) | thinking: off | GPT-5.5 (thinking: off) | 1/6 | 16.7% | 43.2m | 209 | 14 469 503 (12 926₽) |
@@ -150,6 +168,9 @@ Auto-sync: 159 runs
 | Pi | Shot List (52) | thinking: medium | Claude Sonnet 4.6 (thinking: medium) | 50/52 | 96.2% | 14.3m | 1 056 | 2 632 875 (749₽) |
 | Pi | Shot List (52) | thinking: off | Claude Sonnet 4.6 (thinking: off) | 49/52 | 94.2% | 12.8m | 1 152 | 3 038 157 (819₽) |
 | Pi | Shot List (52) | — | DeepSeek-V4.1-Flash | 49/52 | 94.2% | 21.3m | 330 | 1 438 179 (42₽) |
+| Pi | Shot List (52) | thinking: high | DeepSeek-V4.1-Flash-1214 (thinking: high) | 52/52 | 100.0% | 3.0m | 216 | 585 124 (19₽) |
+| Pi | Shot List (52) | thinking: max | DeepSeek-V4.1-Flash-1214 (thinking: max) | 52/52 | 100.0% | 3.3m | 223 | 606 068 (19₽) |
+| Pi | Shot List (52) | thinking: off | DeepSeek-V4.1-Flash-1214 (thinking: off) | 52/52 | 100.0% | 3.3m | 195 | 515 173 (17₽) |
 | Pi | Shot List (52) | thinking: off | GLM-5.2 (thinking: off) | 49/52 | 94.2% | 102.8m | 388 | 1 913 439 (377₽) |
 | Pi | Shot List (52) | — | GLM-5.3 | 49/52 | 94.2% | 64.9m | 349 | 1 764 093 (221₽) |
 | Pi | Shot List (52) | thinking: high | GLM-5.3-FlashX (thinking: high) | 46/52 | 88.5% | 12.2m | 262 | 540 292 (24₽) |
@@ -182,6 +203,14 @@ Auto-sync: 159 runs
 | Pi | Medium (392-471) | — | DeepSeek-V4.1-Flash | 11/15 | 73.3% | 137.3m | 1 124 | 15 124 377 (360₽) |
 | Pi | Medium (392-471) | — | DeepSeek-V4.1-Flash | 5/5 | 100.0% | 32.0m | 336 | 2 949 354 (86₽) |
 | Pi | Medium (392-471) | — | DeepSeek-V4.1-Flash | 0/3 | 0.0% | 288.7m | 1 650 | 78 233 678 (1 201₽) |
+| Pi | Medium (392-471) | thinking: high | DeepSeek-V4.1-Flash-1214 (thinking: high) | 15/20 | 75.0% | 60.8m | 255 | 2 627 852 (78₽) |
+| Pi | Medium (392-471) | thinking: high | DeepSeek-V4.1-Flash-1214 (thinking: high) | 3/6 | 50.0% | 58.5m | 614 | 42 786 097 (1 102₽) |
+| Pi | Medium (392-471) | thinking: max | DeepSeek-V4.1-Flash-1214 (thinking: max) | 39/40 | 97.5% | 24.3m | 492 | 10 968 955 (302₽) |
+| Pi | Medium (392-471) | thinking: max | DeepSeek-V4.1-Flash-1214 (thinking: max) | 13/20 | 65.0% | 33.6m | 254 | 2 684 019 (79₽) |
+| Pi | Medium (392-471) | thinking: max | DeepSeek-V4.1-Flash-1214 (thinking: max) | 3/6 | 50.0% | 48.5m | 598 | 41 573 918 (1 070₽) |
+| Pi | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash-1214 (thinking: off) | 39/40 | 97.5% | 27.8m | 385 | 9 076 386 (257₽) |
+| Pi | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash-1214 (thinking: off) | 17/20 | 85.0% | 15.9m | 249 | 2 785 825 (85₽) |
+| Pi | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash-1214 (thinking: off) | 2/6 | 33.3% | 58.3m | 630 | 43 355 693 (1 117₽) |
 | Pi | Medium (392-471) | thinking: off | GPT-5.5 (thinking: off) | 38/40 | 95.0% | 125.9m | 712 | 11 850 369 (11 011₽) |
 | Pi | Medium (392-471) | thinking: off | GPT-5.5 (thinking: off) | 14/20 | 70.0% | 25.9m | 327 | 1 544 688 (1 729₽) |
 | Pi | Medium (392-471) | thinking: off | GPT-5.5 (thinking: off) | 1/6 | 16.7% | 47.6m | 426 | 17 986 241 (16 103₽) |

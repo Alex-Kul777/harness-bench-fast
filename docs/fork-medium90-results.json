@@ -101,6 +101,146 @@
       ]
     },
     {
+      "id": "deepseek-harness-deepseek-v4-1-flash-1214-thinking-max",
+      "details_url": "fork-run-deepseek-harness-deepseek-v4-1-flash-1214-thinking-max.html",
+      "harness": "DeepSeek Harness",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "profile": "thinking: max",
+      "harness_version": "0.2.2-rc.1",
+      "runs": 3,
+      "suites": {
+        "long": {
+          "passed": 6,
+          "total": 6,
+          "measurement": "partial",
+          "duration": {
+            "n": 6,
+            "mean": 391.1,
+            "median": 330.8,
+            "max": 894.3
+          }
+        },
+        "reflect": {
+          "passed": 16,
+          "total": 20,
+          "measurement": "complete",
+          "duration": {
+            "n": 20,
+            "mean": 63.3,
+            "median": 48.0,
+            "max": 207.5
+          }
+        },
+        "feasibility": {
+          "passed": 39,
+          "total": 40,
+          "measurement": "complete",
+          "duration": {
+            "n": 40,
+            "mean": 53.2,
+            "median": 32.6,
+            "max": 264.0
+          }
+        },
+        "composite_hard": null
+      },
+      "usage": {
+        "seconds": 5739.1,
+        "steps": 1140,
+        "tokens": 103912042,
+        "cost_rub": 2659.1
+      },
+      "wilson": {
+        "long": [
+          0.725,
+          0.885
+        ],
+        "reflect": [
+          0.714,
+          0.789
+        ],
+        "feasibility": [
+          0.924,
+          0.943
+        ]
+      },
+      "sources": [
+        "dsh_medium_feasibility_ds41flash1214_max_20261216.json",
+        "dsh_medium_long_ds41flash1214_max_20261216.json",
+        "dsh_medium_reflect_ds41flash1214_max_20261216.json"
+      ]
+    },
+    {
+      "id": "deepseek-harness-deepseek-v4-1-flash-1214-thinking-off",
+      "details_url": "fork-run-deepseek-harness-deepseek-v4-1-flash-1214-thinking-off.html",
+      "harness": "DeepSeek Harness",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "profile": "thinking: off",
+      "harness_version": "0.2.2-rc.1",
+      "runs": 3,
+      "suites": {
+        "long": {
+          "passed": 6,
+          "total": 6,
+          "measurement": "partial",
+          "duration": {
+            "n": 6,
+            "mean": 647.0,
+            "median": 344.1,
+            "max": 2288.6
+          }
+        },
+        "reflect": {
+          "passed": 15,
+          "total": 20,
+          "measurement": "complete",
+          "duration": {
+            "n": 20,
+            "mean": 34.5,
+            "median": 31.7,
+            "max": 77.2
+          }
+        },
+        "feasibility": {
+          "passed": 39,
+          "total": 40,
+          "measurement": "complete",
+          "duration": {
+            "n": 40,
+            "mean": 46.6,
+            "median": 21.0,
+            "max": 206.4
+          }
+        },
+        "composite_hard": null
+      },
+      "usage": {
+        "seconds": 6437.6,
+        "steps": 1015,
+        "tokens": 70354839,
+        "cost_rub": 1806.3
+      },
+      "wilson": {
+        "long": [
+          0.725,
+          0.885
+        ],
+        "reflect": [
+          0.67,
+          0.75
+        ],
+        "feasibility": [
+          0.924,
+          0.943
+        ]
+      },
+      "sources": [
+        "dsh_medium_feasibility_ds41flash1214_off_20261216.json",
+        "dsh_medium_long_ds41flash1214_off_20261216.json",
+        "dsh_medium_reflect_ds41flash1214_off_20261216.json"
+      ]
+    },
+    {
       "id": "deepseek-harness-glm-5-3-flashx-thinking-max",
       "details_url": "fork-run-deepseek-harness-glm-5-3-flashx-thinking-max.html",
       "harness": "DeepSeek Harness",
@@ -784,6 +924,110 @@
       ]
     },
     {
+      "id": "openclaw-deepseek-v4-1-flash-1214-thinking-off",
+      "details_url": "fork-run-openclaw-deepseek-v4-1-flash-1214-thinking-off.html",
+      "harness": "OpenClaw",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "profile": "thinking: off",
+      "harness_version": "OpenClaw 2026.12.10 (0f68edc)",
+      "runs": 3,
+      "suites": {
+        "long": {
+          "passed": 3,
+          "total": 6,
+          "measurement": "partial"
+        },
+        "reflect": {
+          "passed": 15,
+          "total": 20,
+          "measurement": "complete"
+        },
+        "feasibility": {
+          "passed": 37,
+          "total": 40,
+          "measurement": "complete"
+        },
+        "composite_hard": null
+      },
+      "usage": {
+        "seconds": 16343.0,
+        "steps": 1601,
+        "tokens": 110854474,
+        "cost_rub": 2903.2
+      },
+      "wilson": {
+        "long": [
+          0.372,
+          0.628
+        ],
+        "reflect": [
+          0.67,
+          0.75
+        ],
+        "feasibility": [
+          0.874,
+          0.901
+        ]
+      },
+      "sources": [
+        "oc_medium_feasibility_ds41flash1214_off_20261216.json",
+        "oc_medium_long_ds41flash1214_off_20261216.json",
+        "oc_medium_reflect_ds41flash1214_off_20261216.json"
+      ]
+    },
+    {
+      "id": "openclaw-deepseek-v4-1-flash-1214-thinking-ultra",
+      "details_url": "fork-run-openclaw-deepseek-v4-1-flash-1214-thinking-ultra.html",
+      "harness": "OpenClaw",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "profile": "thinking: ultra",
+      "harness_version": "OpenClaw 2026.12.10 (0f68edc)",
+      "runs": 3,
+      "suites": {
+        "long": {
+          "passed": 4,
+          "total": 6,
+          "measurement": "partial"
+        },
+        "reflect": {
+          "passed": 15,
+          "total": 20,
+          "measurement": "complete"
+        },
+        "feasibility": {
+          "passed": 39,
+          "total": 40,
+          "measurement": "complete"
+        },
+        "composite_hard": null
+      },
+      "usage": {
+        "seconds": 5809.5,
+        "steps": 1075,
+        "tokens": 77941665,
+        "cost_rub": 1989.7
+      },
+      "wilson": {
+        "long": [
+          0.478,
+          0.725
+        ],
+        "reflect": [
+          0.67,
+          0.75
+        ],
+        "feasibility": [
+          0.924,
+          0.943
+        ]
+      },
+      "sources": [
+        "oc_medium_feasibility_ds41flash1214_ultra_20261216.json",
+        "oc_medium_long_ds41flash1214_ultra_20261216.json",
+        "oc_medium_reflect_ds41flash1214_ultra_20261216.json"
+      ]
+    },
+    {
       "id": "openclaw-gpt-5-5-thinking-off",
       "details_url": "fork-run-openclaw-gpt-5-5-thinking-off.html",
       "harness": "OpenClaw",
@@ -1256,6 +1500,201 @@
       ]
     },
     {
+      "id": "pi-deepseek-v4-1-flash-1214-thinking-high",
+      "details_url": "fork-run-pi-deepseek-v4-1-flash-1214-thinking-high.html",
+      "harness": "Pi",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "profile": "thinking: high",
+      "harness_version": "🟣 Pi Agent (Docker + Cloud.ru)",
+      "runs": 2,
+      "suites": {
+        "long": {
+          "passed": 3,
+          "total": 6,
+          "measurement": "partial",
+          "duration": {
+            "n": 6,
+            "mean": 584.7,
+            "median": 309.8,
+            "max": 2175.5
+          }
+        },
+        "reflect": {
+          "passed": 15,
+          "total": 20,
+          "measurement": "complete",
+          "duration": {
+            "n": 20,
+            "mean": 182.5,
+            "median": 24.2,
+            "max": 1860.4
+          }
+        },
+        "feasibility": null,
+        "composite_hard": null
+      },
+      "usage": {
+        "seconds": 7157.1,
+        "steps": 869,
+        "tokens": 45413949,
+        "cost_rub": 1180.2
+      },
+      "wilson": {
+        "long": [
+          0.372,
+          0.628
+        ],
+        "reflect": [
+          0.67,
+          0.75
+        ]
+      },
+      "sources": [
+        "pi_medium_long_ds41flash1214_high_20261217.json",
+        "pi_medium_reflect_ds41flash1214_high_20261217.json"
+      ]
+    },
+    {
+      "id": "pi-deepseek-v4-1-flash-1214-thinking-max",
+      "details_url": "fork-run-pi-deepseek-v4-1-flash-1214-thinking-max.html",
+      "harness": "Pi",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "profile": "thinking: max",
+      "harness_version": "🟣 Pi Agent (Docker + Cloud.ru)",
+      "runs": 3,
+      "suites": {
+        "long": {
+          "passed": 3,
+          "total": 6,
+          "measurement": "partial",
+          "duration": {
+            "n": 6,
+            "mean": 484.8,
+            "median": 402.3,
+            "max": 948.6
+          }
+        },
+        "reflect": {
+          "passed": 13,
+          "total": 20,
+          "measurement": "complete",
+          "duration": {
+            "n": 20,
+            "mean": 100.8,
+            "median": 22.6,
+            "max": 1468.4
+          }
+        },
+        "feasibility": {
+          "passed": 39,
+          "total": 40,
+          "measurement": "complete",
+          "duration": {
+            "n": 40,
+            "mean": 36.4,
+            "median": 16.8,
+            "max": 182.0
+          }
+        },
+        "composite_hard": null
+      },
+      "usage": {
+        "seconds": 6380.2,
+        "steps": 1344,
+        "tokens": 55226892,
+        "cost_rub": 1451.3
+      },
+      "wilson": {
+        "long": [
+          0.372,
+          0.628
+        ],
+        "reflect": [
+          0.583,
+          0.669
+        ],
+        "feasibility": [
+          0.924,
+          0.943
+        ]
+      },
+      "sources": [
+        "pi_medium_feasibility_ds41flash1214_max_20261216.json",
+        "pi_medium_long_ds41flash1214_max_20261216.json",
+        "pi_medium_reflect_ds41flash1214_max_20261216.json"
+      ]
+    },
+    {
+      "id": "pi-deepseek-v4-1-flash-1214-thinking-off",
+      "details_url": "fork-run-pi-deepseek-v4-1-flash-1214-thinking-off.html",
+      "harness": "Pi",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "profile": "thinking: off",
+      "harness_version": "🟣 Pi Agent (Docker + Cloud.ru)",
+      "runs": 3,
+      "suites": {
+        "long": {
+          "passed": 2,
+          "total": 6,
+          "measurement": "partial",
+          "duration": {
+            "n": 6,
+            "mean": 582.9,
+            "median": 475.0,
+            "max": 1455.0
+          }
+        },
+        "reflect": {
+          "passed": 17,
+          "total": 20,
+          "measurement": "complete",
+          "duration": {
+            "n": 20,
+            "mean": 47.6,
+            "median": 26.0,
+            "max": 374.5
+          }
+        },
+        "feasibility": {
+          "passed": 39,
+          "total": 40,
+          "measurement": "complete",
+          "duration": {
+            "n": 40,
+            "mean": 41.7,
+            "median": 17.9,
+            "max": 385.3
+          }
+        },
+        "composite_hard": null
+      },
+      "usage": {
+        "seconds": 6115.7,
+        "steps": 1264,
+        "tokens": 55217904,
+        "cost_rub": 1459.0
+      },
+      "wilson": {
+        "long": [
+          0.275,
+          0.522
+        ],
+        "reflect": [
+          0.759,
+          0.828
+        ],
+        "feasibility": [
+          0.924,
+          0.943
+        ]
+      },
+      "sources": [
+        "pi_medium_feasibility_ds41flash1214_off_20261216.json",
+        "pi_medium_long_ds41flash1214_off_20261216.json",
+        "pi_medium_reflect_ds41flash1214_off_20261216.json"
+      ]
+    },
+    {
       "id": "pi-gpt-5-5-thinking-off",
       "details_url": "fork-run-pi-gpt-5-5-thinking-off.html",
       "harness": "Pi",
@@ -1525,9 +1964,9 @@
     "long": [
       {
         "label": "Pi (ours)",
-        "n": 96,
-        "mean": 1771.0,
-        "median": 1109.1,
+        "n": 126,
+        "mean": 1477.5,
+        "median": 931.8,
         "max": 7262.0
       },
       {
@@ -1555,9 +1994,9 @@
     "reflect": [
       {
         "label": "Pi (ours)",
-        "n": 340,
-        "mean": 277.0,
-        "median": 158.6,
+        "n": 440,
+        "mean": 233.5,
+        "median": 124.4,
         "max": 2116.6
       },
       {
@@ -1585,9 +2024,9 @@
     "feasibility": [
       {
         "label": "Pi (ours)",
-        "n": 440,
-        "mean": 292.0,
-        "median": 112.6,
+        "n": 600,
+        "mean": 226.0,
+        "median": 82.8,
         "max": 3660.8
       },
       {
