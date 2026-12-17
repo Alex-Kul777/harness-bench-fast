@@ -924,6 +924,40 @@
       ]
     },
     {
+      "id": "openclaw-deepseek-v4-1-flash-1214-thinking-high",
+      "details_url": "fork-run-openclaw-deepseek-v4-1-flash-1214-thinking-high.html",
+      "harness": "OpenClaw",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "profile": "thinking: high",
+      "harness_version": "OpenClaw 2026.12.10 (0f68edc)",
+      "runs": 1,
+      "suites": {
+        "long": {
+          "passed": 4,
+          "total": 6,
+          "measurement": "partial"
+        },
+        "reflect": null,
+        "feasibility": null,
+        "composite_hard": null
+      },
+      "usage": {
+        "seconds": 2120.7,
+        "steps": 405,
+        "tokens": 44548709,
+        "cost_rub": 64.2
+      },
+      "wilson": {
+        "long": [
+          0.478,
+          0.725
+        ]
+      },
+      "sources": [
+        "oc_medium_long_ds41flash1214_high_20261217.json"
+      ]
+    },
+    {
       "id": "openclaw-deepseek-v4-1-flash-1214-thinking-off",
       "details_url": "fork-run-openclaw-deepseek-v4-1-flash-1214-thinking-off.html",
       "harness": "OpenClaw",
@@ -1506,7 +1540,7 @@
       "model": "DeepSeek-V4.1-Flash-1214",
       "profile": "thinking: high",
       "harness_version": "🟣 Pi Agent (Docker + Cloud.ru)",
-      "runs": 2,
+      "runs": 3,
       "suites": {
         "long": {
           "passed": 3,
@@ -1530,14 +1564,24 @@
             "max": 1860.4
           }
         },
-        "feasibility": null,
+        "feasibility": {
+          "passed": 39,
+          "total": 40,
+          "measurement": "complete",
+          "duration": {
+            "n": 40,
+            "mean": 204.4,
+            "median": 22.1,
+            "max": 3660.3
+          }
+        },
         "composite_hard": null
       },
       "usage": {
-        "seconds": 7157.1,
-        "steps": 869,
-        "tokens": 45413949,
-        "cost_rub": 177.9
+        "seconds": 15333.5,
+        "steps": 1425,
+        "tokens": 59645486,
+        "cost_rub": 249.0
       },
       "wilson": {
         "long": [
@@ -1547,9 +1591,14 @@
         "reflect": [
           0.67,
           0.75
+        ],
+        "feasibility": [
+          0.924,
+          0.943
         ]
       },
       "sources": [
+        "pi_medium_feasibility_ds41flash1214_high_20261217.json",
         "pi_medium_long_ds41flash1214_high_20261217.json",
         "pi_medium_reflect_ds41flash1214_high_20261217.json"
       ]
@@ -2024,9 +2073,9 @@
     "feasibility": [
       {
         "label": "Pi (ours)",
-        "n": 600,
-        "mean": 226.0,
-        "median": 82.8,
+        "n": 640,
+        "mean": 224.6,
+        "median": 77.8,
         "max": 3660.8
       },
       {

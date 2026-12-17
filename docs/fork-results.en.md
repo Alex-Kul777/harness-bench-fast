@@ -31,7 +31,7 @@ Do not edit by hand — change the script/JSON and rebuild.
 > provider's actual billing**: their ₽ column is the billed amount, not a tariff estimate.
 
 <!-- FORK:RESULTS:BEGIN -->
-Auto-sync: 188 runs
+Auto-sync: 190 runs
 
 | Harness | Suite | Profile | Model | Result | % | Time | Steps | Tokens (cost) |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -137,6 +137,7 @@ Auto-sync: 188 runs
 | OpenClaw | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash (thinking: off) | 12/20 | 60.0% | 128.5m | 467 | 10 009 328 (216₽) |
 | OpenClaw | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash (thinking: off) | 2/6 | 33.3% | 131.6m | 86 | 8 425 060 (189₽) |
 | OpenClaw | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash (thinking: off) | 0/2 | 0.0% | 45.6m | 4 | 9 429 226 (202₽) |
+| OpenClaw | Medium (392-471) | thinking: high | DeepSeek-V4.1-Flash-1214 (thinking: high) | 4/6 | 66.7% | 35.3m | 405 | 44 548 709 (64₽) |
 | OpenClaw | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash-1214 (thinking: off) | 37/40 | 92.5% | 42.1m | 509 | 12 356 117 (69₽) |
 | OpenClaw | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash-1214 (thinking: off) | 15/20 | 75.0% | 139.9m | 511 | 9 722 173 (82₽) |
 | OpenClaw | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash-1214 (thinking: off) | 3/6 | 50.0% | 90.4m | 581 | 88 776 184 (176₽) |
@@ -203,6 +204,7 @@ Auto-sync: 188 runs
 | Pi | Medium (392-471) | — | DeepSeek-V4.1-Flash | 11/15 | 73.3% | 137.3m | 1 124 | 15 124 377 (360₽) |
 | Pi | Medium (392-471) | — | DeepSeek-V4.1-Flash | 5/5 | 100.0% | 32.0m | 336 | 2 949 354 (86₽) |
 | Pi | Medium (392-471) | — | DeepSeek-V4.1-Flash | 0/3 | 0.0% | 288.7m | 1 650 | 78 233 678 (1 201₽) |
+| Pi | Medium (392-471) | thinking: high | DeepSeek-V4.1-Flash-1214 (thinking: high) | 39/40 | 97.5% | 136.3m | 556 | 14 231 537 (71₽) |
 | Pi | Medium (392-471) | thinking: high | DeepSeek-V4.1-Flash-1214 (thinking: high) | 15/20 | 75.0% | 60.8m | 255 | 2 627 852 (21₽) |
 | Pi | Medium (392-471) | thinking: high | DeepSeek-V4.1-Flash-1214 (thinking: high) | 3/6 | 50.0% | 58.5m | 614 | 42 786 097 (156₽) |
 | Pi | Medium (392-471) | thinking: max | DeepSeek-V4.1-Flash-1214 (thinking: max) | 39/40 | 97.5% | 24.3m | 492 | 10 968 955 (60₽) |

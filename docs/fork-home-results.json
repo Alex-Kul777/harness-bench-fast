@@ -3420,6 +3420,38 @@
         },
         {
           "harness": "OpenClaw 2026.12.10 (0f68edc)",
+          "profile": "thinking: high (2026-12-17)",
+          "model": "DeepSeek-V4.1-Flash-1214 (cloud.ru) (thinking: high)",
+          "result": "4/6 (partial 6/90)",
+          "pct": "66.7%",
+          "time": "35.3m",
+          "steps": "405",
+          "tokens_cost": "44 548 709 (64₽)",
+          "version": "v0.21.3",
+          "source": "ours",
+          "waves": {
+            "long": {
+              "passed": 4,
+              "total": 6
+            },
+            "reflect": {
+              "passed": null,
+              "total": null
+            },
+            "feasibility": {
+              "passed": null,
+              "total": null
+            },
+            "composite_hard": {
+              "passed": null,
+              "total": null
+            }
+          },
+          "detail": "fork-run-openclaw-deepseek-v4-1-flash-1214-thinking-high.html",
+          "coverage": "6/90"
+        },
+        {
+          "harness": "OpenClaw 2026.12.10 (0f68edc)",
           "profile": "thinking: off (2026-12-16)",
           "model": "DeepSeek-V4.1-Flash-1214 (cloud.ru) (thinking: off)",
           "result": "55/66 (partial 66/90)",
@@ -3742,11 +3774,11 @@
           "harness": "Pi 🟣 Pi Agent (Docker + Cloud.ru)",
           "profile": "thinking: high (2026-12-17)",
           "model": "DeepSeek-V4.1-Flash-1214 (cloud.ru) (thinking: high)",
-          "result": "18/26 (partial 26/90)",
-          "pct": "69.2%",
-          "time": "119.3m",
-          "steps": "869",
-          "tokens_cost": "45 413 949 (178₽)",
+          "result": "57/66 (partial 66/90)",
+          "pct": "86.4%",
+          "time": "255.6m",
+          "steps": "1 425",
+          "tokens_cost": "59 645 486 (249₽)",
           "version": "v0.21.3",
           "source": "ours",
           "waves": {
@@ -3759,8 +3791,8 @@
               "total": 20
             },
             "feasibility": {
-              "passed": null,
-              "total": null
+              "passed": 39,
+              "total": 40
             },
             "composite_hard": {
               "passed": null,
@@ -3768,7 +3800,7 @@
             }
           },
           "detail": "fork-run-pi-deepseek-v4-1-flash-1214-thinking-high.html",
-          "coverage": "26/90"
+          "coverage": "66/90"
         },
         {
           "harness": "Pi 🟣 Pi Agent (Docker + Cloud.ru)",
@@ -4356,6 +4388,24 @@
         {
           "kind": "coverage",
           "harness": "OpenClaw 2026.12.10 (0f68edc)",
+          "profile": "thinking: high (2026-12-17)",
+          "model": "DeepSeek-V4.1-Flash-1214 (cloud.ru) (thinking: high)",
+          "subset_key": "subset_our_runs",
+          "subset_args": {
+            "n": 6
+          },
+          "result": "4/6",
+          "pct": "66.7%",
+          "coverage": "6/90",
+          "time": "35.3m",
+          "steps": "405",
+          "tokens_cost": "44 548 709 (64₽)",
+          "status_key": "status_partial",
+          "detail": "fork-run-openclaw-deepseek-v4-1-flash-1214-thinking-high.html"
+        },
+        {
+          "kind": "coverage",
+          "harness": "OpenClaw 2026.12.10 (0f68edc)",
           "profile": "thinking: off (2026-12-16)",
           "model": "DeepSeek-V4.1-Flash-1214 (cloud.ru) (thinking: off)",
           "subset_key": "subset_our_runs",
@@ -4540,14 +4590,14 @@
           "model": "DeepSeek-V4.1-Flash-1214 (cloud.ru) (thinking: high)",
           "subset_key": "subset_our_runs",
           "subset_args": {
-            "n": 26
+            "n": 66
           },
-          "result": "18/26",
-          "pct": "69.2%",
-          "coverage": "26/90",
-          "time": "119.3m",
-          "steps": "869",
-          "tokens_cost": "45 413 949 (178₽)",
+          "result": "57/66",
+          "pct": "86.4%",
+          "coverage": "66/90",
+          "time": "255.6m",
+          "steps": "1 425",
+          "tokens_cost": "59 645 486 (249₽)",
           "status_key": "status_partial",
           "detail": "fork-run-pi-deepseek-v4-1-flash-1214-thinking-high.html"
         },
