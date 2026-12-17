@@ -148,7 +148,7 @@
         "seconds": 5739.1,
         "steps": 1140,
         "tokens": 103912042,
-        "cost_rub": 2659.1
+        "cost_rub": 215.5
       },
       "wilson": {
         "long": [
@@ -218,7 +218,7 @@
         "seconds": 6437.6,
         "steps": 1015,
         "tokens": 70354839,
-        "cost_rub": 1806.3
+        "cost_rub": 160.0
       },
       "wilson": {
         "long": [
@@ -953,7 +953,7 @@
         "seconds": 16343.0,
         "steps": 1601,
         "tokens": 110854474,
-        "cost_rub": 2903.2
+        "cost_rub": 326.6
       },
       "wilson": {
         "long": [
@@ -1005,7 +1005,7 @@
         "seconds": 5809.5,
         "steps": 1075,
         "tokens": 77941665,
-        "cost_rub": 1989.7
+        "cost_rub": 162.2
       },
       "wilson": {
         "long": [
@@ -1537,7 +1537,7 @@
         "seconds": 7157.1,
         "steps": 869,
         "tokens": 45413949,
-        "cost_rub": 1180.2
+        "cost_rub": 177.9
       },
       "wilson": {
         "long": [
@@ -1602,7 +1602,7 @@
         "seconds": 6380.2,
         "steps": 1344,
         "tokens": 55226892,
-        "cost_rub": 1451.3
+        "cost_rub": 222.6
       },
       "wilson": {
         "long": [
@@ -1672,7 +1672,7 @@
         "seconds": 6115.7,
         "steps": 1264,
         "tokens": 55217904,
-        "cost_rub": 1459.0
+        "cost_rub": 234.9
       },
       "wilson": {
         "long": [
