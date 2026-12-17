@@ -2972,6 +2972,38 @@
         },
         {
           "harness": "DeepSeek Harness 0.2.2-rc.1",
+          "profile": "thinking: high (2026-12-17)",
+          "model": "DeepSeek-V4.1-Flash-1214 (cloud.ru) (thinking: high)",
+          "result": "60/66 (partial 66/90)",
+          "pct": "90.9%",
+          "time": "153.0m",
+          "steps": "1 075",
+          "tokens_cost": "87 267 326 (192₽)",
+          "version": "v0.21.3",
+          "source": "ours",
+          "waves": {
+            "long": {
+              "passed": 5,
+              "total": 6
+            },
+            "reflect": {
+              "passed": 18,
+              "total": 20
+            },
+            "feasibility": {
+              "passed": 37,
+              "total": 40
+            },
+            "composite_hard": {
+              "passed": null,
+              "total": null
+            }
+          },
+          "detail": "fork-run-deepseek-harness-deepseek-v4-1-flash-1214-thinking-high.html",
+          "coverage": "66/90"
+        },
+        {
+          "harness": "DeepSeek Harness 0.2.2-rc.1",
           "profile": "thinking: max (2026-12-16)",
           "model": "DeepSeek-V4.1-Flash-1214 (cloud.ru) (thinking: max)",
           "result": "61/66 (partial 66/90)",
@@ -3422,11 +3454,11 @@
           "harness": "OpenClaw 2026.12.10 (0f68edc)",
           "profile": "thinking: high (2026-12-17)",
           "model": "DeepSeek-V4.1-Flash-1214 (cloud.ru) (thinking: high)",
-          "result": "4/6 (partial 6/90)",
-          "pct": "66.7%",
-          "time": "35.3m",
-          "steps": "405",
-          "tokens_cost": "44 548 709 (64₽)",
+          "result": "45/66 (partial 66/90)",
+          "pct": "68.2%",
+          "time": "84.3m",
+          "steps": "912",
+          "tokens_cost": "55 840 488 (124₽)",
           "version": "v0.21.3",
           "source": "ours",
           "waves": {
@@ -3435,12 +3467,12 @@
               "total": 6
             },
             "reflect": {
-              "passed": null,
-              "total": null
+              "passed": 18,
+              "total": 20
             },
             "feasibility": {
-              "passed": null,
-              "total": null
+              "passed": 23,
+              "total": 40
             },
             "composite_hard": {
               "passed": null,
@@ -3448,7 +3480,7 @@
             }
           },
           "detail": "fork-run-openclaw-deepseek-v4-1-flash-1214-thinking-high.html",
-          "coverage": "6/90"
+          "coverage": "66/90"
         },
         {
           "harness": "OpenClaw 2026.12.10 (0f68edc)",
@@ -4136,6 +4168,24 @@
         {
           "kind": "coverage",
           "harness": "DeepSeek Harness 0.2.2-rc.1",
+          "profile": "thinking: high (2026-12-17)",
+          "model": "DeepSeek-V4.1-Flash-1214 (cloud.ru) (thinking: high)",
+          "subset_key": "subset_our_runs",
+          "subset_args": {
+            "n": 66
+          },
+          "result": "60/66",
+          "pct": "90.9%",
+          "coverage": "66/90",
+          "time": "153.0m",
+          "steps": "1 075",
+          "tokens_cost": "87 267 326 (192₽)",
+          "status_key": "status_partial",
+          "detail": "fork-run-deepseek-harness-deepseek-v4-1-flash-1214-thinking-high.html"
+        },
+        {
+          "kind": "coverage",
+          "harness": "DeepSeek Harness 0.2.2-rc.1",
           "profile": "thinking: max (2026-12-16)",
           "model": "DeepSeek-V4.1-Flash-1214 (cloud.ru) (thinking: max)",
           "subset_key": "subset_our_runs",
@@ -4392,14 +4442,14 @@
           "model": "DeepSeek-V4.1-Flash-1214 (cloud.ru) (thinking: high)",
           "subset_key": "subset_our_runs",
           "subset_args": {
-            "n": 6
+            "n": 66
           },
-          "result": "4/6",
-          "pct": "66.7%",
-          "coverage": "6/90",
-          "time": "35.3m",
-          "steps": "405",
-          "tokens_cost": "44 548 709 (64₽)",
+          "result": "45/66",
+          "pct": "68.2%",
+          "coverage": "66/90",
+          "time": "84.3m",
+          "steps": "912",
+          "tokens_cost": "55 840 488 (124₽)",
           "status_key": "status_partial",
           "detail": "fork-run-openclaw-deepseek-v4-1-flash-1214-thinking-high.html"
         },

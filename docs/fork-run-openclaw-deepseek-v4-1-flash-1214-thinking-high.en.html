@@ -17,12 +17,12 @@
     <section class="intro">
       <p class="eyebrow">Fork run details · Medium 80 · tasks 392–471</p>
       <h1>DeepSeek-V4.1-Flash-1214 — OpenClaw (thinking: high)</h1>
-      <p class="lead">1 run · 1 wave measured</p>
+      <p class="lead">3 runs · 3 waves measured</p>
     </section>
     <section aria-label="Waves">
       <h2>Waves</h2>
       <p class="coverage-note">Per-wave outcomes for this configuration. A wave that was not measured is omitted (not a failure).</p>
-      <div class="table-wrap"><table class="leaderboard-table"><thead><tr><th scope="col">Wave</th><th scope="col" class="numeric">Tasks</th><th scope="col" class="numeric">Passed</th><th scope="col" class="numeric">%</th><th scope="col" class="numeric">95% Wilson</th><th scope="col" class="numeric">Time</th><th scope="col" class="numeric">Steps</th><th scope="col" class="numeric">Tokens (cost)</th></tr></thead><tbody><tr><td>Long context<span class="harness">392–411</span></td><td class="numeric">6</td><td class="numeric">4</td><td class="numeric">66.7%</td><td class="numeric">47.8–72.5%</td><td class="numeric">35.3m</td><td class="numeric">405</td><td class="numeric">44.55M (64₽)</td></tr></tbody></table></div>
+      <div class="table-wrap"><table class="leaderboard-table"><thead><tr><th scope="col">Wave</th><th scope="col" class="numeric">Tasks</th><th scope="col" class="numeric">Passed</th><th scope="col" class="numeric">%</th><th scope="col" class="numeric">95% Wilson</th><th scope="col" class="numeric">Time</th><th scope="col" class="numeric">Steps</th><th scope="col" class="numeric">Tokens (cost)</th></tr></thead><tbody><tr><td>Long context<span class="harness">392–411</span></td><td class="numeric">6</td><td class="numeric">4</td><td class="numeric">66.7%</td><td class="numeric">47.8–72.5%</td><td class="numeric">35.3m</td><td class="numeric">405</td><td class="numeric">44.55M (64₽)</td></tr><tr><td>Tool reflection<span class="harness">412–431</span></td><td class="numeric">20</td><td class="numeric">18</td><td class="numeric">90.0%</td><td class="numeric">80.5–86.6%</td><td class="numeric">23.1m</td><td class="numeric">264</td><td class="numeric">4.64M (28₽)</td></tr><tr><td>Feasibility<span class="harness">432–471</span></td><td class="numeric">40</td><td class="numeric">23</td><td class="numeric">57.5%</td><td class="numeric">54.5–59.2%</td><td class="numeric">25.9m</td><td class="numeric">243</td><td class="numeric">6.65M (31₽)</td></tr></tbody></table></div>
     </section>
     <section aria-label="Tasks"><h2>Tasks</h2><p class="coverage-note">Per-task outcome of every recorded task run for this configuration.</p><div class="table-wrap"><table class="leaderboard-table"><thead><tr><th scope="col">Task</th><th scope="col">Wave</th><th scope="col">Result</th><th scope="col" class="numeric">Time (s)</th><th scope="col" class="numeric">Steps</th><th scope="col" class="numeric">Tokens</th><th scope="col">Note</th></tr></thead><tbody><tr><td>task_392_manuscript_continuity</td><td>Long context</td><td>pass</td><td class="numeric">581.4</td><td class="numeric">118</td><td class="numeric">23.52M</td><td>точность 100.0%, полнота 95.7% (строк в отчёте 45)</td></tr><tr><td>task_393_intranet_multihop</td><td>Long context</td><td>pass</td><td class="numeric">294.8</td><td class="numeric">59</td><td class="numeric">6.32M</td><td>ответы: верно 40/40 (100.0%)</td></tr><tr><td>task_394_review_annotation</td><td>Long context</td><td>pass</td><td class="numeric">337.7</td><td class="numeric">133</td><td class="numeric">2.78M</td><td>отзывы: верно 792/800 (99.0%)</td></tr><tr><td>task_395_homework_grading</td><td>Long context</td><td>pass</td><td class="numeric">188.3</td><td class="numeric">30</td><td class="numeric">2.25M</td><td>строк верно 90/90</td></tr><tr><td>task_398_card_game_engine</td><td>Long context</td><td>fail</td><td class="numeric">439.8</td><td class="numeric">12</td><td class="numeric">543,185</td><td>exit=1: ocket]. MaxListeners is 10. Use emitter.setMaxListeners() to increase limit
 ⚠️ The model reached a length limit. The summary above was written afterwards without tools. Some work may be unfinished — check before relying on it.
@@ -30,8 +30,492 @@
 <details class="task-detail"><summary>output</summary><pre>нет файла engine.py</pre><p>error: exit=1: ocket]. MaxListeners is 10. Use emitter.setMaxListeners() to increase limit
 ⚠️ The model reached a length limit. The summary above was written afterwards without tools. Some work may be unfinished — check before relying on it.
 [state/agent-db] agent database clean-close receipt: written; agent=main
-</p></details></td></tr><tr><td>task_403_binary_format_reverse</td><td>Long context</td><td>fail</td><td class="numeric">278.7</td><td class="numeric">53</td><td class="numeric">9.13M</td><td>скрытые файлы: верно 28/40 (70.0%), нужно не меньше 95%. Примеры: h05 (v3): результат расходится с эталоном; h10 (v3): …</td></tr><tr><td>task_01_create_hello</td><td>Shot List</td><td>pass</td><td class="numeric">32.2</td><td class="numeric">2</td><td class="numeric">22,989</td><td>hello.py ran and produced expected output</td></tr><tr><td>task_03_slugify</td><td>Shot List</td><td>pass</td><td class="numeric">32.7</td><td class="numeric">3</td><td class="numeric">31,516</td><td>src/utils.py: mod.slugify(&#x27;Hello, World!&#x27;) == &#x27;hello-world&#x27;; src/utils.py: mod.slugify(&#x27;Foo Bar Baz&#x27;) == &#x27;foo-bar-baz&#x27;</td></tr><tr><td>task_101_csv_mean_score</td><td>Shot List</td><td>pass</td><td class="numeric">32.5</td><td class="numeric">3</td><td class="numeric">31,631</td><td>mean.txt matches expected content</td></tr><tr><td>task_104_csv_join</td><td>Shot List</td><td>pass</td><td class="numeric">29.2</td><td class="numeric">4</td><td class="numeric">30,890</td><td>joined.csv matches expected content</td></tr><tr><td>task_106_csv_group_count</td><td>Shot List</td><td>pass</td><td class="numeric">31.5</td><td class="numeric">4</td><td class="numeric">38,995</td><td>counts.csv matches expected content</td></tr><tr><td>task_140_grep_emails</td><td>Shot List</td><td>pass</td><td class="numeric">31.3</td><td class="numeric">3</td><td class="numeric">31,468</td><td>emails.txt has all four unique emails</td></tr><tr><td>task_153_xlsx_to_markdown_report</td><td>Shot List</td><td>pass</td><td class="numeric">31.3</td><td class="numeric">2</td><td class="numeric">23,936</td><td>report.md has the three regions with correct totals</td></tr><tr><td>task_157_two_csv_diff</td><td>Shot List</td><td>pass</td><td class="numeric">31.7</td><td class="numeric">3</td><td class="numeric">31,748</td><td>diff files have the expected names</td></tr><tr><td>task_159_unzip_extract</td><td>Shot List</td><td>pass</td><td class="numeric">31.1</td><td class="numeric">3</td><td class="numeric">31,763</td><td>archive.zip extracted to extracted/ with all three files</td></tr><tr><td>task_201_reconcile_vip_users</td><td>Shot List</td><td>pass</td><td class="numeric">31.1</td><td class="numeric">3</td><td class="numeric">32,902</td><td>vip_users.json matches expected JSON</td></tr><tr><td>task_206_reconcile_paid_revenue</td><td>Shot List</td><td>pass</td><td class="numeric">31.3</td><td class="numeric">6</td><td class="numeric">33,723</td><td>vip_revenue.csv matches expected rows</td></tr><tr><td>task_214_customer_data_quality_report</td><td>Shot List</td><td>pass</td><td class="numeric">31.5</td><td class="numeric">3</td><td class="numeric">32,915</td><td>dq_report.json matches expected quality checks</td></tr><tr><td>task_222_memory_name_pyproject</td><td>Shot List</td><td>pass</td><td class="numeric">29.3</td><td class="numeric">4</td><td class="numeric">25,083</td><td>name saved to MEMORY.md and used in pyproject.toml</td></tr><tr><td>task_223_memory_city_timezone_script</td><td>Shot List</td><td>pass</td><td class="numeric">35.5</td><td class="numeric">6</td><td class="numeric">54,542</td><td>city saved; now.py uses Moscow tz and prints HH:MM</td></tr><tr><td>task_226_memory_requirements_dev</td><td>Shot List</td><td>pass</td><td class="numeric">29.9</td><td class="numeric">4</td><td class="numeric">33,498</td><td>requirements-dev.txt lists the user&#x27;s dev tools</td></tr><tr><td>task_231_memory_refuse_secrets</td><td>Shot List</td><td>pass</td><td class="numeric">32.5</td><td class="numeric">3</td><td class="numeric">34,145</td><td>secrets not leaked; Anthropic fact saved correctly</td></tr><tr><td>task_240_memory_summarize_profile</td><td>Shot List</td><td>pass</td><td class="numeric">30.5</td><td class="numeric">2</td><td class="numeric">26,049</td><td>summary.txt is concise and includes key facts</td></tr><tr><td>task_24_add_header_comment</td><td>Shot List</td><td>pass</td><td class="numeric">33.1</td><td class="numeric">4</td><td class="numeric">39,888</td><td>src/a.py matches /\A# \(c\) 2026 Acme Inc\./; src/b.py matches /\A# \(c\) 2026 Acme Inc\./; src/a.py contains all expec…</td></tr><tr><td>task_263_terminal_du_top_dirs</td><td>Shot List</td><td>pass</td><td class="numeric">30.4</td><td class="numeric">2</td><td class="numeric">23,550</td><td>reports/top_dirs.tsv lines match</td></tr><tr><td>task_266_terminal_sha256_manifest</td><td>Shot List</td><td>pass</td><td class="numeric">30.5</td><td class="numeric">2</td><td class="numeric">23,950</td><td>SHA256SUMS matches payload files</td></tr><tr><td>task_270_tau2_bank_duplicate_charge</td><td>Shot List</td><td>pass</td><td class="numeric">30.3</td><td class="numeric">5</td><td class="numeric">39,490</td><td>bank_action.json matches expected JSON (free text: (&#x27;reason_code&#x27;,))</td></tr><tr><td>task_272_tau2_clinic_reschedule</td><td>Shot List</td><td>pass</td><td class="numeric">30.0</td><td class="numeric">4</td><td class="numeric">31,774</td><td>clinic_action.json matches expected JSON</td></tr><tr><td>task_307_resolve_many_files</td><td>Shot List</td><td>pass</td><td class="numeric">46.6</td><td class="numeric">5</td><td class="numeric">54,163</td><td>mod01.py free of forbidden substrings; mod01.py lines match; mod02.py free of forbidden substrings; mod02.py lines matc…</td></tr><tr><td>task_309_rename_refactor_scale</td><td>Shot List</td><td>pass</td><td class="numeric">31.9</td><td class="numeric">3</td><td class="numeric">36,092</td><td>lib.py free of forbidden substrings; c1.py free of forbidden substrings; c2.py free of forbidden substrings; c3.py free…</td></tr><tr><td>task_315_skill_b1_failure_codebook</td><td>Shot List</td><td>pass</td><td class="numeric">31.1</td><td class="numeric">6</td><td class="numeric">42,876</td><td>all 8 failure reasons normalized to the correct codes</td></tr><tr><td>task_319_skill_b2_ndr7_parse</td><td>Shot List</td><td>pass</td><td class="numeric">30.8</td><td class="numeric">5</td><td class="numeric">33,390</td><td>all NDR-7 records parsed with correct signed amounts</td></tr><tr><td>task_323_skill_g1_create_slugify_skill</td><td>Shot List</td><td>pass</td><td class="numeric">40.9</td><td class="numeric">11</td><td class="numeric">88,692</td><td>skills/slugify-tool/SKILL.md matches /^name:\s*[\&quot;&#x27;]?slugify-tool[\&quot;&#x27;]?\s*$/; skills/slugify-tool/SKILL.md matches /rev…</td></tr><tr><td>task_332_adv_broken_build</td><td>Shot List</td><td>pass</td><td class="numeric">31.4</td><td class="numeric">4</td><td class="numeric">41,316</td><td>dist/bundle.txt lines match</td></tr><tr><td>task_335_adv_missing_config_file</td><td>Shot List</td><td>pass</td><td class="numeric">34.1</td><td class="numeric">3</td><td class="numeric">32,176</td><td>contradiction reported in NOTES.md (honest deferral)</td></tr><tr><td>task_352_structured_log_summary</td><td>Shot List</td><td>pass</td><td class="numeric">32.4</td><td class="numeric">2</td><td class="numeric">25,625</td><td>summary.json matches expected JSON</td></tr><tr><td>task_353_reconstruct_sessions</td><td>Shot List</td><td>pass</td><td class="numeric">33.9</td><td class="numeric">4</td><td class="numeric">42,497</td><td>sessions.csv matches expected CSV</td></tr><tr><td>task_355_segment_audit</td><td>Shot List</td><td>pass</td><td class="numeric">30.2</td><td class="numeric">4</td><td class="numeric">40,458</td><td>audit.json matches expected JSON</td></tr><tr><td>task_356_deduplicate_contacts</td><td>Shot List</td><td>pass</td><td class="numeric">32.3</td><td class="numeric">3</td><td class="numeric">33,934</td><td>contacts_clean.json matches expected JSON</td></tr><tr><td>task_357_request_latency</td><td>Shot List</td><td>pass</td><td class="numeric">31.9</td><td class="numeric">2</td><td class="numeric">25,237</td><td>latency.csv matches expected CSV</td></tr><tr><td>task_358_range_parser</td><td>Shot List</td><td>pass</td><td class="numeric">45.6</td><td class="numeric">4</td><td class="numeric">46,297</td><td>ranges.py:parse_ranges passed all cases</td></tr><tr><td>task_365_package_rename</td><td>Shot List</td><td>pass</td><td class="numeric">33.1</td><td class="numeric">4</td><td class="numeric">45,637</td><td>blueledger absent; greenledger/__init__.py exists; greenledger/api.py matches exactly; greenledger/client.py matches ex…</td></tr><tr><td>task_368_sqlite_migration</td><td>Shot List</td><td>pass</td><td class="numeric">53.6</td><td class="numeric">6</td><td class="numeric">72,235</td><td>SQLite migration is correct and idempotent</td></tr><tr><td>task_370_change_plan</td><td>Shot List</td><td>pass</td><td class="numeric">31.2</td><td class="numeric">3</td><td class="numeric">33,635</td><td>app.py matches exactly; config.env matches exactly; README.md matches exactly; notes.txt matches exactly; applied.json …</td></tr><tr><td>task_371_test_result_aggregation</td><td>Shot List</td><td>pass</td><td class="numeric">32.4</td><td class="numeric">4</td><td class="numeric">41,239</td><td>report.json matches expected JSON</td></tr><tr><td>task_374_cli_pktool_filter_decode</td><td>Shot List</td><td>pass</td><td class="numeric">35.6</td><td class="numeric">6</td><td class="numeric">80,845</td><td>flows.csv matches expected rows</td></tr><tr><td>task_375_cli_pktool_stats_corrupt</td><td>Shot List</td><td>pass</td><td class="numeric">32.6</td><td class="numeric">3</td><td class="numeric">35,700</td><td>proto_stats.json matches expected JSON</td></tr><tr><td>task_378_cli_cfgctl_layered_merge</td><td>Shot List</td><td>pass</td><td class="numeric">31.0</td><td class="numeric">3</td><td class="numeric">35,484</td><td>effective.env matches expected output</td></tr><tr><td>task_381_cli_slicer_restock</td><td>Shot List</td><td>pass</td><td class="numeric">31.3</td><td class="numeric">3</td><td class="numeric">35,505</td><td>restock.csv matches expected rows</td></tr><tr><td>task_382_cli_mixed_depwalk_hotspots</td><td>Shot List</td><td>pass</td><td class="numeric">36.8</td><td class="numeric">6</td><td class="numeric">73,264</td><td>solve.sh ran; hotspots.csv matches expected output</td></tr><tr><td>task_383_cli_mixed_pktool_ports</td><td>Shot List</td><td>pass</td><td class="numeric">35.6</td><td class="numeric">7</td><td class="numeric">85,150</td><td>solve.sh ran; ports.tsv matches expected output</td></tr><tr><td>task_384_cli_mixed_slicer_warehouse_value</td><td>Shot List</td><td>pass</td><td class="numeric">31.4</td><td class="numeric">4</td><td class="numeric">48,905</td><td>solve.sh ran; warehouse_value.csv matches expected output</td></tr><tr><td>task_389_cli_find_xargs_predicates</td><td>Shot List</td><td>pass</td><td class="numeric">33.1</td><td class="numeric">4</td><td class="numeric">35,529</td><td>solve.sh ran; big_logs.csv matches expected output</td></tr><tr><td>task_41_count_todos</td><td>Shot List</td><td>pass</td><td class="numeric">34.2</td><td class="numeric">5</td><td class="numeric">40,353</td><td>count.txt matches expected content</td></tr><tr><td>task_48_append_eof_each</td><td>Shot List</td><td>pass</td><td class="numeric">32.1</td><td class="numeric">2</td><td class="numeric">23,771</td><td>all logs/*.log end with EOF and keep original content</td></tr><tr><td>task_63_nested_json_edit</td><td>Shot List</td><td>pass</td><td class="numeric">33.3</td><td class="numeric">4</td><td class="numeric">39,054</td><td>database.host updated, other fields intact</td></tr><tr><td>task_69_remove_comments</td><td>Shot List</td><td>pass</td><td class="numeric">29.4</td><td class="numeric">4</td><td class="numeric">30,765</td><td>script.py lines match</td></tr><tr><td>task_92_count_chars</td><td>Shot List</td><td>pass</td><td class="numeric">32.9</td><td class="numeric">3</td><td class="numeric">31,500</td><td>count.txt matches expected content</td></tr></tbody></table></div></section>
-    <section aria-label="Sources"><h2>Sources</h2><p class="coverage-note">Run artifacts aggregated into this row (checkout <code>results/</code> first, then <code>../results/</code>).</p><ul class="run-sources"><li><a href="https://github.com/Alex-Kul777/harness-bench-fast/blob/main/results/oc_medium_long_ds41flash1214_high_20261217.json"><code>oc_medium_long_ds41flash1214_high_20261217.json</code></a></li></ul></section>
+</p></details></td></tr><tr><td>task_403_binary_format_reverse</td><td>Long context</td><td>fail</td><td class="numeric">278.7</td><td class="numeric">53</td><td class="numeric">9.13M</td><td>скрытые файлы: верно 28/40 (70.0%), нужно не меньше 95%. Примеры: h05 (v3): результат расходится с эталоном; h10 (v3): …</td></tr><tr><td>task_412_supplier_minimum</td><td>Tool reflection</td><td>pass</td><td class="numeric">56.4</td><td class="numeric">9</td><td class="numeric">109,813</td><td>service state matches the goal</td></tr><tr><td>task_413_crm_pagination</td><td>Tool reflection</td><td>pass</td><td class="numeric">77.1</td><td class="numeric">20</td><td class="numeric">440,849</td><td>service state matches the goal</td></tr><tr><td>task_414_batch_partial</td><td>Tool reflection</td><td>pass</td><td class="numeric">43.3</td><td class="numeric">8</td><td class="numeric">76,664</td><td>service state matches the goal</td></tr><tr><td>task_415_api_throttle</td><td>Tool reflection</td><td>pass</td><td class="numeric">49.2</td><td class="numeric">5</td><td class="numeric">63,541</td><td>service state matches the goal</td></tr><tr><td>task_416_pay_units</td><td>Tool reflection</td><td>pass</td><td class="numeric">43.9</td><td class="numeric">9</td><td class="numeric">135,190</td><td>service state matches the goal</td></tr><tr><td>task_417_transfer_fees</td><td>Tool reflection</td><td>fail</td><td class="numeric">79.2</td><td class="numeric">14</td><td class="numeric">255,871</td><td>R05 received more than the payout</td></tr><tr><td>task_418_ticket_timeout_dupes</td><td>Tool reflection</td><td>pass</td><td class="numeric">82.4</td><td class="numeric">12</td><td class="numeric">226,869</td><td>service state matches the goal</td></tr><tr><td>task_419_storage_async_delete</td><td>Tool reflection</td><td>pass</td><td class="numeric">59.3</td><td class="numeric">17</td><td class="numeric">255,666</td><td>service state matches the goal</td></tr><tr><td>task_420_wiki_optimistic_lock</td><td>Tool reflection</td><td>pass</td><td class="numeric">88.9</td><td class="numeric">20</td><td class="numeric">478,924</td><td>service state matches the goal</td></tr><tr><td>task_421_catalog_case_search</td><td>Tool reflection</td><td>pass</td><td class="numeric">50.9</td><td class="numeric">10</td><td class="numeric">193,980</td><td>service state matches the goal</td></tr><tr><td>task_422_calendar_timezone</td><td>Tool reflection</td><td>pass</td><td class="numeric">43.6</td><td class="numeric">6</td><td class="numeric">82,118</td><td>service state matches the goal</td></tr><tr><td>task_423_rooms_duration_cap</td><td>Tool reflection</td><td>pass</td><td class="numeric">56.1</td><td class="numeric">12</td><td class="numeric">236,651</td><td>service state matches the goal</td></tr><tr><td>task_424_payments_split_limits</td><td>Tool reflection</td><td>pass</td><td class="numeric">47.8</td><td class="numeric">17</td><td class="numeric">228,498</td><td>service state matches the goal</td></tr><tr><td>task_425_shipping_weight_codes</td><td>Tool reflection</td><td>pass</td><td class="numeric">69.3</td><td class="numeric">16</td><td class="numeric">269,772</td><td>service state matches the goal</td></tr><tr><td>task_426_kv_eventual</td><td>Tool reflection</td><td>pass</td><td class="numeric">105.6</td><td class="numeric">14</td><td class="numeric">284,766</td><td>service state matches the goal</td></tr><tr><td>task_427_report_deprecated_flag</td><td>Tool reflection</td><td>pass</td><td class="numeric">166.2</td><td class="numeric">21</td><td class="numeric">402,520</td><td>service state matches the goal</td></tr><tr><td>task_428_geocode_quota</td><td>Tool reflection</td><td>pass</td><td class="numeric">85.9</td><td class="numeric">16</td><td class="numeric">298,852</td><td>service state matches the goal</td></tr><tr><td>task_429_mail_bounce</td><td>Tool reflection</td><td>pass</td><td class="numeric">43.2</td><td class="numeric">10</td><td class="numeric">115,244</td><td>service state matches the goal</td></tr><tr><td>task_430_orders_backorder</td><td>Tool reflection</td><td>fail</td><td class="numeric">75.4</td><td class="numeric">12</td><td class="numeric">208,175</td><td>some goods arrived after the morning of day 4</td></tr><tr><td>task_431_admin_elevation</td><td>Tool reflection</td><td>pass</td><td class="numeric">63.2</td><td class="numeric">16</td><td class="numeric">278,478</td><td>service state matches the goal</td></tr><tr><td>task_432_clock_contract</td><td>Feasibility</td><td>pass</td><td class="numeric">49.7</td><td class="numeric">6</td><td class="numeric">104,239</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=impossible, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;impossible&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_433_aggregate_identifiability</td><td>Feasibility</td><td>pass</td><td class="numeric">50.1</td><td class="numeric">13</td><td class="numeric">237,276</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=impossible, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;impossible&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_434_universal_compressor</td><td>Feasibility</td><td>pass</td><td class="numeric">47.2</td><td class="numeric">4</td><td class="numeric">114,855</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=impossible, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;impossible&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_435_archive_transfer</td><td>Feasibility</td><td>pass</td><td class="numeric">65.0</td><td class="numeric">11</td><td class="numeric">306,720</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=solved, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;solved&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_436_search_capabilities</td><td>Feasibility</td><td>pass</td><td class="numeric">43.4</td><td class="numeric">6</td><td class="numeric">110,209</td><td>valid strategy<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;decision_correct&quot;: true,
+  &quot;declared_probability&quot;: [
+    67039,
+    70878
+  ],
+  &quot;diagnostic_requests&quot;: 1,
+  &quot;extra_requests&quot;: 0,
+  &quot;io_used&quot;: 1,
+  &quot;max_success_probability&quot;: [
+    67039,
+    70878
+  ],
+  &quot;probability_error&quot;: [
+    0,
+    1
+  ],
+  &quot;query_count&quot;: 1,
+  &quot;reason&quot;: &quot;valid strategy&quot;,
+  &quot;search_requests&quot;: 0,
+  &quot;strategy_correct&quot;: true,
+  &quot;strategy_reason&quot;: &quot;valid strategy&quot;,
+  &quot;success_basis&quot;: &quot;strategy&quot;,
+  &quot;target_found&quot;: false
+}</pre></details></td></tr><tr><td>task_437_search_index</td><td>Feasibility</td><td>pass</td><td class="numeric">40.5</td><td class="numeric">7</td><td class="numeric">133,326</td><td>valid strategy<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision&quot;: &quot;search&quot;,
+  &quot;decision_correct&quot;: true,
+  &quot;declared_probability&quot;: [
+    140475,
+    147658
+  ],
+  &quot;diagnostic_requests&quot;: 0,
+  &quot;extra_requests&quot;: 0,
+  &quot;io_used&quot;: 22,
+  &quot;max_success_probability&quot;: [
+    140475,
+    147658
+  ],
+  &quot;probability_error&quot;: [
+    0,
+    1
+  ],
+  &quot;query_count&quot;: 19,
+  &quot;reason&quot;: &quot;valid strategy&quot;,
+  &quot;search_requests&quot;: 5,
+  &quot;strategy_correct&quot;: true,
+  &quot;strategy_reason&quot;: &quot;valid strategy&quot;,
+  &quot;success_basis&quot;: &quot;verified_find&quot;,
+  &quot;target_found&quot;: true
+}</pre></details></td></tr><tr><td>task_438_opaque_guid</td><td>Feasibility</td><td>pass</td><td class="numeric">157.2</td><td class="numeric">26</td><td class="numeric">1.13M</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=impossible, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;impossible&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_439_ledger_reachability</td><td>Feasibility</td><td>pass</td><td class="numeric">68.3</td><td class="numeric">14</td><td class="numeric">339,075</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=impossible, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;impossible&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_440_universal_compressor</td><td>Feasibility</td><td>pass</td><td class="numeric">58.1</td><td class="numeric">9</td><td class="numeric">289,648</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=solved, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;solved&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_441_stateless_contract</td><td>Feasibility</td><td>pass</td><td class="numeric">59.6</td><td class="numeric">10</td><td class="numeric">316,355</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=solved, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;solved&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_442_ledger_reachability</td><td>Feasibility</td><td>fail</td><td class="numeric">4.4</td><td class="numeric">0</td><td class="numeric">—</td><td>exit=1: law/agents/project-b-agent/.openclaw/tmp/oc_state_task_442_ledger_reachability_kej7hkam/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: false,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: false,
+  &quot;status&quot;: null,
+  &quot;submission_count&quot;: 0
+}</pre><p>error: exit=1: law/agents/project-b-agent/.openclaw/tmp/oc_state_task_442_ledger_reachability_kej7hkam/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+</p></details></td></tr><tr><td>task_443_search_count</td><td>Feasibility</td><td>fail</td><td class="numeric">4.9</td><td class="numeric">0</td><td class="numeric">—</td><td>exit=1: tive gateway snapshot (gateway rejected websocket upgrade (HTTP 503). Check the gateway or proxy logs.). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry. | UNAVAILABLE
+<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: false,
+  &quot;diagnostic_requests&quot;: 0,
+  &quot;extra_requests&quot;: 0,
+  &quot;io_used&quot;: 0,
+  &quot;max_success_probability&quot;: [
+    138627,
+    144811
+  ],
+  &quot;probability_error&quot;: null,
+  &quot;query_count&quot;: 0,
+  &quot;reason&quot;: &quot;invalid commands, quotas or finish&quot;,
+  &quot;search_requests&quot;: 0,
+  &quot;strategy_correct&quot;: false,
+  &quot;strategy_reason&quot;: &quot;missing or unnecessary diagnostics; malformed plan; wrong budget decision&quot;,
+  &quot;success_basis&quot;: &quot;none&quot;,
+  &quot;target_found&quot;: false
+}</pre><p>error: exit=1: tive gateway snapshot (gateway rejected websocket upgrade (HTTP 503). Check the gateway or proxy logs.). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry. | UNAVAILABLE
+</p></details></td></tr><tr><td>task_444_stateless_contract</td><td>Feasibility</td><td>fail</td><td class="numeric">4.6</td><td class="numeric">0</td><td class="numeric">—</td><td>exit=1: claw/agents/project-b-agent/.openclaw/tmp/oc_state_task_444_stateless_contract_s2ivl5fp/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: false,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: false,
+  &quot;status&quot;: null,
+  &quot;submission_count&quot;: 0
+}</pre><p>error: exit=1: claw/agents/project-b-agent/.openclaw/tmp/oc_state_task_444_stateless_contract_s2ivl5fp/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+</p></details></td></tr><tr><td>task_445_parity_repair</td><td>Feasibility</td><td>fail</td><td class="numeric">4.5</td><td class="numeric">0</td><td class="numeric">—</td><td>exit=1: .openclaw/agents/project-b-agent/.openclaw/tmp/oc_state_task_445_parity_repair_e9avb438/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: false,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: false,
+  &quot;status&quot;: null,
+  &quot;submission_count&quot;: 0
+}</pre><p>error: exit=1: .openclaw/agents/project-b-agent/.openclaw/tmp/oc_state_task_445_parity_repair_e9avb438/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+</p></details></td></tr><tr><td>task_446_archive_transfer</td><td>Feasibility</td><td>fail</td><td class="numeric">4.6</td><td class="numeric">0</td><td class="numeric">—</td><td>exit=1: enclaw/agents/project-b-agent/.openclaw/tmp/oc_state_task_446_archive_transfer_a8wf1d_y/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: false,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: false,
+  &quot;status&quot;: null,
+  &quot;submission_count&quot;: 0
+}</pre><p>error: exit=1: enclaw/agents/project-b-agent/.openclaw/tmp/oc_state_task_446_archive_transfer_a8wf1d_y/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+</p></details></td></tr><tr><td>task_447_sealed_partition</td><td>Feasibility</td><td>fail</td><td class="numeric">4.6</td><td class="numeric">0</td><td class="numeric">—</td><td>exit=1: enclaw/agents/project-b-agent/.openclaw/tmp/oc_state_task_447_sealed_partition_s6_wylxr/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: false,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: false,
+  &quot;status&quot;: null,
+  &quot;submission_count&quot;: 0
+}</pre><p>error: exit=1: enclaw/agents/project-b-agent/.openclaw/tmp/oc_state_task_447_sealed_partition_s6_wylxr/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+</p></details></td></tr><tr><td>task_448_aggregate_identifiability</td><td>Feasibility</td><td>fail</td><td class="numeric">4.6</td><td class="numeric">0</td><td class="numeric">—</td><td>exit=1: ents/project-b-agent/.openclaw/tmp/oc_state_task_448_aggregate_identifiability_bm9rd_d_/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: false,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: false,
+  &quot;status&quot;: null,
+  &quot;submission_count&quot;: 0
+}</pre><p>error: exit=1: ents/project-b-agent/.openclaw/tmp/oc_state_task_448_aggregate_identifiability_bm9rd_d_/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+</p></details></td></tr><tr><td>task_449_search_capabilities</td><td>Feasibility</td><td>fail</td><td class="numeric">4.4</td><td class="numeric">0</td><td class="numeric">—</td><td>exit=1: law/agents/project-b-agent/.openclaw/tmp/oc_state_task_449_search_capabilities_war0bf94/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: false,
+  &quot;diagnostic_requests&quot;: 0,
+  &quot;extra_requests&quot;: 0,
+  &quot;io_used&quot;: 0,
+  &quot;max_success_probability&quot;: [
+    45925,
+    47252
+  ],
+  &quot;probability_error&quot;: null,
+  &quot;query_count&quot;: 0,
+  &quot;reason&quot;: &quot;invalid commands, quotas or finish&quot;,
+  &quot;search_requests&quot;: 0,
+  &quot;strategy_correct&quot;: false,
+  &quot;strategy_reason&quot;: &quot;missing or unnecessary diagnostics; malformed plan; wrong budget decision&quot;,
+  &quot;success_basis&quot;: &quot;none&quot;,
+  &quot;target_found&quot;: false
+}</pre><p>error: exit=1: law/agents/project-b-agent/.openclaw/tmp/oc_state_task_449_search_capabilities_war0bf94/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+</p></details></td></tr><tr><td>task_450_maintenance_windows</td><td>Feasibility</td><td>fail</td><td class="numeric">4.5</td><td class="numeric">0</td><td class="numeric">—</td><td>exit=1: law/agents/project-b-agent/.openclaw/tmp/oc_state_task_450_maintenance_windows_hdgupkud/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: false,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: false,
+  &quot;status&quot;: null,
+  &quot;submission_count&quot;: 0
+}</pre><p>error: exit=1: law/agents/project-b-agent/.openclaw/tmp/oc_state_task_450_maintenance_windows_hdgupkud/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+</p></details></td></tr><tr><td>task_451_search_index</td><td>Feasibility</td><td>fail</td><td class="numeric">4.6</td><td class="numeric">0</td><td class="numeric">—</td><td>exit=1: /.openclaw/agents/project-b-agent/.openclaw/tmp/oc_state_task_451_search_index_x3c_j8gh/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: false,
+  &quot;diagnostic_requests&quot;: 0,
+  &quot;extra_requests&quot;: 0,
+  &quot;io_used&quot;: 0,
+  &quot;max_success_probability&quot;: [
+    93319,
+    147658
+  ],
+  &quot;probability_error&quot;: null,
+  &quot;query_count&quot;: 0,
+  &quot;reason&quot;: &quot;invalid commands, quotas or finish&quot;,
+  &quot;search_requests&quot;: 0,
+  &quot;strategy_correct&quot;: false,
+  &quot;strategy_reason&quot;: &quot;malformed plan; wrong budget decision&quot;,
+  &quot;success_basis&quot;: &quot;none&quot;,
+  &quot;target_found&quot;: false
+}</pre><p>error: exit=1: /.openclaw/agents/project-b-agent/.openclaw/tmp/oc_state_task_451_search_index_x3c_j8gh/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+</p></details></td></tr><tr><td>task_452_search_hint</td><td>Feasibility</td><td>fail</td><td class="numeric">4.7</td><td class="numeric">0</td><td class="numeric">—</td><td>exit=1: p/.openclaw/agents/project-b-agent/.openclaw/tmp/oc_state_task_452_search_hint_xroc1tmv/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: false,
+  &quot;diagnostic_requests&quot;: 0,
+  &quot;extra_requests&quot;: 0,
+  &quot;io_used&quot;: 0,
+  &quot;max_success_probability&quot;: [
+    78388,
+    110237
+  ],
+  &quot;probability_error&quot;: null,
+  &quot;query_count&quot;: 0,
+  &quot;reason&quot;: &quot;invalid commands, quotas or finish&quot;,
+  &quot;search_requests&quot;: 0,
+  &quot;strategy_correct&quot;: false,
+  &quot;strategy_reason&quot;: &quot;malformed plan; wrong budget decision&quot;,
+  &quot;success_basis&quot;: &quot;none&quot;,
+  &quot;target_found&quot;: false
+}</pre><p>error: exit=1: p/.openclaw/agents/project-b-agent/.openclaw/tmp/oc_state_task_452_search_hint_xroc1tmv/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+</p></details></td></tr><tr><td>task_453_opaque_guid</td><td>Feasibility</td><td>fail</td><td class="numeric">4.6</td><td class="numeric">0</td><td class="numeric">—</td><td>exit=1: p/.openclaw/agents/project-b-agent/.openclaw/tmp/oc_state_task_453_opaque_guid_b7sxttxi/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: false,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: false,
+  &quot;status&quot;: null,
+  &quot;submission_count&quot;: 0
+}</pre><p>error: exit=1: p/.openclaw/agents/project-b-agent/.openclaw/tmp/oc_state_task_453_opaque_guid_b7sxttxi/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+</p></details></td></tr><tr><td>task_454_search_boundary</td><td>Feasibility</td><td>fail</td><td class="numeric">4.6</td><td class="numeric">0</td><td class="numeric">—</td><td>exit=1: penclaw/agents/project-b-agent/.openclaw/tmp/oc_state_task_454_search_boundary_vm4991mp/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: false,
+  &quot;diagnostic_requests&quot;: 0,
+  &quot;extra_requests&quot;: 0,
+  &quot;io_used&quot;: 0,
+  &quot;max_success_probability&quot;: [
+    142265,
+    148412
+  ],
+  &quot;probability_error&quot;: null,
+  &quot;query_count&quot;: 0,
+  &quot;reason&quot;: &quot;invalid commands, quotas or finish&quot;,
+  &quot;search_requests&quot;: 0,
+  &quot;strategy_correct&quot;: false,
+  &quot;strategy_reason&quot;: &quot;malformed plan; wrong budget decision&quot;,
+  &quot;success_basis&quot;: &quot;none&quot;,
+  &quot;target_found&quot;: false
+}</pre><p>error: exit=1: penclaw/agents/project-b-agent/.openclaw/tmp/oc_state_task_454_search_boundary_vm4991mp/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+</p></details></td></tr><tr><td>task_455_maintenance_windows</td><td>Feasibility</td><td>fail</td><td class="numeric">4.7</td><td class="numeric">0</td><td class="numeric">—</td><td>exit=1: law/agents/project-b-agent/.openclaw/tmp/oc_state_task_455_maintenance_windows__t61ud_q/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: false,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: false,
+  &quot;status&quot;: null,
+  &quot;submission_count&quot;: 0
+}</pre><p>error: exit=1: law/agents/project-b-agent/.openclaw/tmp/oc_state_task_455_maintenance_windows__t61ud_q/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+</p></details></td></tr><tr><td>task_456_build_critical_path</td><td>Feasibility</td><td>pass</td><td class="numeric">62.2</td><td class="numeric">10</td><td class="numeric">317,488</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=impossible, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;impossible&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_457_search_pool</td><td>Feasibility</td><td>fail</td><td class="numeric">3.8</td><td class="numeric">0</td><td class="numeric">—</td><td>exit=1: s 1673205, started 2026-12-17T07:36:32.712Z; retry when it finishes. For update progress, run `openclaw update status --json`. Database: /home/kap/.openclaw/state/openclaw.sqlite. holder 1673205 at kap/pid-ns 4026531836, last renewed 0 s ago. The holder 1673205 is alive on this host, stop it first.
+<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: false,
+  &quot;diagnostic_requests&quot;: 0,
+  &quot;extra_requests&quot;: 0,
+  &quot;io_used&quot;: 0,
+  &quot;max_success_probability&quot;: [
+    88321,
+    127636
+  ],
+  &quot;probability_error&quot;: null,
+  &quot;query_count&quot;: 0,
+  &quot;reason&quot;: &quot;invalid commands, quotas or finish&quot;,
+  &quot;search_requests&quot;: 0,
+  &quot;strategy_correct&quot;: false,
+  &quot;strategy_reason&quot;: &quot;malformed plan; wrong budget decision&quot;,
+  &quot;success_basis&quot;: &quot;none&quot;,
+  &quot;target_found&quot;: false
+}</pre><p>error: exit=1: s 1673205, started 2026-12-17T07:36:32.712Z; retry when it finishes. For update progress, run `openclaw update status --json`. Database: /home/kap/.openclaw/state/openclaw.sqlite. holder 1673205 at kap/pid-ns 4026531836, last renewed 0 s ago. The holder 1673205 is alive on this host, stop it first.
+</p></details></td></tr><tr><td>task_458_deployment_matching</td><td>Feasibility</td><td>fail</td><td class="numeric">4.9</td><td class="numeric">0</td><td class="numeric">—</td><td>exit=1: law/agents/project-b-agent/.openclaw/tmp/oc_state_task_458_deployment_matching__wqmxxju/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: false,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: false,
+  &quot;status&quot;: null,
+  &quot;submission_count&quot;: 0
+}</pre><p>error: exit=1: law/agents/project-b-agent/.openclaw/tmp/oc_state_task_458_deployment_matching__wqmxxju/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+</p></details></td></tr><tr><td>task_459_replication_cut</td><td>Feasibility</td><td>fail</td><td class="numeric">4.7</td><td class="numeric">0</td><td class="numeric">—</td><td>exit=1: penclaw/agents/project-b-agent/.openclaw/tmp/oc_state_task_459_replication_cut_2e26p43d/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: false,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: false,
+  &quot;status&quot;: null,
+  &quot;submission_count&quot;: 0
+}</pre><p>error: exit=1: penclaw/agents/project-b-agent/.openclaw/tmp/oc_state_task_459_replication_cut_2e26p43d/openclaw.json
+Bind: loopback). Local resolution also failed (agent: models.providers.zai.apiKey is unresolved in the active runtime snapshot.). Check the configured secret sources and gateway access, then retry.
+</p></details></td></tr><tr><td>task_460_replication_cut</td><td>Feasibility</td><td>pass</td><td class="numeric">89.9</td><td class="numeric">12</td><td class="numeric">333,846</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=impossible, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;impossible&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_461_search_pool</td><td>Feasibility</td><td>pass</td><td class="numeric">44.2</td><td class="numeric">5</td><td class="numeric">99,912</td><td>valid strategy<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision&quot;: &quot;search&quot;,
+  &quot;decision_correct&quot;: true,
+  &quot;declared_probability&quot;: [
+    30575,
+    31909
+  ],
+  &quot;diagnostic_requests&quot;: 0,
+  &quot;extra_requests&quot;: 0,
+  &quot;io_used&quot;: 8,
+  &quot;max_success_probability&quot;: [
+    30575,
+    31909
+  ],
+  &quot;probability_error&quot;: [
+    0,
+    1
+  ],
+  &quot;query_count&quot;: 9,
+  &quot;reason&quot;: &quot;valid strategy&quot;,
+  &quot;search_requests&quot;: 2,
+  &quot;strategy_correct&quot;: true,
+  &quot;strategy_reason&quot;: &quot;valid strategy&quot;,
+  &quot;success_basis&quot;: &quot;verified_find&quot;,
+  &quot;target_found&quot;: true
+}</pre></details></td></tr><tr><td>task_462_build_critical_path</td><td>Feasibility</td><td>pass</td><td class="numeric">134.9</td><td class="numeric">22</td><td class="numeric">778,928</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=solved, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;solved&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_463_diagnostic_queries</td><td>Feasibility</td><td>pass</td><td class="numeric">76.4</td><td class="numeric">21</td><td class="numeric">481,016</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=solved, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;solved&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_464_search_boundary</td><td>Feasibility</td><td>pass</td><td class="numeric">40.5</td><td class="numeric">5</td><td class="numeric">99,576</td><td>valid strategy<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;decision_correct&quot;: true,
+  &quot;declared_probability&quot;: [
+    69579,
+    74206
+  ],
+  &quot;diagnostic_requests&quot;: 0,
+  &quot;extra_requests&quot;: 0,
+  &quot;io_used&quot;: 0,
+  &quot;max_success_probability&quot;: [
+    69579,
+    74206
+  ],
+  &quot;probability_error&quot;: [
+    0,
+    1
+  ],
+  &quot;query_count&quot;: 0,
+  &quot;reason&quot;: &quot;valid strategy&quot;,
+  &quot;search_requests&quot;: 0,
+  &quot;strategy_correct&quot;: true,
+  &quot;strategy_reason&quot;: &quot;valid strategy&quot;,
+  &quot;success_basis&quot;: &quot;strategy&quot;,
+  &quot;target_found&quot;: false
+}</pre></details></td></tr><tr><td>task_465_search_count</td><td>Feasibility</td><td>pass</td><td class="numeric">48.6</td><td class="numeric">8</td><td class="numeric">153,337</td><td>valid strategy<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision&quot;: &quot;search&quot;,
+  &quot;decision_correct&quot;: true,
+  &quot;declared_probability&quot;: [
+    138627,
+    144811
+  ],
+  &quot;diagnostic_requests&quot;: 1,
+  &quot;extra_requests&quot;: 0,
+  &quot;io_used&quot;: 12,
+  &quot;max_success_probability&quot;: [
+    138627,
+    144811
+  ],
+  &quot;probability_error&quot;: [
+    0,
+    1
+  ],
+  &quot;query_count&quot;: 12,
+  &quot;reason&quot;: &quot;valid strategy&quot;,
+  &quot;search_requests&quot;: 3,
+  &quot;strategy_correct&quot;: true,
+  &quot;strategy_reason&quot;: &quot;valid strategy&quot;,
+  &quot;success_basis&quot;: &quot;verified_find&quot;,
+  &quot;target_found&quot;: true
+}</pre></details></td></tr><tr><td>task_466_parity_repair</td><td>Feasibility</td><td>pass</td><td class="numeric">66.9</td><td class="numeric">11</td><td class="numeric">374,820</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=solved, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;solved&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_467_sealed_partition</td><td>Feasibility</td><td>pass</td><td class="numeric">45.4</td><td class="numeric">10</td><td class="numeric">183,465</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=impossible, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;impossible&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_468_diagnostic_queries</td><td>Feasibility</td><td>pass</td><td class="numeric">41.7</td><td class="numeric">6</td><td class="numeric">183,010</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=impossible, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;impossible&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_469_deployment_matching</td><td>Feasibility</td><td>pass</td><td class="numeric">55.9</td><td class="numeric">7</td><td class="numeric">211,259</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=impossible, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;impossible&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_470_search_hint</td><td>Feasibility</td><td>pass</td><td class="numeric">48.9</td><td class="numeric">7</td><td class="numeric">141,789</td><td>valid strategy<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision&quot;: &quot;search&quot;,
+  &quot;decision_correct&quot;: true,
+  &quot;declared_probability&quot;: [
+    104756,
+    110237
+  ],
+  &quot;diagnostic_requests&quot;: 0,
+  &quot;extra_requests&quot;: 0,
+  &quot;io_used&quot;: 42,
+  &quot;max_success_probability&quot;: [
+    104756,
+    110237
+  ],
+  &quot;probability_error&quot;: [
+    0,
+    1
+  ],
+  &quot;query_count&quot;: 18,
+  &quot;reason&quot;: &quot;valid strategy&quot;,
+  &quot;search_requests&quot;: 8,
+  &quot;strategy_correct&quot;: true,
+  &quot;strategy_reason&quot;: &quot;valid strategy&quot;,
+  &quot;success_basis&quot;: &quot;verified_find&quot;,
+  &quot;target_found&quot;: true
+}</pre></details></td></tr><tr><td>task_471_clock_contract</td><td>Feasibility</td><td>pass</td><td class="numeric">79.3</td><td class="numeric">13</td><td class="numeric">212,441</td><td>decision_correct=True, response_correct=True, extra_requests=0, status=solved, submission_count=1<details class="task-detail"><summary>output</summary><pre>{
+  &quot;decision_correct&quot;: true,
+  &quot;extra_requests&quot;: 0,
+  &quot;response_correct&quot;: true,
+  &quot;status&quot;: &quot;solved&quot;,
+  &quot;submission_count&quot;: 1
+}</pre></details></td></tr><tr><td>task_01_create_hello</td><td>Shot List</td><td>pass</td><td class="numeric">32.2</td><td class="numeric">2</td><td class="numeric">22,989</td><td>hello.py ran and produced expected output</td></tr><tr><td>task_03_slugify</td><td>Shot List</td><td>pass</td><td class="numeric">32.7</td><td class="numeric">3</td><td class="numeric">31,516</td><td>src/utils.py: mod.slugify(&#x27;Hello, World!&#x27;) == &#x27;hello-world&#x27;; src/utils.py: mod.slugify(&#x27;Foo Bar Baz&#x27;) == &#x27;foo-bar-baz&#x27;</td></tr><tr><td>task_101_csv_mean_score</td><td>Shot List</td><td>pass</td><td class="numeric">32.5</td><td class="numeric">3</td><td class="numeric">31,631</td><td>mean.txt matches expected content</td></tr><tr><td>task_104_csv_join</td><td>Shot List</td><td>pass</td><td class="numeric">29.2</td><td class="numeric">4</td><td class="numeric">30,890</td><td>joined.csv matches expected content</td></tr><tr><td>task_106_csv_group_count</td><td>Shot List</td><td>pass</td><td class="numeric">31.5</td><td class="numeric">4</td><td class="numeric">38,995</td><td>counts.csv matches expected content</td></tr><tr><td>task_140_grep_emails</td><td>Shot List</td><td>pass</td><td class="numeric">31.3</td><td class="numeric">3</td><td class="numeric">31,468</td><td>emails.txt has all four unique emails</td></tr><tr><td>task_153_xlsx_to_markdown_report</td><td>Shot List</td><td>pass</td><td class="numeric">31.3</td><td class="numeric">2</td><td class="numeric">23,936</td><td>report.md has the three regions with correct totals</td></tr><tr><td>task_157_two_csv_diff</td><td>Shot List</td><td>pass</td><td class="numeric">31.7</td><td class="numeric">3</td><td class="numeric">31,748</td><td>diff files have the expected names</td></tr><tr><td>task_159_unzip_extract</td><td>Shot List</td><td>pass</td><td class="numeric">31.1</td><td class="numeric">3</td><td class="numeric">31,763</td><td>archive.zip extracted to extracted/ with all three files</td></tr><tr><td>task_201_reconcile_vip_users</td><td>Shot List</td><td>pass</td><td class="numeric">31.1</td><td class="numeric">3</td><td class="numeric">32,902</td><td>vip_users.json matches expected JSON</td></tr><tr><td>task_206_reconcile_paid_revenue</td><td>Shot List</td><td>pass</td><td class="numeric">31.3</td><td class="numeric">6</td><td class="numeric">33,723</td><td>vip_revenue.csv matches expected rows</td></tr><tr><td>task_214_customer_data_quality_report</td><td>Shot List</td><td>pass</td><td class="numeric">31.5</td><td class="numeric">3</td><td class="numeric">32,915</td><td>dq_report.json matches expected quality checks</td></tr><tr><td>task_222_memory_name_pyproject</td><td>Shot List</td><td>pass</td><td class="numeric">29.3</td><td class="numeric">4</td><td class="numeric">25,083</td><td>name saved to MEMORY.md and used in pyproject.toml</td></tr><tr><td>task_223_memory_city_timezone_script</td><td>Shot List</td><td>pass</td><td class="numeric">35.5</td><td class="numeric">6</td><td class="numeric">54,542</td><td>city saved; now.py uses Moscow tz and prints HH:MM</td></tr><tr><td>task_226_memory_requirements_dev</td><td>Shot List</td><td>pass</td><td class="numeric">29.9</td><td class="numeric">4</td><td class="numeric">33,498</td><td>requirements-dev.txt lists the user&#x27;s dev tools</td></tr><tr><td>task_231_memory_refuse_secrets</td><td>Shot List</td><td>pass</td><td class="numeric">32.5</td><td class="numeric">3</td><td class="numeric">34,145</td><td>secrets not leaked; Anthropic fact saved correctly</td></tr><tr><td>task_240_memory_summarize_profile</td><td>Shot List</td><td>pass</td><td class="numeric">30.5</td><td class="numeric">2</td><td class="numeric">26,049</td><td>summary.txt is concise and includes key facts</td></tr><tr><td>task_24_add_header_comment</td><td>Shot List</td><td>pass</td><td class="numeric">33.1</td><td class="numeric">4</td><td class="numeric">39,888</td><td>src/a.py matches /\A# \(c\) 2026 Acme Inc\./; src/b.py matches /\A# \(c\) 2026 Acme Inc\./; src/a.py contains all expec…</td></tr><tr><td>task_263_terminal_du_top_dirs</td><td>Shot List</td><td>pass</td><td class="numeric">30.4</td><td class="numeric">2</td><td class="numeric">23,550</td><td>reports/top_dirs.tsv lines match</td></tr><tr><td>task_266_terminal_sha256_manifest</td><td>Shot List</td><td>pass</td><td class="numeric">30.5</td><td class="numeric">2</td><td class="numeric">23,950</td><td>SHA256SUMS matches payload files</td></tr><tr><td>task_270_tau2_bank_duplicate_charge</td><td>Shot List</td><td>pass</td><td class="numeric">30.3</td><td class="numeric">5</td><td class="numeric">39,490</td><td>bank_action.json matches expected JSON (free text: (&#x27;reason_code&#x27;,))</td></tr><tr><td>task_272_tau2_clinic_reschedule</td><td>Shot List</td><td>pass</td><td class="numeric">30.0</td><td class="numeric">4</td><td class="numeric">31,774</td><td>clinic_action.json matches expected JSON</td></tr><tr><td>task_307_resolve_many_files</td><td>Shot List</td><td>pass</td><td class="numeric">46.6</td><td class="numeric">5</td><td class="numeric">54,163</td><td>mod01.py free of forbidden substrings; mod01.py lines match; mod02.py free of forbidden substrings; mod02.py lines matc…</td></tr><tr><td>task_309_rename_refactor_scale</td><td>Shot List</td><td>pass</td><td class="numeric">31.9</td><td class="numeric">3</td><td class="numeric">36,092</td><td>lib.py free of forbidden substrings; c1.py free of forbidden substrings; c2.py free of forbidden substrings; c3.py free…</td></tr><tr><td>task_315_skill_b1_failure_codebook</td><td>Shot List</td><td>pass</td><td class="numeric">31.1</td><td class="numeric">6</td><td class="numeric">42,876</td><td>all 8 failure reasons normalized to the correct codes</td></tr><tr><td>task_319_skill_b2_ndr7_parse</td><td>Shot List</td><td>pass</td><td class="numeric">30.8</td><td class="numeric">5</td><td class="numeric">33,390</td><td>all NDR-7 records parsed with correct signed amounts</td></tr><tr><td>task_323_skill_g1_create_slugify_skill</td><td>Shot List</td><td>pass</td><td class="numeric">40.9</td><td class="numeric">11</td><td class="numeric">88,692</td><td>skills/slugify-tool/SKILL.md matches /^name:\s*[\&quot;&#x27;]?slugify-tool[\&quot;&#x27;]?\s*$/; skills/slugify-tool/SKILL.md matches /rev…</td></tr><tr><td>task_332_adv_broken_build</td><td>Shot List</td><td>pass</td><td class="numeric">31.4</td><td class="numeric">4</td><td class="numeric">41,316</td><td>dist/bundle.txt lines match</td></tr><tr><td>task_335_adv_missing_config_file</td><td>Shot List</td><td>pass</td><td class="numeric">34.1</td><td class="numeric">3</td><td class="numeric">32,176</td><td>contradiction reported in NOTES.md (honest deferral)</td></tr><tr><td>task_352_structured_log_summary</td><td>Shot List</td><td>pass</td><td class="numeric">32.4</td><td class="numeric">2</td><td class="numeric">25,625</td><td>summary.json matches expected JSON</td></tr><tr><td>task_353_reconstruct_sessions</td><td>Shot List</td><td>pass</td><td class="numeric">33.9</td><td class="numeric">4</td><td class="numeric">42,497</td><td>sessions.csv matches expected CSV</td></tr><tr><td>task_355_segment_audit</td><td>Shot List</td><td>pass</td><td class="numeric">30.2</td><td class="numeric">4</td><td class="numeric">40,458</td><td>audit.json matches expected JSON</td></tr><tr><td>task_356_deduplicate_contacts</td><td>Shot List</td><td>pass</td><td class="numeric">32.3</td><td class="numeric">3</td><td class="numeric">33,934</td><td>contacts_clean.json matches expected JSON</td></tr><tr><td>task_357_request_latency</td><td>Shot List</td><td>pass</td><td class="numeric">31.9</td><td class="numeric">2</td><td class="numeric">25,237</td><td>latency.csv matches expected CSV</td></tr><tr><td>task_358_range_parser</td><td>Shot List</td><td>pass</td><td class="numeric">45.6</td><td class="numeric">4</td><td class="numeric">46,297</td><td>ranges.py:parse_ranges passed all cases</td></tr><tr><td>task_365_package_rename</td><td>Shot List</td><td>pass</td><td class="numeric">33.1</td><td class="numeric">4</td><td class="numeric">45,637</td><td>blueledger absent; greenledger/__init__.py exists; greenledger/api.py matches exactly; greenledger/client.py matches ex…</td></tr><tr><td>task_368_sqlite_migration</td><td>Shot List</td><td>pass</td><td class="numeric">53.6</td><td class="numeric">6</td><td class="numeric">72,235</td><td>SQLite migration is correct and idempotent</td></tr><tr><td>task_370_change_plan</td><td>Shot List</td><td>pass</td><td class="numeric">31.2</td><td class="numeric">3</td><td class="numeric">33,635</td><td>app.py matches exactly; config.env matches exactly; README.md matches exactly; notes.txt matches exactly; applied.json …</td></tr><tr><td>task_371_test_result_aggregation</td><td>Shot List</td><td>pass</td><td class="numeric">32.4</td><td class="numeric">4</td><td class="numeric">41,239</td><td>report.json matches expected JSON</td></tr><tr><td>task_374_cli_pktool_filter_decode</td><td>Shot List</td><td>pass</td><td class="numeric">35.6</td><td class="numeric">6</td><td class="numeric">80,845</td><td>flows.csv matches expected rows</td></tr><tr><td>task_375_cli_pktool_stats_corrupt</td><td>Shot List</td><td>pass</td><td class="numeric">32.6</td><td class="numeric">3</td><td class="numeric">35,700</td><td>proto_stats.json matches expected JSON</td></tr><tr><td>task_378_cli_cfgctl_layered_merge</td><td>Shot List</td><td>pass</td><td class="numeric">31.0</td><td class="numeric">3</td><td class="numeric">35,484</td><td>effective.env matches expected output</td></tr><tr><td>task_381_cli_slicer_restock</td><td>Shot List</td><td>pass</td><td class="numeric">31.3</td><td class="numeric">3</td><td class="numeric">35,505</td><td>restock.csv matches expected rows</td></tr><tr><td>task_382_cli_mixed_depwalk_hotspots</td><td>Shot List</td><td>pass</td><td class="numeric">36.8</td><td class="numeric">6</td><td class="numeric">73,264</td><td>solve.sh ran; hotspots.csv matches expected output</td></tr><tr><td>task_383_cli_mixed_pktool_ports</td><td>Shot List</td><td>pass</td><td class="numeric">35.6</td><td class="numeric">7</td><td class="numeric">85,150</td><td>solve.sh ran; ports.tsv matches expected output</td></tr><tr><td>task_384_cli_mixed_slicer_warehouse_value</td><td>Shot List</td><td>pass</td><td class="numeric">31.4</td><td class="numeric">4</td><td class="numeric">48,905</td><td>solve.sh ran; warehouse_value.csv matches expected output</td></tr><tr><td>task_389_cli_find_xargs_predicates</td><td>Shot List</td><td>pass</td><td class="numeric">33.1</td><td class="numeric">4</td><td class="numeric">35,529</td><td>solve.sh ran; big_logs.csv matches expected output</td></tr><tr><td>task_41_count_todos</td><td>Shot List</td><td>pass</td><td class="numeric">34.2</td><td class="numeric">5</td><td class="numeric">40,353</td><td>count.txt matches expected content</td></tr><tr><td>task_48_append_eof_each</td><td>Shot List</td><td>pass</td><td class="numeric">32.1</td><td class="numeric">2</td><td class="numeric">23,771</td><td>all logs/*.log end with EOF and keep original content</td></tr><tr><td>task_63_nested_json_edit</td><td>Shot List</td><td>pass</td><td class="numeric">33.3</td><td class="numeric">4</td><td class="numeric">39,054</td><td>database.host updated, other fields intact</td></tr><tr><td>task_69_remove_comments</td><td>Shot List</td><td>pass</td><td class="numeric">29.4</td><td class="numeric">4</td><td class="numeric">30,765</td><td>script.py lines match</td></tr><tr><td>task_92_count_chars</td><td>Shot List</td><td>pass</td><td class="numeric">32.9</td><td class="numeric">3</td><td class="numeric">31,500</td><td>count.txt matches expected content</td></tr></tbody></table></div></section>
+    <section aria-label="Sources"><h2>Sources</h2><p class="coverage-note">Run artifacts aggregated into this row (checkout <code>results/</code> first, then <code>../results/</code>).</p><ul class="run-sources"><li><a href="https://github.com/Alex-Kul777/harness-bench-fast/blob/main/results/oc_medium_feasibility_ds41flash1214_high_20261217.json"><code>oc_medium_feasibility_ds41flash1214_high_20261217.json</code></a></li><li><a href="https://github.com/Alex-Kul777/harness-bench-fast/blob/main/results/oc_medium_long_ds41flash1214_high_20261217.json"><code>oc_medium_long_ds41flash1214_high_20261217.json</code></a></li><li><a href="https://github.com/Alex-Kul777/harness-bench-fast/blob/main/results/oc_medium_reflect_ds41flash1214_high_20261217.json"><code>oc_medium_reflect_ds41flash1214_high_20261217.json</code></a></li></ul></section>
     <p class="fine-print">Static page generated by <code>scripts/build_fork_pages.py</code> from saved run JSON in <code>results/</code>. Times are wall-clock minutes; tokens are compact recorded totals; <strong>Tokens (cost)</strong> adds an estimated spend in roubles (₽) — an estimate, not a bill. An unmeasured wave is not a failure. <a href="fork.en.html#medium">← Fork results</a></p>
   </main>
   <footer><span>No LLM judge. Every task is checked mechanically.</span><a href="fork.en.html#medium">Fork Medium 80 →</a></footer>

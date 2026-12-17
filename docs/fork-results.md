@@ -33,7 +33,7 @@ Upstream-методика и upstream-строки — в [`../README.md`](../RE
 > [`docs/reconciliation-2026-11-15.md`](reconciliation-2026-11-15.md)).
 
 <!-- FORK:RESULTS:BEGIN -->
-Автосинк: 190 прогонов
+Автосинк: 195 прогонов
 
 | Harness | Suite | Profile | Model | Result | % | Time | Steps | Tokens (cost) |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -67,6 +67,9 @@ Upstream-методика и upstream-строки — в [`../README.md`](../RE
 | DeepSeek Harness | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash (thinking: off) | 39/40 | 97.5% | 161.8m | 727 | 20 621 016 (494₽) |
 | DeepSeek Harness | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash (thinking: off) | 16/20 | 80.0% | 95.8m | 379 | 8 316 142 (206₽) |
 | DeepSeek Harness | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash (thinking: off) | 5/6 | 83.3% | 244.9m | 436 | 74 296 407 (979₽) |
+| DeepSeek Harness | Medium (392-471) | thinking: high | DeepSeek-V4.1-Flash-1214 (thinking: high) | 37/40 | 92.5% | 45.2m | 440 | 13 324 148 (56₽) |
+| DeepSeek Harness | Medium (392-471) | thinking: high | DeepSeek-V4.1-Flash-1214 (thinking: high) | 18/20 | 90.0% | 20.6m | 277 | 6 380 081 (36₽) |
+| DeepSeek Harness | Medium (392-471) | thinking: high | DeepSeek-V4.1-Flash-1214 (thinking: high) | 5/6 | 83.3% | 87.2m | 358 | 67 563 097 (101₽) |
 | DeepSeek Harness | Medium (392-471) | thinking: max | DeepSeek-V4.1-Flash-1214 (thinking: max) | 39/40 | 97.5% | 35.4m | 476 | 15 400 677 (66₽) |
 | DeepSeek Harness | Medium (392-471) | thinking: max | DeepSeek-V4.1-Flash-1214 (thinking: max) | 16/20 | 80.0% | 21.1m | 290 | 6 786 421 (37₽) |
 | DeepSeek Harness | Medium (392-471) | thinking: max | DeepSeek-V4.1-Flash-1214 (thinking: max) | 6/6 | 100.0% | 39.1m | 374 | 81 724 944 (112₽) |
@@ -139,6 +142,8 @@ Upstream-методика и upstream-строки — в [`../README.md`](../RE
 | OpenClaw | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash (thinking: off) | 12/20 | 60.0% | 128.5m | 467 | 10 009 328 (216₽) |
 | OpenClaw | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash (thinking: off) | 2/6 | 33.3% | 131.6m | 86 | 8 425 060 (189₽) |
 | OpenClaw | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash (thinking: off) | 0/2 | 0.0% | 45.6m | 4 | 9 429 226 (202₽) |
+| OpenClaw | Medium (392-471) | thinking: high | DeepSeek-V4.1-Flash-1214 (thinking: high) | 23/40 | 57.5% | 25.9m | 243 | 6 649 338 (31₽) |
+| OpenClaw | Medium (392-471) | thinking: high | DeepSeek-V4.1-Flash-1214 (thinking: high) | 18/20 | 90.0% | 23.1m | 264 | 4 642 441 (28₽) |
 | OpenClaw | Medium (392-471) | thinking: high | DeepSeek-V4.1-Flash-1214 (thinking: high) | 4/6 | 66.7% | 35.3m | 405 | 44 548 709 (64₽) |
 | OpenClaw | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash-1214 (thinking: off) | 37/40 | 92.5% | 42.1m | 509 | 12 356 117 (69₽) |
 | OpenClaw | Medium (392-471) | thinking: off | DeepSeek-V4.1-Flash-1214 (thinking: off) | 15/20 | 75.0% | 139.9m | 511 | 9 722 173 (82₽) |
