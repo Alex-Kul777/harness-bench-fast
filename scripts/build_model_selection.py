@@ -285,6 +285,12 @@ def _model_label(stem: str) -> str:
     label = "n/a" if level == DASH else level
     for token, model in MODEL_TOKENS:
         if token in stem:
+            # The base id `deepseek-ai/DeepSeek-V4.1-Flash` was removed from the
+            # cloud.ru catalogue (404); the older `ds41flash` runs are the 1017
+            # snapshot and are labelled as such. `ds41flash1214` resolves to the
+            # 1214 revision via the more specific MODEL_TOKENS entry.
+            if token == "ds41flash":
+                model = "DeepSeek-V4.1-Flash-1017"
             return f"{model} (thinking: {label})"
     return DASH
 
@@ -431,6 +437,8 @@ GUIDANCE_TEXT = {
         "h2_howto": "Как читать (по ситуациям)",
         "tldr_head": ("## TL;DR",),
         "howto_head": ("## Как читать",),
+        "h2_snap": "Версии-снапшоты DeepSeek V4.1-Flash: 1017 vs 1214",
+        "snap_head": ("## Версии-снапшоты DeepSeek",),
         "legend": ("Легенда: <b>Tier</b> — класс по ₽/решённую задачу внутри сравнимого набора; "
                    "<b>billing</b> — ₽ = факт биллинга провайдера, <b>est.</b> — оценка по тарифу; "
                    "<b>★</b> — рекомендуемый выбор бакета; <b>Min</b>/<b>Steps</b> — длительность и шаги прогона; "
@@ -456,6 +464,9 @@ GUIDANCE_TEXT = {
             "<code>Light-391</code> — 3 прогона; <code>wave21 (hard-coupled)</code> не измерен (unmeasured, не fail).",
             "<code>Cost/solved</code> = ₽ / число решённых задач (включая переплату за провалы); "
             "<code>0/N</code> — прогон сделан и провален; <code>н/д</code> — нет данных.",
+            "Для <code>DeepSeek-V4.1-Flash-1214</code> <code>cache_read</code> = 0 ₽ по решению владельца "
+            "(кэш-токены бесплатны) — его ₽ нельзя напрямую сравнивать с reconciled-цифрами 1017-эры; "
+            "также 1017-прогоны сделаны в ноябре 2026 (harness 0.16.0), 1214 — в декабре 2026.",
         ],
         "method": [
             "Источник — <code>results/*.json</code>; для премиум-лестницы ₽ из биллинга провайдера (<code>results/reconciled/</code>).",
@@ -465,6 +476,8 @@ GUIDANCE_TEXT = {
             "Тиры — пер-бакет (терцили ₽/решённую задачу по полному набору), т.к. знаменатели разные.",
             "Правило «premium оправдан»: не доминируем и (≥ +3 п.п. pass или закрыта ≥1 floor/boundary-задача).",
             "Сравнение только внутри одной task-set версии; partial = unmeasured.",
+            "Ревизии DeepSeek V4.1-Flash (-1017, -1214) — разные снапшоты с разным тарифом и API: "
+            "строки помечены ревизией; базовый id <code>deepseek-ai/DeepSeek-V4.1-Flash</code> удалён из каталога (404).",
         ],
         "fine": "Без LLM-судьи; числа пере-выведены из артефактов прогонов.",
         "footer": "harness_bench_fast · форк Alex-Kul777",
@@ -494,6 +507,8 @@ GUIDANCE_TEXT = {
         "h2_howto": "How to read (by situation)",
         "tldr_head": ("## TL;DR",),
         "howto_head": ("## How to read",),
+        "h2_snap": "DeepSeek V4.1-Flash snapshots: 1017 vs 1214",
+        "snap_head": ("## DeepSeek V4.1-Flash snapshots",),
         "legend": ("Legend: <b>Tier</b> — class by ₽/solved within a comparable set; "
                    "<b>billing</b> — ₽ = provider billing, <b>est.</b> — tariff estimate; "
                    "<b>★</b> — recommended pick for the bucket; <b>Min</b>/<b>Steps</b> — run duration and steps; "
@@ -519,6 +534,9 @@ GUIDANCE_TEXT = {
             "<code>Light-391</code> has 3 runs; <code>wave21 (hard-coupled)</code> is unmeasured (not a fail).",
             "<code>Cost/solved</code> = ₽ / solved tasks (includes spend wasted on failures); "
             "<code>0/N</code> — run done and failed; <code>n/a</code> — no data.",
+            "For <code>DeepSeek-V4.1-Flash-1214</code> <code>cache_read</code> = 0 ₽ by owner decision "
+            "(cached tokens are free) — its ₽ cannot be compared directly with 1017-era reconciled figures; "
+            "the 1017 runs are November 2026 (harness 0.16.0), the 1214 runs are December 2026.",
         ],
         "method": [
             "Source — <code>results/*.json</code>; premium-ladder ₽ from provider billing (<code>results/reconciled/</code>).",
@@ -528,6 +546,8 @@ GUIDANCE_TEXT = {
             "Tiers — per bucket (terciles of ₽/solved over the full suite), because denominators differ.",
             "\"Premium justified\" rule: not dominated and (≥ +3 pp pass or closes ≥1 floor/boundary task).",
             "Comparison only within one task-set version; partial = unmeasured.",
+            "DeepSeek V4.1-Flash revisions (-1017, -1214) are distinct snapshots with different tariff and API: "
+            "rows are revision-labelled; the base id <code>deepseek-ai/DeepSeek-V4.1-Flash</code> is gone from the catalogue (404).",
         ],
         "fine": "No LLM judge; figures re-derived from run artifacts.",
         "footer": "harness_bench_fast · Alex-Kul777 fork",
@@ -548,7 +568,7 @@ def _md_inline(s: str) -> str:
 
 
 def _md_to_html(fragment: str) -> str:
-    """Minimal Markdown -> HTML for hand-written narrative (lists, bold, code, links)."""
+    """Minimal Markdown -> HTML for hand-written narrative (lists, bold, code, links, tables)."""
     blocks: list[list] = []
     cur: list | None = None
     for raw in fragment.splitlines():
@@ -557,7 +577,12 @@ def _md_to_html(fragment: str) -> str:
         if not stripped:
             cur = None
             continue
-        if stripped.startswith("- "):
+        if stripped.startswith("|"):
+            if not (cur and cur[0] == "table"):
+                cur = ["table", []]
+                blocks.append(cur)
+            cur[1].append(stripped)
+        elif stripped.startswith("- "):
             if not (cur and cur[0] == "ul"):
                 cur = ["ul", []]
                 blocks.append(cur)
@@ -571,7 +596,23 @@ def _md_to_html(fragment: str) -> str:
             blocks.append(cur)
     parts: list[str] = []
     for kind, val in blocks:
-        if kind == "ul":
+        if kind == "table":
+            rows = []
+            for ln in val:
+                cells = [c.strip() for c in ln.strip("|").split("|")]
+                if all(re.fullmatch(r":?-{2,}:?", c) for c in cells if c):
+                    continue  # separator row
+                rows.append(cells)
+            if not rows:
+                continue
+            html = ["<table>", "<thead><tr>"]
+            html += [f"<th>{_md_inline(c)}</th>" for c in rows[0]]
+            html.append("</tr></thead><tbody>")
+            for cells in rows[1:]:
+                html.append("<tr>" + "".join(f"<td>{_md_inline(c)}</td>" for c in cells) + "</tr>")
+            html.append("</tbody></table>")
+            parts.append("".join(html))
+        elif kind == "ul":
             parts.append("<ul>" + "".join(f"<li>{_md_inline(i)}</li>" for i in val) + "</ul>")
         else:
             parts.append(f"<p>{_md_inline(val)}</p>")
@@ -676,6 +717,9 @@ def render_html(rows: list[dict], locale: str) -> str:
         "    </section>",
         f'    <section class="tldr"><h2>{_esc(x["h2_tldr"])}</h2>',
         _md_section_html(doc_path, x["tldr_head"]),
+        "    </section>",
+        f'    <section class="snapshots"><h2>{_esc(x["h2_snap"])}</h2>',
+        _md_section_html(doc_path, x["snap_head"]),
         "    </section>",
         f'    <section class="howto"><h2>{_esc(x["h2_howto"])}</h2>',
         _md_section_html(doc_path, x["howto_head"]),

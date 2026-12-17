@@ -40,6 +40,7 @@ GENERATORS: list[tuple[str, list[str]]] = [
     ("scripts/build_fork_results.py", []),
     ("scripts/build_fork_pages.py", []),
     ("scripts/build_fork_home.py", []),
+    ("scripts/build_model_selection.py", []),
 ]
 
 # Explicit paths committed to git (relative to REPO_ROOT)
@@ -53,6 +54,11 @@ COMMIT_PATHS: list[str] = [
     "docs/fork-sample-results.json",
     "docs/fork-sample.html",
     "docs/fork-sample.en.html",
+    "docs/model-selection-guidance.md",
+    "docs/model-selection-guidance.en.md",
+    "docs/model-selection-guidance.html",
+    "docs/model-selection-guidance.en.html",
+    "docs/model-selection-matrix.json",
 ]
 
 # Dynamic paths: detail pages (glob patterns)
@@ -279,6 +285,8 @@ def run_checks_on_archive(dry_run: bool) -> int:
             ("build_fork_results.py", ["--lint"]),
             ("build_fork_pages.py", ["--check"]),
             ("build_fork_home.py", ["--check"]),
+            ("build_model_selection.py", ["--check"]),
+            ("build_model_selection.py", ["--lint"]),
         ]
         for script, args in checks:
             print(f"  [archive] python3 scripts/{script} {' '.join(args)}")
