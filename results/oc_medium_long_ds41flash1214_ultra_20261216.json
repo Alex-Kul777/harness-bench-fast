@@ -150,7 +150,7 @@
     "total_tokens": 62078885,
     "total_cache_read_tokens": 60685312,
     "total_cache_write_tokens": 0,
-    "estimated_cost_rub": 1556.95,
+    "estimated_cost_rub": 75.62,
     "usage_unavailable_tasks": [
       "task_403_binary_format_reverse"
     ],

@@ -199,6 +199,10 @@ CACHE_RATE_OVERRIDES: dict[str, str | float] = {
     # provider export).  The catalog's ``cache_read = 85.4`` (= input/10) is
     # synthetic and understates cost, so cache tokens are billed at the INPUT rate.
     "openai/gpt-5.5": "input",
+    # DeepSeek-V4.1-Flash-1214: the catalog publishes cache_read_tokens_cost = 0.0
+    # (no cache tariff). Owner directive (2026-12-17): treat that published zero
+    # literally -- cache tokens are FREE, priced at 0 ₽/1M, not at the input rate.
+    "deepseek-ai/DeepSeek-V4.1-Flash-1214": 0.0,
 }
 
 
@@ -230,20 +234,33 @@ def _apply_cache_rate_override(model_id: str, rates: dict) -> dict:
     out = dict(rates)
     out["cacheRead"] = effective
     out["cacheWrite"] = effective
-    target = "INPUT rate" if override == "input" else f"{effective} ₽/1M"
-    print(
-        f"[cost_resolver] NOTE: cache-rate override for '{model_id}': the published "
-        f"cache tariff ({published} ₽/1M) is synthetic/incorrect; pricing cache "
-        f"tokens at the {target} ({effective} ₽/1M).",
-        file=sys.stderr,
-    )
+    # Mark the override as explicit so a literal 0.0 is honoured by
+    # cache_rate_or_input() instead of being replaced with the input rate.
+    out["cacheRateExplicit"] = True
+    if effective == 0.0:
+        print(
+            f"[cost_resolver] NOTE: cache-rate override for '{model_id}': "
+            f"cache tokens priced at 0 ₽/1M (published cache_read = 0 treated "
+            f"literally, owner directive).",
+            file=sys.stderr,
+        )
+    else:
+        target = "INPUT rate" if override == "input" else f"{effective} ₽/1M"
+        print(
+            f"[cost_resolver] NOTE: cache-rate override for '{model_id}': the published "
+            f"cache tariff ({published} ₽/1M) is synthetic/incorrect; pricing cache "
+            f"tokens at the {target} ({effective} ₽/1M).",
+            file=sys.stderr,
+        )
     return out
 
 
 def _finalize_rates(model_id: str, rates: dict) -> dict:
     """Apply any cache-rate override, then emit the cache-tariff note."""
+    has_override = resolve_cache_rate_override(model_id) is not None
     rates = _apply_cache_rate_override(model_id, rates)
-    _note_cache_tariff(model_id, rates)
+    if not has_override:
+        _note_cache_tariff(model_id, rates)
     return rates
 
 
@@ -311,7 +328,13 @@ def cache_rate_or_input(rate, rates: dict) -> float:
     **no published cache tariff** (``cacheRead`` / ``cacheWrite`` absent or 0)
     prices its cache-read / cache-write tokens at the model's **input** rate.
     A published cache rate (e.g. DeepSeek-V4.1-Flash ``cacheRead`` = 6.5) is kept.
+
+    Exception: when the rates carry an explicit override marker
+    (``cacheRateExplicit``), the override value is used verbatim -- including a
+    literal 0.0 (free cache), per the owner directive for that model.
     """
+    if rates.get("cacheRateExplicit"):
+        return float(rate or 0.0)
     return rate or rates["input"]
 
 

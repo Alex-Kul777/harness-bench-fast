@@ -444,7 +444,7 @@
     "total_tokens": 9722173,
     "total_cache_read_tokens": 8698112,
     "total_cache_write_tokens": 0,
-    "estimated_cost_rub": 294.45,
+    "estimated_cost_rub": 82.13,
     "usage_unavailable_tasks": [
       "task_417_transfer_fees"
     ],

@@ -1007,7 +1007,7 @@
     "total_tokens": 2983715,
     "total_steps": 241,
     "total_tool_calls": 303,
-    "estimated_cost_rub": 79.58,
+    "estimated_cost_rub": 19.58,
     "rates_available": true,
     "bench_credential": "CLOUD_RU_KAP_HERMES",
     "timeout": 1200,

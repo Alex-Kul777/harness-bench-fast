@@ -1116,7 +1116,7 @@
     "total_tokens": 2311892,
     "total_cache_read_tokens": 1784192,
     "total_cache_write_tokens": 0,
-    "estimated_cost_rub": 62.66,
+    "estimated_cost_rub": 19.11,
     "usage_unavailable_tasks": [],
     "usage_unavailable_count": 0,
     "bench_credential": "CLOUD_RU_KAP_HERMES"
