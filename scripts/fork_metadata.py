@@ -54,6 +54,7 @@ MODEL_TOKENS: tuple[tuple[str, str], ...] = (
     ("opus48",       "Claude Opus 4.8"),
     ("fable51",      "Claude Fable 5.1"),
     ("fable5",       "Claude Fable 5"),
+    ("ds41flash1214", "DeepSeek-V4.1-Flash-1214"),
     ("ds41flash",    "DeepSeek-V4.1-Flash"),
     ("gpt55",        "GPT-5.5"),
     ("gigachat3pro", "GigaChat 3 Pro"),
